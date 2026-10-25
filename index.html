@@ -9,11 +9,12 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.css">
 <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
 <link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="studio.css">
 </head>
 <body>
+<a class="skip-link" href="#projects">Skip to projects</a>
 <div class="bg-grid"></div>
 
 <!-- ============ NAVIGATION ============ -->
@@ -31,12 +32,12 @@
     </ul>
     <div class="nav-cta">
       <a href="#projects" class="btn btn-primary">View My Projects</a>
-      <button class="hamburger" id="hamburger" aria-label="Open menu"><span></span><span></span><span></span></button>
+      <button class="hamburger" id="hamburger" aria-label="Open menu" aria-expanded="false" aria-controls="mobile-menu"><span></span><span></span><span></span></button>
     </div>
   </nav>
 </header>
 <div class="overlay" id="overlay"></div>
-<div class="mobile-menu" id="mobile-menu">
+<div class="mobile-menu" id="mobile-menu" inert role="dialog" aria-modal="true" aria-label="Navigation menu">
   <button class="mobile-close" id="mobile-close" aria-label="Close menu"><i class="fa-solid fa-xmark"></i></button>
   <a href="#home">Home</a>
   <a href="#about">About</a>
@@ -51,8 +52,8 @@
 <section class="hero" id="home">
   <div class="wrap hero-grid">
     <div>
-      <div class="eyebrow">GIS • REMOTE SENSING • WEB GIS • SPATIAL ANALYSIS</div>
-      <h1>Geoinformatics graduate<br>building <span class="accent">insights from spatial data.</span></h1>
+      <div class="availability"><span></span> Open to GIS &amp; Geospatial Opportunities</div><div class="eyebrow">GIS • REMOTE SENSING • WEB GIS • SPATIAL ANALYSIS</div>
+      <p class="hero-name">MOHAMAD SHAZWAN HAIKAL</p><h1>Geoinformatics graduate<br>building <span class="accent">insights from spatial data.</span></h1>
       <p class="hero-sub">Fresh graduate in Geoinformatics with hands-on experience in GIS analysis, spatial data processing, remote sensing and Web GIS development through internship and academic projects.</p>
       <div class="hero-ctas">
         <a href="#projects" class="btn btn-primary">Explore Projects</a>
@@ -62,18 +63,42 @@
         <a href="http://www.linkedin.com/in/mohamad-shazwan-haikal-71a690334/" target="_blank" rel="noopener"><i class="fa-brands fa-linkedin"></i> LinkedIn</a>
       </div>
     </div>
-    <div class="hero-visual">
-      <div id="hero-map"></div>
-      <div class="map-fade"></div>
-      <div class="decorative-note">decorative map — not project locations</div>
-      <div class="floating-card fc-1"><i class="fa-solid fa-layer-group"></i> GIS Analysis</div>
-      <div class="floating-card fc-2"><i class="fa-solid fa-satellite"></i> Remote Sensing</div>
-      <div class="floating-card fc-3"><i class="fa-solid fa-globe"></i> Web GIS</div>
-      <div class="floating-card fc-4"><i class="fa-solid fa-database"></i> Spatial Data</div>
-      <div class="hero-coord" id="hero-coord">03° 45' N, 101° 20' E</div>
-    </div>
+<div class="hero-visual studio-visual">
+<div class="atlas-top"><span>SPATIAL FIELDNOTES</span><span>01 / SELECTED WORK</span></div>
+<a class="atlas-main" href="#projects" aria-label="Explore academic project evidence"><img src="assets/projects/lenggong/lc-25.png" alt="2025 land cover classification map from the Lenggong Geopark academic project" fetchpriority="high"></a>
+<div class="atlas-caption"><span><small>ACADEMIC RESEARCH</small>Lenggong Geopark</span><a href="#projects" aria-label="Explore project collection">↗</a></div>
+<div class="atlas-inset"><img src="assets/projects/ev-charging/main_dashboard.png" alt="EV Charger Dashboard project interface"><span>WEB GIS / JOHOR BAHRU</span></div>
+<div class="atlas-coordinate">SPATIAL ANALYSIS × INTERACTIVE MAPPING</div></div>
   </div>
 </section>
+
+<!-- ============ PROJECTS ============ -->
+<section id="projects">
+  <div class="wrap">
+    <div class="section-head reveal">
+      <div class="eyebrow">PROJECTS</div>
+      <h2 class="section-title">A portfolio of spatial thinking<span class="title-dot">.</span></h2>
+      <p class="section-lead">Academic GIS work and personal applications developed with AI assistance. View project details and available galleries, or explore published sites and source code.</p>
+    </div>
+    <div class="filter-bar reveal">
+      <div class="filter-tabs" id="filter-tabs">
+        <button class="filter-tab active" data-filter="all">All</button>
+        <button class="filter-tab" data-filter="ai-assisted">AI-Assisted Development</button>
+        <button class="filter-tab" data-filter="gis">GIS</button>
+        <button class="filter-tab" data-filter="remote-sensing">Remote Sensing</button>
+        <button class="filter-tab" data-filter="web-gis">Web GIS</button>
+        <button class="filter-tab" data-filter="spatial-analysis">Spatial Analysis</button>
+        <button class="filter-tab" data-filter="academic">Academic Projects</button>
+      </div>
+      <div class="search-box">
+        <i class="fa-solid fa-magnifying-glass"></i>
+        <input type="text" aria-label="Search projects by title, description or technology" id="project-search" placeholder="Search projects...">
+      </div>
+    </div>
+    <p id="project-status" class="project-status" role="status" aria-live="polite"></p><div class="projects-grid" id="projects-grid"></div>
+  </div>
+</section>
+
 
 <!-- ============ ABOUT ============ -->
 <section id="about">
@@ -184,35 +209,9 @@
   </div>
 </section>
 
-<!-- ============ PROJECTS ============ -->
-<section id="projects">
-  <div class="wrap">
-    <div class="section-head reveal">
-      <div class="eyebrow">PROJECTS</div>
-      <h2 class="section-title">Project evidence</h2>
-      <p class="section-lead">Selected academic and internship-adjacent projects across GIS analysis, remote sensing and Web GIS development. Click any project to see the full evidence gallery.</p>
-    </div>
-    <div class="filter-bar reveal">
-      <div class="filter-tabs" id="filter-tabs">
-        <button class="filter-tab active" data-filter="all">All</button>
-        <button class="filter-tab" data-filter="gis">GIS</button>
-        <button class="filter-tab" data-filter="remote-sensing">Remote Sensing</button>
-        <button class="filter-tab" data-filter="web-gis">Web GIS</button>
-        <button class="filter-tab" data-filter="spatial-analysis">Spatial Analysis</button>
-        <button class="filter-tab" data-filter="academic">Academic Projects</button>
-      </div>
-      <div class="search-box">
-        <i class="fa-solid fa-magnifying-glass"></i>
-        <input type="text" id="project-search" placeholder="Search projects...">
-      </div>
-    </div>
-    <div class="projects-grid" id="projects-grid"></div>
-  </div>
-</section>
-
 <!-- Project detail modal -->
-<div class="modal-overlay" id="project-modal">
-  <div class="modal">
+<div class="modal-overlay" id="project-modal" inert>
+  <div class="modal" role="dialog" aria-modal="true" aria-labelledby="modal-title">
     <button class="modal-close" id="modal-close" aria-label="Close"><i class="fa-solid fa-xmark"></i></button>
     <div class="modal-hero" id="modal-hero"><i class="fa-solid fa-map-location-dot" style="font-size:48px; color:var(--text-faint);"></i></div>
     <div class="modal-body">
@@ -328,8 +327,8 @@
         <div class="form-group"><label for="cf-name">Name</label><input type="text" id="cf-name" required></div>
         <div class="form-group"><label for="cf-email">Email</label><input type="email" id="cf-email" required></div>
         <div class="form-group"><label for="cf-msg">Message</label><textarea id="cf-msg" required></textarea></div>
-        <button type="submit" class="btn btn-primary" style="width:100%; justify-content:center;">Send Message</button>
-        <p class="form-note">This form has no backend — submitting opens your email client via mailto with the message pre-filled.</p>
+        <button type="submit" class="btn btn-primary" style="width:100%; justify-content:center;">Continue in Email ↗</button>
+        <p class="form-note">Submitting opens your email app with your message ready to send.</p>
       </form>
     </div>
   </div>
@@ -355,7 +354,7 @@
 
 <button id="backtotop" aria-label="Back to top"><i class="fa-solid fa-arrow-up"></i></button>
 
-<script src="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.js"></script>
 <script src="script.js"></script>
+<script src="studio.js"></script>
 </body>
 </html>

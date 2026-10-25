@@ -129,6 +129,270 @@ const PROJECTS = [
   }
 ];
 
+PROJECTS.push(...[
+  {
+    "id": "malaysia-haze-watch",
+    "title": "Malaysia Haze Watch",
+    "year": "2026",
+    "location": "Malaysia",
+    "categoryLabel": "Environmental Web GIS / AI-assisted Development",
+    "categories": [
+      "web-gis",
+      "gis",
+      "ai-assisted",
+      "environmental"
+    ],
+    "tools": [
+      "Web GIS",
+      "Air Quality",
+      "Satellite Data"
+    ],
+    "description": "Explore Malaysian haze observations alongside air-pollution, wind and satellite heat-detection context. Station observations and district estimates are distinguished; heat detections do not establish burned area or the cause of haze.",
+    "role": "Personal vibe-coding project developed with AI assistance, focused on the application concept and iterative refinement of the interface.",
+    "methodology": [
+      "AI-assisted prototyping and iterative development",
+      "Station IPU and labelled district estimates",
+      "PM2.5, wind and satellite-hotspot context",
+      "Source and interpretation guidance"
+    ],
+    "outputs": [
+      "Station IPU and labelled district estimates",
+      "PM2.5, wind and satellite-hotspot context",
+      "Source and interpretation guidance"
+    ],
+    "learned": "Exploring how interactive geospatial interfaces communicate data, scenarios and interpretation limits.",
+    "links": {
+      "Go to Site": "https://eqal11.github.io/malaysia-haze-watch/",
+      "View Code": "https://github.com/eqal11/malaysia-haze-watch"
+    },
+    "gallery": [
+      {
+        "label": "Project overview",
+        "caption": "Designed project cover, not a screenshot. Select Go to Site to explore the published application.",
+        "src": "assets/projects/new-projects/malaysia-haze-watch.svg"
+      }
+    ],
+    "previewLabel": "AI-assisted project"
+  },
+  {
+    "id": "hulu-selangor-nrw",
+    "title": "Hulu Selangor NRW Monitor",
+    "year": "2026",
+    "location": "Hulu Selangor",
+    "categoryLabel": "Utility Web GIS / AI-assisted Development",
+    "categories": [
+      "web-gis",
+      "gis",
+      "ai-assisted",
+      "spatial-analysis"
+    ],
+    "tools": [
+      "Leaflet.js",
+      "GeoJSON",
+      "QA/QC"
+    ],
+    "description": "A demonstration dashboard for comparing non-revenue water across district metered areas, exploring infrastructure and leak reports, and checking data quality. All utility records and boundaries are synthetic; this is a portfolio demonstration.",
+    "role": "Personal vibe-coding project developed with AI assistance, focused on the application concept and iterative refinement of the interface.",
+    "methodology": [
+      "AI-assisted prototyping and iterative development",
+      "Monthly and annual DMA water balances",
+      "Infrastructure and leak-report layers",
+      "QA/QC checks and CSV issue export"
+    ],
+    "outputs": [
+      "Monthly and annual DMA water balances",
+      "Infrastructure and leak-report layers",
+      "QA/QC checks and CSV issue export"
+    ],
+    "learned": "Exploring how interactive geospatial interfaces communicate data, scenarios and interpretation limits.",
+    "links": {
+      "Go to Site": "https://eqal11.github.io/hulu-selangor-nrw/",
+      "View Code": "https://github.com/eqal11/hulu-selangor-nrw"
+    },
+    "gallery": [
+      {
+        "label": "Project overview",
+        "caption": "Designed project cover, not a screenshot. Select Go to Site to explore the published application.",
+        "src": "assets/projects/new-projects/hulu-selangor-nrw.svg"
+      }
+    ],
+    "previewLabel": "AI-assisted project"
+  },
+  {
+    "id": "malaysia-transit-live",
+    "title": "Malaysia Transit Live",
+    "year": "2026",
+    "location": "Malaysia",
+    "categoryLabel": "Transport Web GIS / AI-assisted Development",
+    "categories": [
+      "web-gis",
+      "gis",
+      "ai-assisted",
+      "data-visualization"
+    ],
+    "tools": [
+      "Interactive Mapping",
+      "Transit Networks",
+      "Vehicle Reports"
+    ],
+    "description": "Explore Malaysian public-transport networks, stations and terminal connections, with vehicle reports where available. The interface communicates live-data coverage rather than implying every service is tracked.",
+    "role": "Personal vibe-coding project developed with AI assistance, focused on the application concept and iterative refinement of the interface.",
+    "methodology": [
+      "AI-assisted prototyping and iterative development",
+      "Transport-network exploration",
+      "Stations and terminal connections",
+      "Vehicle reports and coverage information"
+    ],
+    "outputs": [
+      "Transport-network exploration",
+      "Stations and terminal connections",
+      "Vehicle reports and coverage information"
+    ],
+    "learned": "Exploring how interactive geospatial interfaces communicate data, scenarios and interpretation limits.",
+    "links": {
+      "Go to Site": "https://malaysia-transit-live.netlify.app/",
+      "View Code": "https://github.com/eqal11/malaysia-transit-live"
+    },
+    "gallery": [
+      {
+        "label": "Project overview",
+        "caption": "Designed project cover, not a screenshot. Select Go to Site to explore the published application.",
+        "src": "assets/projects/new-projects/malaysia-transit-live.svg"
+      }
+    ],
+    "previewLabel": "AI-assisted project"
+  },
+  {
+    "id": "last-meter-delivery",
+    "title": "Last-Meter Delivery 3D",
+    "year": "2026",
+    "location": "Kuala Lumpur",
+    "categoryLabel": "3D Web GIS / AI-assisted Development",
+    "categories": [
+      "web-gis",
+      "gis",
+      "ai-assisted",
+      "spatial-analysis"
+    ],
+    "tools": [
+      "3D Visualization",
+      "Indoor Navigation",
+      "Simulation"
+    ],
+    "description": "A vertical-addressing and indoor-navigation simulator exploring the final metres of a delivery. Select a demonstration building, explore floors and try different user roles.",
+    "role": "Personal vibe-coding project developed with AI assistance, focused on the application concept and iterative refinement of the interface.",
+    "methodology": [
+      "AI-assisted prototyping and iterative development",
+      "Demonstration buildings and floor exploration",
+      "Explorer, food-rider and courier roles",
+      "Map-pin and camera controls"
+    ],
+    "outputs": [
+      "Demonstration buildings and floor exploration",
+      "Explorer, food-rider and courier roles",
+      "Map-pin and camera controls"
+    ],
+    "learned": "Exploring how interactive geospatial interfaces communicate data, scenarios and interpretation limits.",
+    "links": {
+      "Go to Site": "https://last-meter-delivery-kl.netlify.app/"
+    },
+    "gallery": [
+      {
+        "label": "Project overview",
+        "caption": "Designed project cover, not a screenshot. Select Go to Site to explore the published application.",
+        "src": "assets/projects/new-projects/last-meter-delivery.svg"
+      }
+    ],
+    "previewLabel": "AI-assisted project"
+  },
+  {
+    "id": "site-selection-malaysia",
+    "title": "Site Selection Malaysia",
+    "year": "2026",
+    "location": "Malaysia",
+    "categoryLabel": "Spatial Decision Support / AI-assisted Development",
+    "categories": [
+      "web-gis",
+      "gis",
+      "ai-assisted",
+      "spatial-analysis"
+    ],
+    "tools": [
+      "Open Geospatial Data",
+      "Weighted Criteria",
+      "Scenario Exploration"
+    ],
+    "description": "Explore business-location suitability using open geospatial data. Adjust city, business type and criterion weights to compare scenarios; this supports exploration rather than guaranteeing business performance.",
+    "role": "Personal vibe-coding project developed with AI assistance, focused on the application concept and iterative refinement of the interface.",
+    "methodology": [
+      "AI-assisted prototyping and iterative development",
+      "City and business-type selection",
+      "Adjustable criterion weights",
+      "Shareable scenario URL"
+    ],
+    "outputs": [
+      "City and business-type selection",
+      "Adjustable criterion weights",
+      "Shareable scenario URL"
+    ],
+    "learned": "Exploring how interactive geospatial interfaces communicate data, scenarios and interpretation limits.",
+    "links": {
+      "Go to Site": "https://site-selection-malaysia.netlify.app/#city=kuala-lumpur&business=cafe&weights=25%2C20%2C20%2C15%2C10%2C10"
+    },
+    "gallery": [
+      {
+        "label": "Project overview",
+        "caption": "Designed project cover, not a screenshot. Select Go to Site to explore the published application.",
+        "src": "assets/projects/new-projects/site-selection-malaysia.svg"
+      }
+    ],
+    "previewLabel": "AI-assisted project"
+  },
+  {
+    "id": "kl-corporate-explorer",
+    "title": "KL Corporate District 3D Explorer",
+    "year": "2026",
+    "location": "Kuala Lumpur",
+    "categoryLabel": "3D Urban Exploration / AI-assisted Development",
+    "categories": [
+      "web-gis",
+      "gis",
+      "ai-assisted",
+      "data-visualization"
+    ],
+    "tools": [
+      "CesiumJS",
+      "3D City Visualization",
+      "Urban Exploration"
+    ],
+    "description": "Explore six Kuala Lumpur corporate districts in 3D, compare landmark heights and investigate rail connections and urban shadows through an interactive city interface.",
+    "role": "Personal vibe-coding project developed with AI assistance, focused on the application concept and iterative refinement of the interface.",
+    "methodology": [
+      "AI-assisted prototyping and iterative development",
+      "Six corporate districts",
+      "Landmark-height comparisons",
+      "Rail connections and urban shadows"
+    ],
+    "outputs": [
+      "Six corporate districts",
+      "Landmark-height comparisons",
+      "Rail connections and urban shadows"
+    ],
+    "learned": "Exploring how interactive geospatial interfaces communicate data, scenarios and interpretation limits.",
+    "links": {
+      "Go to Site": "https://kl-corporate-explorer.netlify.app/#klcc"
+    },
+    "gallery": [
+      {
+        "label": "Project overview",
+        "caption": "Designed project cover, not a screenshot. Select Go to Site to explore the published application.",
+        "src": "assets/projects/new-projects/kl-corporate-explorer.svg"
+      }
+    ],
+    "previewLabel": "AI-assisted project"
+  }
+]);
+
 const CERTS = [
   {name:'Web GIS Development', year:'2026', tags:['2026','web-gis'], file:'assets/certificates/webGIS_shazwan_UDEMY.jpg'},
   {name:'Grab GeoStars', year:'2025', tags:['2025','gis'], file:'assets/certificates/GrabGeoStars_shazwan.pdf'},
@@ -150,8 +414,8 @@ const hamburger = document.getElementById('hamburger');
 const mobileMenu = document.getElementById('mobile-menu');
 const overlay = document.getElementById('overlay');
 const mobileClose = document.getElementById('mobile-close');
-function openMenu(){ mobileMenu.classList.add('open'); overlay.classList.add('open'); }
-function closeMenu(){ mobileMenu.classList.remove('open'); overlay.classList.remove('open'); }
+function openMenu(){ mobileMenu.inert=false;mobileMenu.classList.add('open');overlay.classList.add('open');hamburger.setAttribute('aria-expanded','true');document.body.style.overflow='hidden';mobileClose.focus(); }
+function closeMenu(){ mobileMenu.classList.remove('open');overlay.classList.remove('open');mobileMenu.inert=true;hamburger.setAttribute('aria-expanded','false');document.body.style.overflow='';hamburger.focus(); }
 hamburger.addEventListener('click', openMenu);
 mobileClose.addEventListener('click', closeMenu);
 overlay.addEventListener('click', closeMenu);
@@ -161,7 +425,7 @@ const navLinks = document.querySelectorAll('[data-nav]');
 const sections = ['home','about','skills','experience','projects','achievements','contact'].map(id => document.getElementById(id));
 window.addEventListener('scroll', () => {
   let current = sections[0].id;
-  sections.forEach(sec => { if (window.scrollY >= sec.offsetTop - 140) current = sec.id; });
+  [...sections].sort((a,b)=>a.offsetTop-b.offsetTop).forEach(sec => { if (window.scrollY >= sec.offsetTop - 140) current = sec.id; });
   navLinks.forEach(a => a.classList.toggle('active', a.getAttribute('href') === '#' + current));
 });
 
@@ -170,15 +434,6 @@ document.getElementById('backtotop').addEventListener('click', () => window.scro
 /* =========================================================
    HERO MAP (decorative)
    ========================================================= */
-const heroMap = L.map('hero-map', {zoomControl:false, attributionControl:true, dragging:false, scrollWheelZoom:false, doubleClickZoom:false, boxZoom:false, keyboard:false}).setView([4.2, 108.5], 5.2);
-L.tileLayer('https://{s}.basemaps.cartocdn.com/dark_all/{z}/{x}/{y}{r}.png', {
-  attribution:'&copy; OpenStreetMap contributors &copy; CARTO', maxZoom:12
-}).addTo(heroMap);
-const decorMarkers = [[3.14,101.69],[1.49,103.74],[5.41,100.33],[5.97,116.07],[2.19,102.25]];
-decorMarkers.forEach(c => {
-  L.circleMarker(c, {radius:5, color:'#4fd8e8', weight:1.5, fillColor:'#4fd8e8', fillOpacity:0.55}).addTo(heroMap);
-});
-
 /* =========================================================
    IMAGE HELPERS
    Images always render UNCROPPED (object-fit: contain) so the
@@ -195,37 +450,28 @@ function fullImg(src, alt){
    ========================================================= */
 const grid = document.getElementById('projects-grid');
 function renderProjects(list){
-  grid.innerHTML = list.map((p) => `
-    <div class="project-card reveal in" data-id="${p.id}">
-      <div class="pc-thumb">
-        ${fullImg(p.gallery[0].src, p.title)}
-        <div class="thumb-label">${p.gallery.length} evidence images</div>
-      </div>
-      <div class="pc-body">
-        <div class="pc-meta"><span class="cat">${p.categoryLabel.split(' / ')[0]}</span><span>${p.year}</span></div>
-        <div class="pc-title">${p.title}</div>
-        <div class="pc-desc">${p.description}</div>
-        <div class="pc-tools">${p.tools.map(t=>`<span>${t}</span>`).join('')}</div>
-        <div class="pc-actions">
-          <div class="pc-view">View Project <i class="fa-solid fa-arrow-right"></i></div>
-          ${p.links && p.links['Go to Site'] ? `<a class="pc-site" href="${p.links['Go to Site']}" target="_blank" rel="noopener noreferrer">Go to Site <i class="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i></a>` : ''}
-        </div>
-      </div>
-    </div>
-  `).join('');
-  grid.querySelectorAll('.project-card').forEach(card => {
-    card.addEventListener('click', (event) => {
-      if(event.target.closest('a')) return;
-      openModal(card.dataset.id);
-    });
-  });
+  const academic=list.filter(p=>!p.categories.includes('ai-assisted'));
+  const lab=list.filter(p=>p.categories.includes('ai-assisted'));
+  function group(items,title,note,number){
+    if(!items.length)return '';
+    return '<div class="collection-heading"><span class="collection-no">'+number+'</span><div><h3>'+title+'</h3><p>'+note+'</p></div><span class="collection-count">'+items.length+' projects</span></div>'+items.map(p=>
+      '<article class="project-card reveal in" data-id="'+p.id+'"><button class="project-preview" type="button" data-project="'+p.id+'" aria-label="View details: '+p.title.replaceAll('"','&quot;')+'"><div class="pc-thumb">'+fullImg(p.gallery[0].src,p.title)+'<span class="preview-open">Explore project ↗</span></div></button><div class="pc-body"><div class="pc-meta"><span class="cat">'+p.categoryLabel.split(' / ')[0]+'</span><span>'+p.year+'</span></div><h4 class="pc-title">'+p.title+'</h4><p class="pc-desc">'+p.description+'</p><div class="pc-tools">'+p.tools.map(t=>'<span>'+t+'</span>').join('')+'</div><div class="pc-actions"><button type="button" class="pc-view" data-project="'+p.id+'">View Project <span aria-hidden="true">↗</span></button>'+Object.entries(p.links||{}).map(([label,url])=>'<a class="pc-site" href="'+url+'" target="_blank" rel="noopener noreferrer">'+label+' <span aria-hidden="true">↗</span></a>').join('')+'</div></div></article>'
+    ).join('');
+  }
+  grid.innerHTML=group(academic,'Academic & university projects','Research, coursework and geospatial evidence.','01')+group(lab,'Geospatial Application Studio','Personal explorations developed with AI assistance.','02');
+  if(!list.length)grid.innerHTML='<div class="empty-state"><h3>No matching projects</h3><p>Try a different keyword or select All to explore the collection.</p><button class="btn btn-primary" id="reset-search">Reset filters</button></div>';
+  grid.querySelectorAll('[data-project]').forEach(button=>button.addEventListener('click',()=>openModal(button.dataset.project)));
+  const reset=document.getElementById('reset-search');
+  if(reset)reset.onclick=()=>{activeFilter='all';searchTerm='';document.getElementById('project-search').value='';document.querySelector('#filter-tabs [data-filter="all"]').click();};
+  const status=document.getElementById('project-status');
+  if(status)status.textContent=list.length+' projects · Academic work first';
 }
 renderProjects(PROJECTS);
 
 /* filters + search */
 let activeFilter = 'all', searchTerm = '';
 function applyFilters(){
-  let list = PROJECTS.filter(p => activeFilter==='all' || p.categories.includes(activeFilter));
+  let list = PROJECTS.filter(p => activeFilter==='all' || (activeFilter==='academic' ? !p.categories.includes('ai-assisted') : p.categories.includes(activeFilter)));
   if(searchTerm.trim()){
     const q = searchTerm.toLowerCase();
     list = list.filter(p => p.title.toLowerCase().includes(q) || p.description.toLowerCase().includes(q) || p.tools.join(' ').toLowerCase().includes(q));
@@ -249,14 +495,20 @@ document.getElementById('project-search').addEventListener('input', e => {
    ========================================================= */
 const modalOverlay = document.getElementById('project-modal');
 let currentIndex = 0;
+let modalReturnFocus;
 function openModal(id){
+  modalReturnFocus=document.activeElement;
+  modalOverlay.inert=false;
   currentIndex = PROJECTS.findIndex(p=>p.id===id);
   fillModal(PROJECTS[currentIndex]);
   modalOverlay.classList.add('open');
+  document.getElementById('modal-close').focus();
   document.body.style.overflow = 'hidden';
 }
 function closeModal(){
   modalOverlay.classList.remove('open');
+  modalOverlay.inert=true;
+  if(modalReturnFocus)modalReturnFocus.focus();
   document.body.style.overflow = '';
 }
 function fillModal(p){
@@ -296,18 +548,22 @@ let lightboxState = null;
 const lb = document.createElement('div');
 lb.style.cssText = 'position:fixed; inset:0; background:rgba(4,8,13,0.94); z-index:400; display:none; align-items:center; justify-content:center; flex-direction:column;';
 lb.innerHTML = `
-  <button id="lb-close" style="position:absolute; top:20px; right:20px; width:40px; height:40px; border-radius:8px; border:1px solid var(--line-strong); background:var(--panel); color:var(--text);"><i class="fa-solid fa-xmark"></i></button>
+  <button id="lb-close" aria-label="Close image viewer" style="position:absolute; top:20px; right:20px; width:40px; height:40px; border-radius:8px; border:1px solid var(--line-strong); background:var(--panel); color:var(--text);"><i class="fa-solid fa-xmark"></i></button>
   <div id="lb-image-wrap" style="width:min(88vw,900px); height:min(72vh,600px); background:var(--panel); border:1px solid var(--line-strong); border-radius:12px; display:flex; align-items:center; justify-content:center; overflow:hidden;"></div>
   <div style="margin-top:18px; text-align:center; font-family:'JetBrains Mono',monospace; font-size:13px; color:var(--text-dim); max-width:80vw;">
     <div id="lb-counter"></div><div id="lb-caption" style="margin-top:6px; font-size:14px; color:var(--text);"></div>
   </div>
-  <button id="lb-prev" style="position:absolute; left:24px; top:50%; transform:translateY(-50%); width:44px; height:44px; border-radius:50%; border:1px solid var(--line-strong); background:var(--panel); color:var(--text);"><i class="fa-solid fa-chevron-left"></i></button>
-  <button id="lb-next" style="position:absolute; right:24px; top:50%; transform:translateY(-50%); width:44px; height:44px; border-radius:50%; border:1px solid var(--line-strong); background:var(--panel); color:var(--text);"><i class="fa-solid fa-chevron-right"></i></button>
+  <button id="lb-prev" aria-label="Previous image" style="position:absolute; left:24px; top:50%; transform:translateY(-50%); width:44px; height:44px; border-radius:50%; border:1px solid var(--line-strong); background:var(--panel); color:var(--text);"><i class="fa-solid fa-chevron-left"></i></button>
+  <button id="lb-next" aria-label="Next image" style="position:absolute; right:24px; top:50%; transform:translateY(-50%); width:44px; height:44px; border-radius:50%; border:1px solid var(--line-strong); background:var(--panel); color:var(--text);"><i class="fa-solid fa-chevron-right"></i></button>
 `;
+lb.id='image-lightbox';lb.setAttribute('role','dialog');lb.setAttribute('aria-modal','true');lb.setAttribute('aria-label','Project image viewer');
 document.body.appendChild(lb);
+let lightboxReturnFocus;
+function closeLightbox(){lb.style.display='none';if(lightboxReturnFocus)lightboxReturnFocus.focus();}
 function openLightbox(p, idx){
+  lightboxReturnFocus=document.activeElement;
   lightboxState = {p, idx};
-  renderLightbox(); lb.style.display='flex';
+  renderLightbox();lb.style.display='flex';document.getElementById('lb-close').focus();
 }
 function renderLightbox(){
   const {p, idx} = lightboxState;
@@ -315,12 +571,12 @@ function renderLightbox(){
   document.getElementById('lb-caption').textContent = `${p.gallery[idx].label} — ${p.gallery[idx].caption}`;
   document.getElementById('lb-image-wrap').innerHTML = fullImg(p.gallery[idx].src, p.gallery[idx].label);
 }
-document.getElementById('lb-close').addEventListener('click', ()=> lb.style.display='none');
+document.getElementById('lb-close').addEventListener('click',closeLightbox);
 document.getElementById('lb-prev').addEventListener('click', ()=>{ lightboxState.idx = (lightboxState.idx-1+lightboxState.p.gallery.length)%lightboxState.p.gallery.length; renderLightbox(); });
 document.getElementById('lb-next').addEventListener('click', ()=>{ lightboxState.idx = (lightboxState.idx+1)%lightboxState.p.gallery.length; renderLightbox(); });
 document.addEventListener('keydown', e => {
   if(lb.style.display==='flex'){
-    if(e.key==='Escape') lb.style.display='none';
+    if(e.key==='Escape')closeLightbox();
     if(e.key==='ArrowLeft') document.getElementById('lb-prev').click();
     if(e.key==='ArrowRight') document.getElementById('lb-next').click();
   } else if(modalOverlay.classList.contains('open') && e.key==='Escape'){
@@ -335,7 +591,7 @@ const certGrid = document.getElementById('cert-grid');
 function renderCerts(list){
   certGrid.innerHTML = list.map(c => `
     <div class="cert-card reveal in">
-      <div class="cert-thumb">${fullImg(c.file, c.name)}</div>
+      <div class="cert-thumb">${(/\.pdf$/i.test(c.file) ? '<div class="document-cover"><i class="fa-regular fa-file-lines" aria-hidden="true"></i><span>CERTIFICATE DOCUMENT</span><strong>'+c.name+'</strong><small>PDF / View certificate ↗</small></div>' : fullImg(c.file, c.name))}</div>
       <div class="cert-body">
         <div class="cert-year">${c.year}</div>
         <div class="cert-name">${c.name}</div>
