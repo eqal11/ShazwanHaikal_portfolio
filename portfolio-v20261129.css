@@ -1,5 +1,5 @@
 /* =========================================================
-   Portfolio stylesheet (v20261128)
+   Portfolio stylesheet (v20261129)
    Dark geospatial identity: navy base taken from the project
    covers, pale lime for actions, teal for map marks.
    ========================================================= */
@@ -329,6 +329,7 @@ h1, h2, h3, h4 { font-family: var(--font-display); font-weight: 600; line-height
 .card-body { display: flex; flex-direction: column; flex: 1; padding: var(--s-5); }
 .card-meta { display: flex; justify-content: space-between; align-items: center; gap: var(--s-3); font-size: var(--fs-100); color: var(--text-faint); }
 .card-title { margin-top: var(--s-3); font-size: var(--fs-400); line-height: 1.3; }
+.card-subject { margin-top: var(--s-2); font-size: var(--fs-200); color: var(--contour); font-weight: 500; }
 .card-desc { margin-top: var(--s-2); color: var(--text-dim); font-size: var(--fs-200); line-height: 1.6; display: -webkit-box; -webkit-line-clamp: 3; -webkit-box-orient: vertical; overflow: hidden; }
 .card .tech { margin-top: var(--s-4); }
 .card-actions { display: flex; align-items: center; justify-content: space-between; gap: var(--s-3); flex-wrap: wrap; margin-top: auto; padding-top: var(--s-5); }

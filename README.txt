@@ -3,18 +3,18 @@ Live site: https://eqal11.github.io/ShazwanHaikal_portfolio/
 
 FILES
   index.html                    page structure, meta tags, JSON-LD
-  portfolio-v20261128.css       all styling (single stylesheet)
-  portfolio-app-v20261128.js    project and certificate data, cards, filters,
+  portfolio-v20261129.css       all styling (single stylesheet)
+  portfolio-app-v20261129.js    project and certificate data, cards, filters,
                                 search, project dialog, image viewer
-  portfolio-ui-v20261128.js     header, navigation, mobile menu, contact form
+  portfolio-ui-v20261129.js     header, navigation, mobile menu, contact form
   favicon.svg, assets/og-image.jpg   browser icon and social preview image
 
-The version suffix (v20261128) is there so browsers fetch fresh files after an
+The version suffix (v20261129) is there so browsers fetch fresh files after an
 update. When you change the CSS or JS, rename the file with a new date and
 update the matching <link> or <script> tag in index.html.
 
 ADDING OR EDITING PROJECTS
-  Open portfolio-app-v20261128.js. Projects live in three places:
+  Open portfolio-app-v20261129.js. Projects live in three places:
     ENGINEERING_PROJECTS  Geospatial Engineering & Web GIS (featured, shown first)
     PROJECTS              academic projects, then AI-assisted studio projects
   Cards, filter counts, the status line and the stats section are all

@@ -1,5 +1,5 @@
 /* =========================================================
-   Portfolio data and project UI (v20261128)
+   Portfolio data and project UI (v20261129)
    Edit PROJECTS / ENGINEERING_PROJECTS / CERTS below; the page
    (cards, counts, filters, stats) is generated from this data.
    ========================================================= */
@@ -114,6 +114,7 @@ const PROJECTS = [
     title: "Monitoring Wind Speed and Direction in Sarawak",
     year: "2025",
     categoryLabel: "Environmental Data Analysis / Remote Sensing / Geospatial Visualization",
+    subject: "Non-Imaging Remote Sensing",
     categories: ["environmental", "remote-sensing", "data-visualization"],
     tools: ["GIS", "Remote Sensing", "Environmental Data"],
     description: "Analysed wind speed and wind direction patterns in Sarawak using environmental and spatial data to visualize geographic variation and identify spatial patterns.",
@@ -458,7 +459,6 @@ const ENGINEERING_PROJECTS = [
     tools: ["React", "TypeScript", "Vite", "Tailwind CSS", "Leaflet", "Turf.js", "Recharts", "PostgreSQL", "PostGIS", "Supabase", "Zod", "Vitest", "Cloudflare Pages"],
     keywords: ["Utility Web GIS", "PostGIS Spatial Analysis", "Asset Management", "Open Data Pipeline", "Row Level Security", "Audit Logging"],
     description: "A full-stack Web GIS for electricity infrastructure asset management covering all nine districts of Selangor, Malaysia. It manages 7,664 real OpenStreetMap power assets with full data provenance. Users can map, filter, analyse and report on substations, transmission lines, towers and transformers. All spatial analysis runs server-side in PostGIS. Access control, data-integrity rules and audit logging are enforced in the database. Built only with real open data.",
-    disclaimer: "Independent portfolio project, not affiliated with TNB or any utility company.",
     role: "Independent portfolio project. Designed and built the full stack, from the open-data pipeline and PostGIS database to the mapping interface.",
     methodology: [
       "Server-side PostGIS analysis: geodesic buffers, KNN nearest-asset search, point-in-polygon, density choropleths",
@@ -610,6 +610,7 @@ function card(p) {
     <div class="card-body">
       <p class="card-meta"><span class="chip chip--cat">${esc(p.categoryLabel.split(" / ")[0])}</span><span>${esc(p.year)}</span></p>
       <h4 class="card-title">${esc(p.title)}</h4>
+      ${p.subject ? `<p class="card-subject">Subject: ${esc(p.subject)}</p>` : ""}
       <p class="card-desc">${esc(p.description)}</p>
       ${chipList(p.tools, 3, "tech", "Tools")}
       <div class="card-actions">
@@ -709,7 +710,7 @@ function fillModal(p) {
       <figcaption>${esc(g0.caption)}</figcaption>
     </figure>
     <div class="modal-body">
-      <p class="modal-meta"><span class="chip chip--cat">${esc(p.categoryLabel)}</span><span>${esc(p.year)}</span>${p.location ? `<span>${esc(p.location)}</span>` : ""}</p>
+      <p class="modal-meta"><span class="chip chip--cat">${esc(p.categoryLabel)}</span><span>${esc(p.year)}</span>${p.location ? `<span>${esc(p.location)}</span>` : ""}${p.subject ? `<span>Subject: ${esc(p.subject)}</span>` : ""}</p>
       <h2 id="modal-title" class="modal-title">${esc(p.title)}</h2>
       ${p.disclaimer ? `<p class="note note--warn">${icon("info")}${esc(p.disclaimer)}</p>` : ""}
       <section class="modal-section"><h3>Overview</h3><p>${esc(p.description)}</p>${p.dataNote ? `<p class="note">${icon("info")}${esc(p.dataNote)}</p>` : ""}<p>${esc(p.role)}</p></section>
