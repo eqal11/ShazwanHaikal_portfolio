@@ -2,196 +2,288 @@
 <html lang="en">
 <head>
 <meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Mohamad Shazwan Haikal | Geoinformatics Graduate | GIS & Web GIS Portfolio</title>
-<meta name="description" content="Portfolio of Mohamad Shazwan Haikal, a Geoinformatics graduate from Universiti Teknologi Malaysia with project experience in GIS, remote sensing, spatial analysis and Web GIS development.">
-<meta name="keywords" content="Geoinformatics, GIS, GIS Analyst, GIS Executive, Geospatial, Remote Sensing, Web GIS, Spatial Analysis, ArcGIS, QGIS, Leaflet.js, UTM, Malaysia">
+<meta name="description" content="Portfolio of Mohamad Shazwan Haikal, a Geoinformatics graduate from Universiti Teknologi Malaysia. 15 GIS, remote sensing, spatial analysis and Web GIS projects, including 3D digital twins, PostGIS asset management and live flight tracking.">
+<meta name="theme-color" content="#0b1622">
+<meta name="color-scheme" content="dark">
+<link rel="canonical" href="https://eqal11.github.io/ShazwanHaikal_portfolio/">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Mohamad Shazwan Haikal">
+<meta property="og:title" content="Mohamad Shazwan Haikal | GIS & Web GIS Portfolio">
+<meta property="og:description" content="Geoinformatics graduate building Web GIS, spatial analysis and remote sensing projects in Malaysia.">
+<meta property="og:url" content="https://eqal11.github.io/ShazwanHaikal_portfolio/">
+<meta property="og:image" content="https://eqal11.github.io/ShazwanHaikal_portfolio/assets/og-image.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="3D view of Kuala Lumpur from the Klang Valley Digital Twin project">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Mohamad Shazwan Haikal | GIS & Web GIS Portfolio">
+<meta name="twitter:description" content="Geoinformatics graduate building Web GIS, spatial analysis and remote sensing projects in Malaysia.">
+<meta name="twitter:image" content="https://eqal11.github.io/ShazwanHaikal_portfolio/assets/og-image.jpg">
+<meta name="twitter:image:alt" content="3D view of Kuala Lumpur from the Klang Valley Digital Twin project">
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Person",
+  "name": "Mohamad Shazwan Haikal bin Sartunis",
+  "alternateName": "Mohamad Shazwan Haikal",
+  "url": "https://eqal11.github.io/ShazwanHaikal_portfolio/",
+  "image": "https://eqal11.github.io/ShazwanHaikal_portfolio/assets/og-image.jpg",
+  "jobTitle": "Geoinformatics Graduate",
+  "description": "Geoinformatics graduate with experience in GIS analysis, remote sensing, spatial analysis and Web GIS development.",
+  "alumniOf": { "@type": "CollegeOrUniversity", "name": "Universiti Teknologi Malaysia" },
+  "address": { "@type": "PostalAddress", "addressRegion": "Selangor", "addressCountry": "MY" },
+  "knowsAbout": ["Geographic Information Systems", "Web GIS", "Remote Sensing", "Spatial Analysis", "PostGIS", "CesiumJS"],
+  "sameAs": ["https://www.linkedin.com/in/mohamad-shazwan-haikal-71a690334/", "https://github.com/eqal11"]
+}
+</script>
+
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
-<link rel="stylesheet" href="style.css">
-<link rel="stylesheet" href="studio.css">
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,600;12..96,700&family=IBM+Plex+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="portfolio-v20261128.css">
 </head>
 <body>
-<a class="skip-link" href="#projects">Skip to projects</a>
-<div class="bg-grid"></div>
+<a class="skip-link" href="#main">Skip to main content</a>
+
+<!-- Icon sprite (inline so icons never depend on a CDN) -->
+<svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
+  <defs>
+    <symbol id="i-x" viewBox="0 0 24 24"><path d="M6 6l12 12M18 6L6 18"/></symbol>
+    <symbol id="i-menu" viewBox="0 0 24 24"><path d="M4 7h16M4 12h16M4 17h16"/></symbol>
+    <symbol id="i-search" viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/></symbol>
+    <symbol id="i-external" viewBox="0 0 24 24"><path d="M7 17L17 7M9 7h8v8"/></symbol>
+    <symbol id="i-arrow-left" viewBox="0 0 24 24"><path d="M19 12H5M11 18l-6-6 6-6"/></symbol>
+    <symbol id="i-arrow-right" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></symbol>
+    <symbol id="i-arrow-up" viewBox="0 0 24 24"><path d="M12 19V5M6 11l6-6 6 6"/></symbol>
+    <symbol id="i-chevron-left" viewBox="0 0 24 24"><path d="M15 18l-6-6 6-6"/></symbol>
+    <symbol id="i-chevron-right" viewBox="0 0 24 24"><path d="M9 18l6-6-6-6"/></symbol>
+    <symbol id="i-code" viewBox="0 0 24 24"><path d="M8 7l-5 5 5 5M16 7l5 5-5 5"/></symbol>
+    <symbol id="i-info" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 11v5M12 8v.01"/></symbol>
+    <symbol id="i-file" viewBox="0 0 24 24"><path d="M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8z"/><path d="M14 3v5h5M9 13h6M9 17h4"/></symbol>
+    <symbol id="i-download" viewBox="0 0 24 24"><path d="M12 4v11M7 10l5 5 5-5M5 20h14"/></symbol>
+    <symbol id="i-mail" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/></symbol>
+    <symbol id="i-phone" viewBox="0 0 24 24"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2"/></symbol>
+    <symbol id="i-pin" viewBox="0 0 24 24"><path d="M12 21s-7-6.2-7-12a7 7 0 0 1 14 0c0 5.8-7 12-7 12z"/><circle cx="12" cy="9" r="2.5"/></symbol>
+    <symbol id="i-linkedin" viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="3"/><path d="M8 10v7M8 7v.01M12 17v-7M12 13a3 3 0 0 1 6 0v4"/></symbol>
+  </defs>
+</svg>
 
 <!-- ============ NAVIGATION ============ -->
 <header id="site-header">
-  <nav>
-    <a href="#home" class="logo">SH</a>
-    <ul class="nav-links" id="nav-links">
-      <li><a href="#home" data-nav>Home</a></li>
+  <nav class="nav" aria-label="Primary">
+    <a href="#home" class="logo" aria-label="Mohamad Shazwan Haikal, back to top">SH</a>
+    <ul class="nav-links">
+      <li><a href="#projects" data-nav>Projects</a></li>
       <li><a href="#about" data-nav>About</a></li>
       <li><a href="#skills" data-nav>Skills</a></li>
       <li><a href="#experience" data-nav>Experience</a></li>
-      <li><a href="#projects" data-nav>Projects</a></li>
       <li><a href="#achievements" data-nav>Achievements</a></li>
       <li><a href="#contact" data-nav>Contact</a></li>
     </ul>
     <div class="nav-cta">
-      <a href="#projects" class="btn btn-primary">View My Projects</a>
-      <button class="hamburger" id="hamburger" aria-label="Open menu" aria-expanded="false" aria-controls="mobile-menu"><span></span><span></span><span></span></button>
+      <a href="assets/cv/RESUME_MohamadShazwanHaikal.pdf" target="_blank" rel="noopener" class="btn btn-ghost btn-sm">View CV<span class="sr-only"> (PDF, opens in a new tab)</span></a>
+      <button class="icon-btn hamburger" id="hamburger" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="mobile-menu"><svg class="icon" aria-hidden="true"><use href="#i-menu"></use></svg></button>
     </div>
   </nav>
 </header>
-<div class="overlay" id="overlay"></div>
-<div class="mobile-menu" id="mobile-menu" inert role="dialog" aria-modal="true" aria-label="Navigation menu">
-  <button class="mobile-close" id="mobile-close" aria-label="Close menu"><i class="fa-solid fa-xmark"></i></button>
-  <a href="#home">Home</a>
-  <a href="#about">About</a>
-  <a href="#skills">Skills</a>
-  <a href="#experience">Experience</a>
-  <a href="#projects">Projects</a>
-  <a href="#achievements">Achievements</a>
-  <a href="#contact">Contact</a>
-</div>
+
+<dialog class="mobile-menu" id="mobile-menu" aria-label="Site menu">
+  <button class="icon-btn mobile-close" id="mobile-close" type="button" aria-label="Close menu"><svg class="icon" aria-hidden="true"><use href="#i-x"></use></svg></button>
+  <nav aria-label="Mobile">
+    <a href="#home">Home</a>
+    <a href="#projects">Projects</a>
+    <a href="#about">About</a>
+    <a href="#skills">Skills</a>
+    <a href="#experience">Experience</a>
+    <a href="#achievements">Achievements</a>
+    <a href="#certifications">Certificates</a>
+    <a href="#contact">Contact</a>
+  </nav>
+</dialog>
+
+<main id="main" tabindex="-1">
 
 <!-- ============ HERO ============ -->
-<section class="hero" id="home">
+<section class="hero" id="home" aria-labelledby="hero-title">
   <div class="wrap hero-grid">
-    <div>
-      <div class="availability"><span></span> Open to GIS &amp; Geospatial Opportunities</div><div class="eyebrow">GIS • REMOTE SENSING • WEB GIS • SPATIAL ANALYSIS</div>
-      <p class="hero-name">MOHAMAD SHAZWAN HAIKAL</p><h1>Geoinformatics graduate<br>building <span class="accent">insights from spatial data.</span></h1>
+    <div class="hero-copy">
+      <p class="availability"><span class="pulse" aria-hidden="true"></span>Open to GIS &amp; geospatial opportunities</p>
+      <p class="hero-name">Mohamad Shazwan Haikal</p>
+      <h1 id="hero-title">Geoinformatics graduate building insights from spatial data.</h1>
       <p class="hero-sub">Fresh graduate in Geoinformatics with hands-on experience in GIS analysis, spatial data processing, remote sensing and Web GIS development through internship and academic projects.</p>
       <div class="hero-ctas">
-        <a href="#projects" class="btn btn-primary">Explore Projects</a>
-		<a href="assets/cv/RESUME_MohamadShazwanHaikal.pdf" target="_blank" rel="noopener" class="btn btn-ghost">Download CV</a>      </div>
-      <div class="hero-link">
-        <span>Let's Connect</span>
-        <a href="http://www.linkedin.com/in/mohamad-shazwan-haikal-71a690334/" target="_blank" rel="noopener"><i class="fa-brands fa-linkedin"></i> LinkedIn</a>
+        <a href="#projects" class="btn btn-primary">Explore projects</a>
+        <a href="assets/cv/RESUME_MohamadShazwanHaikal.pdf" target="_blank" rel="noopener" class="btn btn-ghost"><svg class="icon" aria-hidden="true"><use href="#i-download"></use></svg>Download CV<span class="sr-only"> (PDF, opens in a new tab)</span></a>
       </div>
+      <p class="hero-link">Let's connect on <a href="https://www.linkedin.com/in/mohamad-shazwan-haikal-71a690334/" target="_blank" rel="noopener"><svg class="icon" aria-hidden="true"><use href="#i-linkedin"></use></svg>LinkedIn<span class="sr-only"> (opens in a new tab)</span></a></p>
     </div>
-<div class="hero-visual studio-visual">
-<div class="atlas-top"><span>SPATIAL FIELDNOTES</span><span>01 / SELECTED WORK</span></div>
-<a class="atlas-main" href="#projects" aria-label="Explore academic project evidence"><img src="assets/projects/lenggong/lc-25.png" alt="2025 land cover classification map from the Lenggong Geopark academic project" fetchpriority="high"></a>
-<div class="atlas-caption"><span><small>ACADEMIC RESEARCH</small>Lenggong Geopark</span><a href="#projects" aria-label="Explore project collection">↗</a></div>
-<div class="atlas-inset"><img src="assets/projects/ev-charging/main_dashboard.png" alt="EV Charger Dashboard project interface"><span>WEB GIS / JOHOR BAHRU</span></div>
-<div class="atlas-coordinate">SPATIAL ANALYSIS × INTERACTIVE MAPPING</div></div>
+
+    <figure class="sheet" aria-labelledby="sheet-caption">
+      <div class="sheet-frame">
+        <div class="graticule" aria-hidden="true">
+          <span class="tick t-top" style="--x:.18">101.55°E</span>
+          <span class="tick t-top" style="--x:.5">101.65°E</span>
+          <span class="tick t-top" style="--x:.82">101.75°E</span>
+          <span class="tick t-left" style="--y:.3">3.20°N</span>
+          <span class="tick t-left" style="--y:.72">3.10°N</span>
+        </div>
+        <a class="sheet-map" href="#projects">
+          <img src="assets/projects/klang-valley-digital-twin/overview.webp" alt="3D view of Kuala Lumpur buildings coloured by height in the Klang Valley Digital Twin application" width="1440" height="900" fetchpriority="high" decoding="async">
+        </a>
+        <div class="sheet-inset">
+          <img src="assets/thumbs/projects/lenggong/lc-25.webp" alt="2025 land cover classification map of Lenggong Geopark" width="679" height="960" loading="lazy" decoding="async">
+        </div>
+      </div>
+      <figcaption id="sheet-caption" class="sheet-caption">
+        <span><strong>Klang Valley Digital Twin</strong> 3D Web GIS, live site screenshot</span>
+        <span class="sheet-inset-label">Inset: Lenggong Geopark land cover, 2025</span>
+      </figcaption>
+    </figure>
   </div>
 </section>
 
 <!-- ============ PROJECTS ============ -->
-<section id="projects">
+<section id="projects" aria-labelledby="projects-title">
   <div class="wrap">
-    <div class="section-head reveal">
-      <div class="eyebrow">PROJECTS</div>
-      <h2 class="section-title">A portfolio of spatial thinking<span class="title-dot">.</span></h2>
-      <p class="section-lead">Academic GIS work and personal applications developed with AI assistance. View project details and available galleries, or explore published sites and source code.</p>
+    <div class="section-head">
+      <h2 class="section-title" id="projects-title">A portfolio of spatial thinking</h2>
+      <p class="section-lead">Geospatial engineering builds, academic GIS research and personal Web GIS explorations. Open a project for its technical detail and gallery, or go straight to the live site.</p>
     </div>
-    <div class="filter-bar reveal">
-      <div class="filter-tabs" id="filter-tabs">
-        <button class="filter-tab active" data-filter="all">All</button>
-        <button class="filter-tab" data-filter="ai-assisted">AI-Assisted Development</button>
-        <button class="filter-tab" data-filter="gis">GIS</button>
-        <button class="filter-tab" data-filter="remote-sensing">Remote Sensing</button>
-        <button class="filter-tab" data-filter="web-gis">Web GIS</button>
-        <button class="filter-tab" data-filter="spatial-analysis">Spatial Analysis</button>
-        <button class="filter-tab" data-filter="academic">Academic Projects</button>
+
+    <div class="filter-bar">
+      <div class="filter-tabs" id="filter-tabs" role="group" aria-label="Filter projects by category">
+        <button class="filter-tab" type="button" data-filter="all" aria-pressed="true">All <span class="count">15</span></button>
+        <button class="filter-tab" type="button" data-filter="geospatial-engineering" aria-pressed="false">Geospatial Engineering <span class="count">3</span></button>
+        <button class="filter-tab" type="button" data-filter="web-gis" aria-pressed="false">Web GIS <span class="count">11</span></button>
+        <button class="filter-tab" type="button" data-filter="gis" aria-pressed="false">GIS <span class="count">12</span></button>
+        <button class="filter-tab" type="button" data-filter="spatial-analysis" aria-pressed="false">Spatial Analysis <span class="count">8</span></button>
+        <button class="filter-tab" type="button" data-filter="remote-sensing" aria-pressed="false">Remote Sensing <span class="count">3</span></button>
+        <button class="filter-tab" type="button" data-filter="environmental" aria-pressed="false">Environmental <span class="count">4</span></button>
+        <button class="filter-tab" type="button" data-filter="data-visualization" aria-pressed="false">Data Visualisation <span class="count">6</span></button>
+        <button class="filter-tab" type="button" data-filter="ai-assisted" aria-pressed="false">AI-Assisted Development <span class="count">6</span></button>
+        <button class="filter-tab" type="button" data-filter="academic" aria-pressed="false">Academic Projects <span class="count">6</span></button>
       </div>
       <div class="search-box">
-        <i class="fa-solid fa-magnifying-glass"></i>
-        <input type="text" aria-label="Search projects by title, description or technology" id="project-search" placeholder="Search projects...">
+        <svg class="icon" aria-hidden="true"><use href="#i-search"></use></svg>
+        <label class="sr-only" for="project-search">Search projects by title, description or technology</label>
+        <input type="search" id="project-search" placeholder="Search projects or tools" autocomplete="off">
       </div>
     </div>
-    <p id="project-status" class="project-status" role="status" aria-live="polite">12 projects · Academic work first</p><div class="projects-grid" id="projects-grid"><div class="collection-heading"><span class="collection-no">01</span><div><h3>Academic & university projects</h3><p>Research, coursework and geospatial evidence.</p></div><span class="collection-count">6 projects</span></div><article class="project-card"><a class="project-preview" href="assets/projects/lenggong/lc-15.png" target="_blank" rel="noopener"><div class="pc-thumb"><img src="assets/projects/lenggong/lc-15.png" alt="Assessing Land Cover Changes and Future Land Cover Prediction in Lenggong Geopark Using GIS Analysis" style="width:100%;height:100%;object-fit:contain" loading="lazy"></div></a><div class="pc-body"><div class="pc-meta"><span class="cat">GIS Analysis</span><span>2026</span></div><h4 class="pc-title">Assessing Land Cover Changes and Future Land Cover Prediction in Lenggong Geopark Using GIS Analysis</h4><p class="pc-desc">Multi-temporal land cover analysis of Lenggong Geopark using satellite imagery from 2015–2025, followed by GIS-based modelling to predict future land cover scenarios and examine development pressure surrounding UNESCO Geosites.</p><div class="pc-tools"><span>Google Earth Engine</span><span>QGIS</span><span>MOLUSCE</span><span>GIS</span><span>Satellite Imagery</span></div><div class="pc-actions"><a class="pc-view" href="assets/projects/lenggong/lc-15.png" target="_blank" rel="noopener">View Evidence ↗</a></div></div></article><article class="project-card"><a class="project-preview" href="assets/projects/ev-charging/main_dashboard.png" target="_blank" rel="noopener"><div class="pc-thumb"><img src="assets/projects/ev-charging/main_dashboard.png" alt="Web GIS Dashboard for EV Charging Station Monitoring" style="width:100%;height:100%;object-fit:contain" loading="lazy"></div></a><div class="pc-body"><div class="pc-meta"><span class="cat">Web GIS</span><span>2025</span></div><h4 class="pc-title">Web GIS Dashboard for EV Charging Station Monitoring</h4><p class="pc-desc">Designed and developed an interactive Web GIS dashboard integrating a dataset of 108 EV charging stations for spatial monitoring, visualization, search, and route-based location analysis.</p><div class="pc-tools"><span>Leaflet.js</span><span>HTML</span><span>CSS</span><span>JavaScript</span><span>Bootstrap 5</span><span>MySQL</span><span>PHP</span><span>OpenStreetMap</span></div><div class="pc-actions"><a class="pc-view" href="assets/projects/ev-charging/main_dashboard.png" target="_blank" rel="noopener">View Evidence ↗</a><a class="pc-site" href="https://eqal11.github.io/EV-Charger-Dashboard/" target="_blank" rel="noopener noreferrer">Go to Site ↗</a></div></div></article><article class="project-card"><a class="project-preview" href="assets/projects/datacentre/input_criteria_layer.png" target="_blank" rel="noopener"><div class="pc-thumb"><img src="assets/projects/datacentre/input_criteria_layer.png" alt="GIS-Based Data Centre Site Selection" style="width:100%;height:100%;object-fit:contain" loading="lazy"></div></a><div class="pc-body"><div class="pc-meta"><span class="cat">Spatial Analysis</span><span>2025</span></div><h4 class="pc-title">GIS-Based Data Centre Site Selection</h4><p class="pc-desc">Applied Multi-Criteria Decision Making and Analytical Hierarchy Process to evaluate spatial suitability for data centre development using multiple geographic criteria.</p><div class="pc-tools"><span>QGIS</span><span>GIS</span><span>MCDM</span><span>AHP</span></div><div class="pc-actions"><a class="pc-view" href="assets/projects/datacentre/input_criteria_layer.png" target="_blank" rel="noopener">View Evidence ↗</a></div></div></article><article class="project-card"><a class="project-preview" href="assets/projects/agb/field data collection.jpg" target="_blank" rel="noopener"><div class="pc-thumb"><img src="assets/projects/agb/field data collection.jpg" alt="GIS Training Camp 2 — Above-Ground Biomass Estimation" style="width:100%;height:100%;object-fit:contain" loading="lazy"></div></a><div class="pc-body"><div class="pc-meta"><span class="cat">Remote Sensing</span><span>2025</span></div><h4 class="pc-title">GIS Training Camp 2 — Above-Ground Biomass Estimation</h4><p class="pc-desc">Field and remote sensing-based assessment of above-ground biomass in the UTM Recreational Forest, combining field measurements, allometric equations, spatial analysis and thematic mapping.</p><div class="pc-tools"><span>GIS</span><span>Remote Sensing</span><span>Allometric Equations</span></div><div class="pc-actions"><a class="pc-view" href="assets/projects/agb/field data collection.jpg" target="_blank" rel="noopener">View Evidence ↗</a></div></div></article><article class="project-card"><a class="project-preview" href="assets/projects/poi/main_interface.png" target="_blank" rel="noopener"><div class="pc-thumb"><img src="assets/projects/poi/main_interface.png" alt="Web GIS Application Development — POI System" style="width:100%;height:100%;object-fit:contain" loading="lazy"></div></a><div class="pc-body"><div class="pc-meta"><span class="cat">Web GIS</span><span>2025</span></div><h4 class="pc-title">Web GIS Application Development — POI System</h4><p class="pc-desc">Developed a Web GIS application for managing and visualizing flora and fauna point-of-interest data with spatial database functionality.</p><div class="pc-tools"><span>PHP</span><span>MySQL</span><span>Bootstrap</span><span>Leaflet.js</span></div><div class="pc-actions"><a class="pc-view" href="assets/projects/poi/main_interface.png" target="_blank" rel="noopener">View Evidence ↗</a></div></div></article><article class="project-card"><a class="project-preview" href="assets/projects/sarawak-wind/input_data_visualization.jpg" target="_blank" rel="noopener"><div class="pc-thumb"><img src="assets/projects/sarawak-wind/input_data_visualization.jpg" alt="Monitoring Wind Speed and Direction in Sarawak" style="width:100%;height:100%;object-fit:contain" loading="lazy"></div></a><div class="pc-body"><div class="pc-meta"><span class="cat">Environmental Data Analysis</span><span>2025</span></div><h4 class="pc-title">Monitoring Wind Speed and Direction in Sarawak</h4><p class="pc-desc">Analysed wind speed and wind direction patterns in Sarawak using environmental and spatial data to visualize geographic variation and identify spatial patterns.</p><div class="pc-tools"><span>GIS</span><span>Remote Sensing</span><span>Environmental Data</span></div><div class="pc-actions"><a class="pc-view" href="assets/projects/sarawak-wind/input_data_visualization.jpg" target="_blank" rel="noopener">View Evidence ↗</a></div></div></article><div class="collection-heading"><span class="collection-no">02</span><div><h3>Geospatial Application Studio</h3><p>Personal explorations developed with AI assistance.</p></div><span class="collection-count">6 projects</span></div><article class="project-card"><a class="project-preview" href="assets/projects/new-projects/malaysia-haze-watch.svg" target="_blank" rel="noopener"><div class="pc-thumb"><img src="assets/projects/new-projects/malaysia-haze-watch.svg" alt="Malaysia Haze Watch" style="width:100%;height:100%;object-fit:contain" loading="lazy"></div></a><div class="pc-body"><div class="pc-meta"><span class="cat">Environmental Web GIS</span><span>2026</span></div><h4 class="pc-title">Malaysia Haze Watch</h4><p class="pc-desc">Explore Malaysian haze observations alongside air-pollution, wind and satellite heat-detection context. Station observations and district estimates are distinguished; heat detections do not establish burned area or the cause of haze.</p><div class="pc-tools"><span>Web GIS</span><span>Air Quality</span><span>Satellite Data</span></div><div class="pc-actions"><a class="pc-view" href="assets/projects/new-projects/malaysia-haze-watch.svg" target="_blank" rel="noopener">View Evidence ↗</a><a class="pc-site" href="https://eqal11.github.io/malaysia-haze-watch/" target="_blank" rel="noopener noreferrer">Go to Site ↗</a><a class="pc-site" href="https://github.com/eqal11/malaysia-haze-watch" target="_blank" rel="noopener noreferrer">View Code ↗</a></div></div></article><article class="project-card"><a class="project-preview" href="assets/projects/new-projects/hulu-selangor-nrw.svg" target="_blank" rel="noopener"><div class="pc-thumb"><img src="assets/projects/new-projects/hulu-selangor-nrw.svg" alt="Hulu Selangor NRW Monitor" style="width:100%;height:100%;object-fit:contain" loading="lazy"></div></a><div class="pc-body"><div class="pc-meta"><span class="cat">Utility Web GIS</span><span>2026</span></div><h4 class="pc-title">Hulu Selangor NRW Monitor</h4><p class="pc-desc">A demonstration dashboard for comparing non-revenue water across district metered areas, exploring infrastructure and leak reports, and checking data quality. All utility records and boundaries are synthetic; this is a portfolio demonstration.</p><div class="pc-tools"><span>Leaflet.js</span><span>GeoJSON</span><span>QA/QC</span></div><div class="pc-actions"><a class="pc-view" href="assets/projects/new-projects/hulu-selangor-nrw.svg" target="_blank" rel="noopener">View Evidence ↗</a><a class="pc-site" href="https://eqal11.github.io/hulu-selangor-nrw/" target="_blank" rel="noopener noreferrer">Go to Site ↗</a><a class="pc-site" href="https://github.com/eqal11/hulu-selangor-nrw" target="_blank" rel="noopener noreferrer">View Code ↗</a></div></div></article><article class="project-card"><a class="project-preview" href="assets/projects/new-projects/malaysia-transit-live.svg" target="_blank" rel="noopener"><div class="pc-thumb"><img src="assets/projects/new-projects/malaysia-transit-live.svg" alt="Malaysia Transit Live" style="width:100%;height:100%;object-fit:contain" loading="lazy"></div></a><div class="pc-body"><div class="pc-meta"><span class="cat">Transport Web GIS</span><span>2026</span></div><h4 class="pc-title">Malaysia Transit Live</h4><p class="pc-desc">Explore Malaysian public-transport networks, stations and terminal connections, with vehicle reports where available. The interface communicates live-data coverage rather than implying every service is tracked.</p><div class="pc-tools"><span>Interactive Mapping</span><span>Transit Networks</span><span>Vehicle Reports</span></div><div class="pc-actions"><a class="pc-view" href="assets/projects/new-projects/malaysia-transit-live.svg" target="_blank" rel="noopener">View Evidence ↗</a><a class="pc-site" href="https://malaysia-transit-live.netlify.app/" target="_blank" rel="noopener noreferrer">Go to Site ↗</a><a class="pc-site" href="https://github.com/eqal11/malaysia-transit-live" target="_blank" rel="noopener noreferrer">View Code ↗</a></div></div></article><article class="project-card"><a class="project-preview" href="assets/projects/new-projects/last-meter-delivery.svg" target="_blank" rel="noopener"><div class="pc-thumb"><img src="assets/projects/new-projects/last-meter-delivery.svg" alt="Last-Meter Delivery 3D" style="width:100%;height:100%;object-fit:contain" loading="lazy"></div></a><div class="pc-body"><div class="pc-meta"><span class="cat">3D Web GIS</span><span>2026</span></div><h4 class="pc-title">Last-Meter Delivery 3D</h4><p class="pc-desc">A vertical-addressing and indoor-navigation simulator exploring the final metres of a delivery. Select a demonstration building, explore floors and try different user roles.</p><div class="pc-tools"><span>3D Visualization</span><span>Indoor Navigation</span><span>Simulation</span></div><div class="pc-actions"><a class="pc-view" href="assets/projects/new-projects/last-meter-delivery.svg" target="_blank" rel="noopener">View Evidence ↗</a><a class="pc-site" href="https://last-meter-delivery-kl.netlify.app/" target="_blank" rel="noopener noreferrer">Go to Site ↗</a></div></div></article><article class="project-card"><a class="project-preview" href="assets/projects/new-projects/site-selection-malaysia.svg" target="_blank" rel="noopener"><div class="pc-thumb"><img src="assets/projects/new-projects/site-selection-malaysia.svg" alt="Site Selection Malaysia" style="width:100%;height:100%;object-fit:contain" loading="lazy"></div></a><div class="pc-body"><div class="pc-meta"><span class="cat">Spatial Decision Support</span><span>2026</span></div><h4 class="pc-title">Site Selection Malaysia</h4><p class="pc-desc">Explore business-location suitability using open geospatial data. Adjust city, business type and criterion weights to compare scenarios; this supports exploration rather than guaranteeing business performance.</p><div class="pc-tools"><span>Open Geospatial Data</span><span>Weighted Criteria</span><span>Scenario Exploration</span></div><div class="pc-actions"><a class="pc-view" href="assets/projects/new-projects/site-selection-malaysia.svg" target="_blank" rel="noopener">View Evidence ↗</a><a class="pc-site" href="https://site-selection-malaysia.netlify.app/#city=kuala-lumpur&amp;business=cafe&amp;weights=25%2C20%2C20%2C15%2C10%2C10" target="_blank" rel="noopener noreferrer">Go to Site ↗</a></div></div></article><article class="project-card"><a class="project-preview" href="assets/projects/new-projects/kl-corporate-explorer.svg" target="_blank" rel="noopener"><div class="pc-thumb"><img src="assets/projects/new-projects/kl-corporate-explorer.svg" alt="KL Corporate District 3D Explorer" style="width:100%;height:100%;object-fit:contain" loading="lazy"></div></a><div class="pc-body"><div class="pc-meta"><span class="cat">3D Urban Exploration</span><span>2026</span></div><h4 class="pc-title">KL Corporate District 3D Explorer</h4><p class="pc-desc">Explore six Kuala Lumpur corporate districts in 3D, compare landmark heights and investigate rail connections and urban shadows through an interactive city interface.</p><div class="pc-tools"><span>CesiumJS</span><span>3D City Visualization</span><span>Urban Exploration</span></div><div class="pc-actions"><a class="pc-view" href="assets/projects/new-projects/kl-corporate-explorer.svg" target="_blank" rel="noopener">View Evidence ↗</a><a class="pc-site" href="https://kl-corporate-explorer.netlify.app/#klcc" target="_blank" rel="noopener noreferrer">Go to Site ↗</a></div></div></article></div>
+    <p id="project-status" class="project-status" role="status" aria-live="polite">Showing all 15 projects</p>
+
+    <div class="projects-grid" id="projects-grid">
+      <!-- Static fallback, replaced by portfolio-app script. -->
+      <div class="fallback">
+        <h3>Geospatial Engineering &amp; Web GIS</h3>
+        <ul>
+          <li><a href="https://klang-valley-digital-twin.vercel.app">Klang Valley Digital Twin | 3D Urban &amp; Environmental Observatory</a></li>
+          <li><a href="https://powergrid-intelligence.pages.dev">PowerGrid Intelligence: Electricity Distribution Asset Management &amp; Spatial Intelligence Web GIS</a> (independent portfolio project, not affiliated with TNB or any utility company)</li>
+          <li><a href="https://klia-flight-tracker.pages.dev">KLIA Live Flight Tracker 3D</a></li>
+        </ul>
+        <h3>Academic &amp; university projects</h3>
+        <ul>
+          <li>Assessing Land Cover Changes and Future Land Cover Prediction in Lenggong Geopark Using GIS Analysis</li>
+          <li><a href="https://eqal11.github.io/EV-Charger-Dashboard/">Web GIS Dashboard for EV Charging Station Monitoring</a></li>
+          <li>GIS-Based Data Centre Site Selection</li>
+          <li>GIS Training Camp 2: Above-Ground Biomass Estimation</li>
+          <li>Web GIS Application Development: POI System</li>
+          <li>Monitoring Wind Speed and Direction in Sarawak</li>
+        </ul>
+        <h3>Geospatial Application Studio</h3>
+        <ul>
+          <li><a href="https://eqal11.github.io/malaysia-haze-watch/">Malaysia Haze Watch</a></li>
+          <li><a href="https://eqal11.github.io/hulu-selangor-nrw/">Hulu Selangor NRW Monitor</a></li>
+          <li><a href="https://malaysia-transit-live.netlify.app/">Malaysia Transit Live</a></li>
+          <li><a href="https://last-meter-delivery-kl.netlify.app/">Last-Meter Delivery 3D</a></li>
+          <li><a href="https://site-selection-malaysia.netlify.app/">Site Selection Malaysia</a></li>
+          <li><a href="https://kl-corporate-explorer.netlify.app/#klcc">KL Corporate District 3D Explorer</a></li>
+        </ul>
+      </div>
+    </div>
   </div>
 </section>
 
-
 <!-- ============ ABOUT ============ -->
-<section id="about">
-  <div class="wrap">
-    <div class="about-grid">
-      <div class="reveal">
-        <div class="eyebrow">ABOUT</div>
-        <h2 class="section-title" style="margin-bottom:24px;">Who I am</h2>
-        <div class="about-text">
-          <p>I am a Bachelor of Science in Geoinformatics (Honours) graduate from Universiti Teknologi Malaysia with a CGPA of 3.55.</p>
-          <p>My experience includes GIS analysis, spatial data processing, remote sensing, GIS digitization, QA/QC, spatial modelling and Web GIS development.</p>
-          <p>I gained practical industry exposure during my GIS internship at Lat Connect 60 AI in Damansara Heights, Kuala Lumpur.</p>
-          <p>I am currently seeking opportunities where I can apply my geospatial knowledge while continuing to develop my technical skills.</p>
-        </div>
+<section id="about" aria-labelledby="about-title">
+  <div class="wrap about-grid">
+    <div>
+      <h2 class="section-title" id="about-title">Who I am</h2>
+      <div class="about-text">
+        <p>I am a Bachelor of Science in Geoinformatics (Honours) graduate from Universiti Teknologi Malaysia with a CGPA of 3.55.</p>
+        <p>My experience includes GIS analysis, spatial data processing, remote sensing, GIS digitization, QA/QC, spatial modelling and Web GIS development.</p>
+        <p>I gained practical industry exposure during my GIS internship at Lat Connect 60 AI in Damansara Heights, Kuala Lumpur.</p>
+        <p>I am currently seeking opportunities where I can apply my geospatial knowledge while continuing to develop my technical skills.</p>
       </div>
-      <div class="profile-card reveal">
-        <h3>Mohamad Shazwan Haikal bin Sartunis</h3>
-        <div class="profile-role">Geoinformatics Graduate</div>
-        <div class="profile-row"><span>University</span><span>UTM</span></div>
-        <div class="profile-row"><span>CGPA</span><span>3.55</span></div>
-        <div class="profile-row"><span>Location</span><span>Selangor, Malaysia</span></div>
-        <div class="profile-row"><span>Status</span><span>Seeking GIS roles</span></div>
-      </div>
+    </div>
+    <div class="profile-card">
+      <h3>Mohamad Shazwan Haikal bin Sartunis</h3>
+      <p class="profile-role">Geoinformatics Graduate</p>
+      <dl>
+        <div class="profile-row"><dt>University</dt><dd>UTM</dd></div>
+        <div class="profile-row"><dt>CGPA</dt><dd>3.55</dd></div>
+        <div class="profile-row"><dt>Location</dt><dd>Selangor, Malaysia</dd></div>
+        <div class="profile-row"><dt>Status</dt><dd>Seeking GIS roles</dd></div>
+      </dl>
     </div>
   </div>
 </section>
 
 <!-- ============ STATS ============ -->
-<section class="stats" style="padding-top:0; padding-bottom:0;">
-  <div class="stats-grid">
-    <div class="stat reveal">
-      <div class="stat-num" data-count="1">1</div>
-      <div class="stat-label">GIS Internship</div>
-      <div class="stat-sub">Industry experience</div>
-    </div>
-    <div class="stat reveal">
-      <div class="stat-num"><span data-count="5">5</span>+</div>
-      <div class="stat-label">Major GIS / Web GIS Projects</div>
-    </div>
-    <div class="stat reveal">
-      <div class="stat-num"><span data-count="3">3</span>+</div>
-      <div class="stat-label">GIS / Remote Sensing Domains</div>
-    </div>
-    <div class="stat reveal">
-      <div class="stat-num" data-count="3.55" data-decimal="true">3.55</div>
-      <div class="stat-label">CGPA</div>
-    </div>
-  </div>
+<section class="stats" aria-label="Portfolio at a glance">
+  <dl class="wrap stats-grid">
+    <div class="stat"><dt>GIS internship</dt><dd class="stat-num">1</dd><dd class="stat-sub">Industry experience</dd></div>
+    <div class="stat"><dt>Projects in this portfolio</dt><dd class="stat-num" data-stat="projects">15</dd><dd class="stat-sub">Academic, engineering and studio work</dd></div>
+    <div class="stat"><dt>Published web applications</dt><dd class="stat-num" data-stat="live">10</dd><dd class="stat-sub">Each with a live link</dd></div>
+    <div class="stat"><dt>CGPA</dt><dd class="stat-num">3.55</dd><dd class="stat-sub">BSc Geoinformatics, UTM</dd></div>
+  </dl>
 </section>
 
 <!-- ============ SKILLS ============ -->
-<section id="skills">
+<section id="skills" aria-labelledby="skills-title">
   <div class="wrap">
-    <div class="section-head reveal">
-      <div class="eyebrow">SKILLS</div>
-      <h2 class="section-title">Technical toolkit</h2>
+    <div class="section-head">
+      <h2 class="section-title" id="skills-title">Technical toolkit</h2>
       <p class="section-lead">Tools and methods I've applied across GIS, remote sensing and Web GIS coursework and internship work.</p>
     </div>
     <div class="skills-grid">
-      <div class="skill-cat reveal"><h4><i class="fa-solid fa-map"></i>GIS &amp; Geospatial</h4>
-        <div class="skill-tags"><span class="tag">ArcGIS Pro</span><span class="tag">ArcMap</span><span class="tag">QGIS</span><span class="tag">SuperMap</span><span class="tag">Google Earth Engine</span></div></div>
-      <div class="skill-cat reveal"><h4><i class="fa-solid fa-diagram-project"></i>Spatial Analysis</h4>
-        <div class="skill-tags"><span class="tag">Suitability Analysis</span><span class="tag">MCDM</span><span class="tag">AHP</span><span class="tag">Buffer Analysis</span><span class="tag">Zonal Analysis</span><span class="tag">DEM Terrain Analysis</span><span class="tag">Network Analysis</span><span class="tag">Land Cover Classification</span><span class="tag">Shoreline Change</span></div></div>
-      <div class="skill-cat reveal"><h4><i class="fa-solid fa-satellite-dish"></i>Remote Sensing</h4>
-        <div class="skill-tags"><span class="tag">Satellite Imagery</span><span class="tag">NDVI</span><span class="tag">NDMI</span><span class="tag">NBR</span><span class="tag">Land Cover Classification</span></div></div>
-      <div class="skill-cat reveal"><h4><i class="fa-solid fa-gears"></i>GIS Automation</h4>
-        <div class="skill-tags"><span class="tag">ArcGIS ModelBuilder</span><span class="tag">Basic Python</span></div></div>
-      <div class="skill-cat reveal"><h4><i class="fa-solid fa-code"></i>Web GIS</h4>
-        <div class="skill-tags"><span class="tag">Leaflet.js</span><span class="tag">HTML</span><span class="tag">CSS</span><span class="tag">JavaScript</span><span class="tag">React.js</span><span class="tag">PHP</span><span class="tag">MySQL</span></div></div>
-      <div class="skill-cat reveal"><h4><i class="fa-solid fa-file-lines"></i>Geospatial Data</h4>
-        <div class="skill-tags"><span class="tag">Shapefile</span><span class="tag">GeoJSON</span><span class="tag">KML/KMZ</span><span class="tag">Vector Data</span><span class="tag">Raster Data</span></div></div>
-      <div class="skill-cat reveal"><h4><i class="fa-solid fa-toolbox"></i>Other Tools</h4>
-        <div class="skill-tags"><span class="tag">Excel</span><span class="tag">PowerPoint</span><span class="tag">Canva</span><span class="tag">Ocean Data View</span><span class="tag">FLUS</span></div></div>
-      <div class="skill-cat reveal"><h4><i class="fa-solid fa-robot"></i>AI &amp; Digital Tools</h4>
-        <div class="skill-tags"><span class="tag">Generative AI</span><span class="tag">Prompt Engineering</span><span class="tag">AI-Assisted Research</span><span class="tag">AI-Assisted Coding</span><span class="tag">AI Content Evaluation</span></div></div>
+      <div class="skill-cat"><h3>GIS &amp; Geospatial</h3>
+        <ul class="tags"><li>ArcGIS Pro</li><li>ArcMap</li><li>QGIS</li><li>SuperMap</li><li>Google Earth Engine</li></ul></div>
+      <div class="skill-cat"><h3>Spatial Analysis</h3>
+        <ul class="tags"><li>Suitability Analysis</li><li>MCDM</li><li>AHP</li><li>Buffer Analysis</li><li>Zonal Analysis</li><li>DEM Terrain Analysis</li><li>Network Analysis</li><li>Land Cover Classification</li><li>Shoreline Change</li></ul></div>
+      <div class="skill-cat"><h3>Remote Sensing</h3>
+        <ul class="tags"><li>Satellite Imagery</li><li>NDVI</li><li>NDMI</li><li>NBR</li><li>Land Cover Classification</li></ul></div>
+      <div class="skill-cat"><h3>GIS Automation</h3>
+        <ul class="tags"><li>ArcGIS ModelBuilder</li><li>Basic Python</li></ul></div>
+      <div class="skill-cat"><h3>Web GIS</h3>
+        <ul class="tags"><li>Leaflet.js</li><li>HTML</li><li>CSS</li><li>JavaScript</li><li>React.js</li><li>PHP</li><li>MySQL</li></ul></div>
+      <div class="skill-cat"><h3>Geospatial Data</h3>
+        <ul class="tags"><li>Shapefile</li><li>GeoJSON</li><li>KML/KMZ</li><li>Vector Data</li><li>Raster Data</li></ul></div>
+      <div class="skill-cat"><h3>Other Tools</h3>
+        <ul class="tags"><li>Excel</li><li>PowerPoint</li><li>Canva</li><li>Ocean Data View</li><li>FLUS</li></ul></div>
+      <div class="skill-cat"><h3>AI &amp; Digital Tools</h3>
+        <ul class="tags"><li>Generative AI</li><li>Prompt Engineering</li><li>AI-Assisted Research</li><li>AI-Assisted Coding</li><li>AI Content Evaluation</li></ul></div>
     </div>
   </div>
 </section>
 
 <!-- ============ EXPERIENCE ============ -->
-<section id="experience">
+<section id="experience" aria-labelledby="experience-title">
   <div class="wrap">
-    <div class="section-head reveal">
-      <div class="eyebrow">EXPERIENCE</div>
-      <h2 class="section-title">Industry experience</h2>
+    <div class="section-head">
+      <h2 class="section-title" id="experience-title">Industry experience</h2>
     </div>
-    <div class="exp-card reveal">
+    <article class="exp-card">
       <div class="exp-top">
         <div>
-          <div class="exp-role">GIS Intern</div>
-          <div class="exp-company">Lat Connect 60 AI</div>
+          <h3 class="exp-role">GIS Intern</h3>
+          <p class="exp-company">Lat Connect 60 AI</p>
         </div>
-        <div class="exp-meta">Damansara Heights, Kuala Lumpur<br>July 2025 – October 2025</div>
+        <p class="exp-meta">Damansara Heights, Kuala Lumpur<br><time datetime="2025-07">July 2025</time> to <time datetime="2025-10">October 2025</time></p>
       </div>
       <ul class="exp-list">
         <li>Executed GIS digitization and spatial data processing for agriculture-related applications.</li>
@@ -202,105 +294,68 @@
         <li>Applied remote sensing techniques and received training in above-ground biomass estimation.</li>
         <li>Participated in geospatial and agriculture industry events including AgriMalaysia.</li>
       </ul>
-      <div class="tool-row">
-        <span class="tag">ArcGIS Pro</span><span class="tag">ModelBuilder</span><span class="tag">Remote Sensing</span><span class="tag">Satellite Imagery</span><span class="tag">Spatial Data</span><span class="tag">QA/QC</span>
-      </div>
-    </div>
+      <ul class="tags tool-row" aria-label="Tools used">
+        <li>ArcGIS Pro</li><li>ModelBuilder</li><li>Remote Sensing</li><li>Satellite Imagery</li><li>Spatial Data</li><li>QA/QC</li>
+      </ul>
+    </article>
   </div>
 </section>
 
-<!-- Project detail modal -->
-<div class="modal-overlay" id="project-modal" inert>
-  <div class="modal" role="dialog" aria-modal="true" aria-labelledby="modal-title">
-    <button class="modal-close" id="modal-close" aria-label="Close"><i class="fa-solid fa-xmark"></i></button>
-    <div class="modal-hero" id="modal-hero"><i class="fa-solid fa-map-location-dot" style="font-size:48px; color:var(--text-faint);"></i></div>
-    <div class="modal-body">
-      <div class="modal-meta" id="modal-meta"></div>
-      <div class="modal-title" id="modal-title"></div>
-
-      <div class="modal-section"><h5>Overview</h5><p id="modal-overview"></p></div>
-      <div class="modal-section"><h5>Problem / Objective</h5><p id="modal-objective"></p></div>
-      <div class="modal-section"><h5>My Contribution</h5><p id="modal-contribution"></p></div>
-      <div class="modal-section"><h5>Tools &amp; Technologies</h5><div class="modal-tools" id="modal-tools"></div></div>
-      <div class="modal-section" id="modal-methodology-wrap"><h5>Methodology</h5><div class="methodology" id="modal-methodology"></div></div>
-      <div class="modal-section"><h5>Key Outputs</h5><p id="modal-outputs"></p></div>
-      <div class="modal-section"><h5>Project Evidence Gallery <span style="color:var(--text-faint); font-weight:400; text-transform:none;" id="gallery-count"></span></h5>
-        <div class="gallery-grid" id="modal-gallery"></div>
-      </div>
-      <div class="modal-section" id="modal-links-wrap" style="display:none;"><h5>Links</h5><div class="modal-tools" id="modal-links"></div></div>
-      <div class="modal-section"><h5>Lessons Learned</h5><p id="modal-lessons"></p></div>
-
-      <div class="modal-nav">
-        <button id="modal-prev"><i class="fa-solid fa-arrow-left"></i> Previous project</button>
-        <button id="modal-next">Next project <i class="fa-solid fa-arrow-right"></i></button>
-      </div>
-    </div>
-  </div>
-</div>
-
 <!-- ============ ACHIEVEMENTS ============ -->
-<section id="achievements">
+<section id="achievements" aria-labelledby="achievements-title">
   <div class="wrap">
-    <div class="section-head reveal">
-      <div class="eyebrow">ACHIEVEMENTS</div>
-      <h2 class="section-title">Recognition</h2>
+    <div class="section-head">
+      <h2 class="section-title" id="achievements-title">Recognition</h2>
     </div>
-    <div class="ach-grid">
-      <div class="ach-card reveal">
-        <div class="ach-icon"><i class="fa-solid fa-trophy"></i></div>
-        <div class="ach-title">First Place</div>
-        <div class="ach-sub">Grab GeoStars Competition</div>
-      </div>
-      <div class="ach-card reveal">
-        <div class="ach-icon"><i class="fa-solid fa-medal"></i></div>
-        <div class="ach-title">Third Place</div>
-        <div class="ach-sub">Non-Imaging Remote Sensing Project — "Wind Speed and Direction in Sarawak"</div>
-      </div>
-      <div class="ach-card reveal">
-        <div class="ach-icon"><i class="fa-solid fa-award"></i></div>
-        <div class="ach-title">Dean's List Award</div>
-        <div class="ach-sub">2025 &amp; 2026 — Bachelor of Science in Geoinformatics (Honours)</div>
-      </div>
-    </div>
+    <ul class="ach-grid">
+      <li class="ach-card"><p class="ach-rank">1st</p><h3 class="ach-title">First Place</h3><p class="ach-sub">Grab GeoStars Competition</p></li>
+      <li class="ach-card"><p class="ach-rank">3rd</p><h3 class="ach-title">Third Place</h3><p class="ach-sub">Non-Imaging Remote Sensing Project: “Wind Speed and Direction in Sarawak”</p></li>
+      <li class="ach-card"><p class="ach-rank">2×</p><h3 class="ach-title">Dean's List Award</h3><p class="ach-sub">2025 &amp; 2026, Bachelor of Science in Geoinformatics (Honours)</p></li>
+    </ul>
   </div>
 </section>
 
 <!-- ============ CERTIFICATIONS ============ -->
-<section id="certifications">
+<section id="certifications" aria-labelledby="cert-title">
   <div class="wrap">
-    <div class="section-head reveal">
-      <div class="eyebrow">CERTIFICATIONS &amp; TRAINING</div>
-      <h2 class="section-title">Certificates &amp; training</h2>
+    <div class="section-head">
+      <h2 class="section-title" id="cert-title">Certificates &amp; training</h2>
       <p class="section-lead">Each card links to the actual certificate document.</p>
     </div>
-    <div class="cert-filter reveal" id="cert-filter">
-      <button class="filter-tab active" data-cfilter="all">All</button>
-      <button class="filter-tab" data-cfilter="2026">2026</button>
-      <button class="filter-tab" data-cfilter="2025">2025</button>
-      <button class="filter-tab" data-cfilter="gis">GIS</button>
-      <button class="filter-tab" data-cfilter="web-gis">Web GIS</button>
-      <button class="filter-tab" data-cfilter="data">Data / Analytics</button>
-      <button class="filter-tab" data-cfilter="other">Other Training</button>
+    <div class="filter-tabs cert-filter" id="cert-filter" role="group" aria-label="Filter certificates">
+      <button class="filter-tab" type="button" data-cfilter="all" aria-pressed="true">All</button>
+      <button class="filter-tab" type="button" data-cfilter="2026" aria-pressed="false">2026</button>
+      <button class="filter-tab" type="button" data-cfilter="2025" aria-pressed="false">2025</button>
+      <button class="filter-tab" type="button" data-cfilter="gis" aria-pressed="false">GIS</button>
+      <button class="filter-tab" type="button" data-cfilter="web-gis" aria-pressed="false">Web GIS</button>
+      <button class="filter-tab" type="button" data-cfilter="data" aria-pressed="false">Data / Analytics</button>
+      <button class="filter-tab" type="button" data-cfilter="other" aria-pressed="false">Other Training</button>
     </div>
-    <div class="cert-grid" id="cert-grid"><article class="cert-card"><div class="cert-body"><div class="cert-year">2026</div><h4 class="cert-name">Web GIS Development</h4><a class="cert-view" href="assets/certificates/webGIS_shazwan_UDEMY.jpg" target="_blank" rel="noopener">View Proof ↗</a></div></article><article class="cert-card"><div class="cert-body"><div class="cert-year">2025</div><h4 class="cert-name">Grab GeoStars</h4><a class="cert-view" href="assets/certificates/GrabGeoStars_shazwan.pdf" target="_blank" rel="noopener">View Proof ↗</a></div></article><article class="cert-card"><div class="cert-body"><div class="cert-year">2026</div><h4 class="cert-name">Getting Started with BigQuery GIS for Data Analysts — Google Cloud</h4><a class="cert-view" href="assets/certificates/Coursera_BigQueryGIS.pdf" target="_blank" rel="noopener">View Proof ↗</a></div></article><article class="cert-card"><div class="cert-body"><div class="cert-year">2026</div><h4 class="cert-name">SuperMap Basic Training</h4><a class="cert-view" href="assets/certificates/supermap-basic-training.pdf" target="_blank" rel="noopener">View Proof ↗</a></div></article><article class="cert-card"><div class="cert-body"><div class="cert-year">2026</div><h4 class="cert-name">Talent &amp; Competency Management Course</h4><a class="cert-view" href="assets/certificates/talent-competency-management.pdf" target="_blank" rel="noopener">View Proof ↗</a></div></article><article class="cert-card"><div class="cert-body"><div class="cert-year">2026</div><h4 class="cert-name">Master Microsoft Excel: Apply, Analyze &amp; Visualize Data</h4><a class="cert-view" href="assets/certificates/Coursera_excel.pdf" target="_blank" rel="noopener">View Proof ↗</a></div></article></div>
+    <div class="cert-grid" id="cert-grid">
+      <article class="cert"><div class="cert-body"><p class="cert-year">2026</p><h3 class="cert-name">Web GIS Development</h3><a class="link-ext" href="assets/certificates/webGIS_shazwan_UDEMY.jpg">View certificate</a></div></article>
+      <article class="cert"><div class="cert-body"><p class="cert-year">2025</p><h3 class="cert-name">Grab GeoStars</h3><a class="link-ext" href="assets/certificates/GrabGeoStars_shazwan.pdf">View certificate</a></div></article>
+      <article class="cert"><div class="cert-body"><p class="cert-year">2026</p><h3 class="cert-name">Getting Started with BigQuery GIS for Data Analysts — Google Cloud</h3><a class="link-ext" href="assets/certificates/Coursera_BigQueryGIS.pdf">View certificate</a></div></article>
+      <article class="cert"><div class="cert-body"><p class="cert-year">2026</p><h3 class="cert-name">SuperMap Basic Training</h3><a class="link-ext" href="assets/certificates/supermap-basic-training.pdf">View certificate</a></div></article>
+      <article class="cert"><div class="cert-body"><p class="cert-year">2026</p><h3 class="cert-name">Talent &amp; Competency Management Course</h3><a class="link-ext" href="assets/certificates/talent-competency-management.pdf">View certificate</a></div></article>
+      <article class="cert"><div class="cert-body"><p class="cert-year">2026</p><h3 class="cert-name">Master Microsoft Excel: Apply, Analyze &amp; Visualize Data</h3><a class="link-ext" href="assets/certificates/Coursera_excel.pdf">View certificate</a></div></article>
+    </div>
   </div>
 </section>
 
 <!-- ============ RESUME ============ -->
-<section id="resume">
+<section id="resume" aria-labelledby="resume-title">
   <div class="wrap">
-    <div class="resume-panel reveal">
-      <div class="cv-preview">
-        <i class="fa-solid fa-file-pdf"></i>
-        <span>Mohamad Shazwan Haikal — Curriculum Vitae</span>
+    <div class="resume-panel">
+      <div class="cv-preview" aria-hidden="true">
+        <svg class="icon" aria-hidden="true"><use href="#i-file"></use></svg>
+        <span>Curriculum Vitae, PDF</span>
       </div>
       <div>
-        <div class="eyebrow">RESUME</div>
-        <h3 class="section-title" style="font-size:26px; margin-bottom:12px;">Curriculum Vitae</h3>
-        <p style="color:var(--text-dim); max-width:480px;">View or download my latest CV for a detailed overview of my education, internship experience, technical skills and academic projects.</p>
+        <h2 class="section-title" id="resume-title">Curriculum Vitae</h2>
+        <p>View or download my latest CV for a detailed overview of my education, internship experience, technical skills and academic projects.</p>
         <div class="resume-actions">
-		<a href="assets/cv/RESUME_MohamadShazwanHaikal.pdf" target="_blank" rel="noopener" class="btn btn-primary">View CV</a>          
-		<a href="assets/cv/RESUME_MohamadShazwanHaikal.pdf" download class="btn btn-ghost">Download CV</a>
+          <a href="assets/cv/RESUME_MohamadShazwanHaikal.pdf" target="_blank" rel="noopener" class="btn btn-primary">View CV<span class="sr-only"> (PDF, opens in a new tab)</span></a>
+          <a href="assets/cv/RESUME_MohamadShazwanHaikal.pdf" download class="btn btn-ghost"><svg class="icon" aria-hidden="true"><use href="#i-download"></use></svg>Download CV</a>
         </div>
       </div>
     </div>
@@ -308,53 +363,67 @@
 </section>
 
 <!-- ============ CONTACT ============ -->
-<section id="contact">
-  <div class="wrap">
-    <div class="contact-grid">
-      <div class="reveal">
-        <div class="eyebrow">CONTACT</div>
-        <h2 class="section-title">Let's build something with spatial data.</h2>
-        <p class="section-lead">I am currently seeking opportunities in GIS, geospatial analysis, remote sensing, Web GIS and related fields.</p>
-        <div class="contact-cards">
-          <a class="contact-card" href="mailto:haikals2002@gmail.com"><i class="fa-solid fa-envelope"></i><div><div class="cc-label">EMAIL</div><div class="cc-value">haikals2002@gmail.com</div></div></a>
-          <a class="contact-card" href="tel:+60174578913"><i class="fa-solid fa-phone"></i><div><div class="cc-label">PHONE</div><div class="cc-value">+60 17-457 8913</div></div></a>
-          <div class="contact-card"><i class="fa-solid fa-location-dot"></i><div><div class="cc-label">LOCATION</div><div class="cc-value">Hulu Bernam, Selangor</div></div></div>
-          <a class="contact-card" href="http://www.linkedin.com/in/mohamad-shazwan-haikal-71a690334/" target="_blank" rel="noopener"><i class="fa-brands fa-linkedin"></i><div><div class="cc-label">LINKEDIN</div><div class="cc-value">Mohamad Shazwan Haikal</div></div></a>
-        </div>
-        <div class="open-badge"><span class="dot"></span> Open to GIS &amp; Geospatial Opportunities</div>
-      </div>
-      <form class="reveal" id="contact-form">
-        <div class="form-group"><label for="cf-name">Name</label><input type="text" id="cf-name" required></div>
-        <div class="form-group"><label for="cf-email">Email</label><input type="email" id="cf-email" required></div>
-        <div class="form-group"><label for="cf-msg">Message</label><textarea id="cf-msg" required></textarea></div>
-        <button type="submit" class="btn btn-primary" style="width:100%; justify-content:center;">Continue in Email ↗</button>
-        <p class="form-note">Submitting opens your email app with your message ready to send.</p>
-      </form>
+<section id="contact" aria-labelledby="contact-title">
+  <div class="wrap contact-grid">
+    <div>
+      <h2 class="section-title" id="contact-title">Let's build something with spatial data.</h2>
+      <p class="section-lead">I am currently seeking opportunities in GIS, geospatial analysis, remote sensing, Web GIS and related fields.</p>
+      <ul class="contact-cards">
+        <li><a class="contact-card" href="mailto:haikals2002@gmail.com"><svg class="icon" aria-hidden="true"><use href="#i-mail"></use></svg><span><span class="cc-label">Email</span><span class="cc-value">haikals2002@gmail.com</span></span></a></li>
+        <li><a class="contact-card" href="tel:+60174578913"><svg class="icon" aria-hidden="true"><use href="#i-phone"></use></svg><span><span class="cc-label">Phone</span><span class="cc-value">+60 17-457 8913</span></span></a></li>
+        <li><div class="contact-card"><svg class="icon" aria-hidden="true"><use href="#i-pin"></use></svg><span><span class="cc-label">Location</span><span class="cc-value">Hulu Bernam, Selangor</span></span></div></li>
+        <li><a class="contact-card" href="https://www.linkedin.com/in/mohamad-shazwan-haikal-71a690334/" target="_blank" rel="noopener"><svg class="icon" aria-hidden="true"><use href="#i-linkedin"></use></svg><span><span class="cc-label">LinkedIn</span><span class="cc-value">Mohamad Shazwan Haikal</span></span><span class="sr-only"> (opens in a new tab)</span></a></li>
+      </ul>
+      <p class="open-badge"><span class="pulse" aria-hidden="true"></span>Open to GIS &amp; geospatial opportunities</p>
     </div>
+    <form id="contact-form" class="contact-form" aria-labelledby="form-title">
+      <h3 id="form-title" class="form-title">Send a message</h3>
+      <div class="form-group"><label for="cf-name">Name</label><input type="text" id="cf-name" name="name" autocomplete="name" required></div>
+      <div class="form-group"><label for="cf-email">Email</label><input type="email" id="cf-email" name="email" autocomplete="email" required></div>
+      <div class="form-group"><label for="cf-msg">Message</label><textarea id="cf-msg" name="message" rows="5" required></textarea></div>
+      <button type="submit" class="btn btn-primary btn-block">Continue in email</button>
+      <p class="form-note">Submitting opens your email app with your message ready to send.</p>
+    </form>
   </div>
 </section>
 
+</main>
+
 <!-- ============ FOOTER ============ -->
 <footer>
-  <div class="wrap">
-    <div class="footer-grid">
-      <div>
-        <div class="footer-name">Mohamad Shazwan Haikal bin Sartunis</div>
-        <div class="footer-tag">Geoinformatics Graduate — GIS • Remote Sensing • Web GIS</div>
-      </div>
-      <div class="footer-links">
-        <a href="http://www.linkedin.com/in/mohamad-shazwan-haikal-71a690334/" target="_blank" rel="noopener" aria-label="LinkedIn"><i class="fa-brands fa-linkedin"></i></a>
-        <a href="mailto:haikals2002@gmail.com" aria-label="Email"><i class="fa-solid fa-envelope"></i></a>
-        <a href="tel:+60174578913" aria-label="Phone"><i class="fa-solid fa-phone"></i></a>
-      </div>
+  <div class="wrap footer-grid">
+    <div>
+      <p class="footer-name">Mohamad Shazwan Haikal bin Sartunis</p>
+      <p class="footer-tag">Geoinformatics graduate working across GIS, remote sensing and Web GIS.</p>
     </div>
-    <div class="footer-copy">© 2026 Mohamad Shazwan Haikal</div>
+    <ul class="footer-links">
+      <li><a href="https://www.linkedin.com/in/mohamad-shazwan-haikal-71a690334/" target="_blank" rel="noopener" aria-label="LinkedIn (opens in a new tab)"><svg class="icon" aria-hidden="true"><use href="#i-linkedin"></use></svg></a></li>
+      <li><a href="mailto:haikals2002@gmail.com" aria-label="Email"><svg class="icon" aria-hidden="true"><use href="#i-mail"></use></svg></a></li>
+      <li><a href="tel:+60174578913" aria-label="Phone"><svg class="icon" aria-hidden="true"><use href="#i-phone"></use></svg></a></li>
+    </ul>
   </div>
+  <p class="wrap footer-copy">© 2026 Mohamad Shazwan Haikal</p>
 </footer>
 
-<button id="backtotop" aria-label="Back to top"><i class="fa-solid fa-arrow-up"></i></button>
+<button id="backtotop" class="icon-btn backtotop" type="button" aria-label="Back to top"><svg class="icon" aria-hidden="true"><use href="#i-arrow-up"></use></svg></button>
 
-<script src="portfolio-app-v20261025r2.js"></script>
-<script src="portfolio-ui-v20261025r2.js"></script>
+<!-- Project detail dialog -->
+<dialog class="modal" id="project-modal" aria-labelledby="modal-title">
+  <div class="modal-panel" id="modal-panel"></div>
+</dialog>
+
+<!-- Image viewer -->
+<dialog class="lightbox" id="lightbox" aria-label="Image viewer">
+  <button class="icon-btn lb-close" id="lb-close" type="button" aria-label="Close image viewer"><svg class="icon" aria-hidden="true"><use href="#i-x"></use></svg></button>
+  <figure class="lb-figure">
+    <img id="lb-img" alt="" decoding="async">
+    <figcaption><span id="lb-count"></span><span id="lb-caption"></span></figcaption>
+  </figure>
+  <button class="icon-btn lb-nav lb-prev" id="lb-prev" type="button" aria-label="Previous image"><svg class="icon" aria-hidden="true"><use href="#i-chevron-left"></use></svg></button>
+  <button class="icon-btn lb-nav lb-next" id="lb-next" type="button" aria-label="Next image"><svg class="icon" aria-hidden="true"><use href="#i-chevron-right"></use></svg></button>
+</dialog>
+
+<script src="portfolio-app-v20261128.js" defer></script>
+<script src="portfolio-ui-v20261128.js" defer></script>
 </body>
 </html>
