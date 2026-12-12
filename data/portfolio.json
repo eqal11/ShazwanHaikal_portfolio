@@ -1,0 +1,1238 @@
+{
+  "site": {
+    "url": "https://eqal11.github.io/ShazwanHaikal_portfolio/",
+    "name": "Mohamad Shazwan Haikal",
+    "fullName": "Mohamad Shazwan Haikal bin Sartunis"
+  },
+  "collections": [
+    {
+      "id": "engineering",
+      "title": "Geospatial engineering and Web GIS",
+      "note": "Full-stack and 3D Web GIS applications built with real open data."
+    },
+    {
+      "id": "academic",
+      "title": "Academic and university projects",
+      "note": "Final year research, coursework and training camp work at UTM."
+    },
+    {
+      "id": "studio",
+      "title": "AI-assisted application studio",
+      "note": "Personal explorations developed with AI assistance."
+    }
+  ],
+  "filters": [
+    {
+      "id": "all",
+      "label": "All"
+    },
+    {
+      "id": "web-gis",
+      "label": "Web GIS"
+    },
+    {
+      "id": "spatial",
+      "label": "GIS & spatial analysis"
+    },
+    {
+      "id": "remote-sensing",
+      "label": "Remote sensing"
+    },
+    {
+      "id": "environmental",
+      "label": "Environmental"
+    },
+    {
+      "id": "development",
+      "label": "Geospatial development"
+    },
+    {
+      "id": "academic",
+      "label": "Academic"
+    },
+    {
+      "id": "ai-assisted",
+      "label": "AI-assisted"
+    }
+  ],
+  "places": [
+    {
+      "id": "klang-valley",
+      "name": "Selangor and the Klang Valley",
+      "lon": 101.55,
+      "lat": 3.2
+    },
+    {
+      "id": "lenggong",
+      "name": "Lenggong Geopark, Perak",
+      "lon": 100.97,
+      "lat": 5.1
+    },
+    {
+      "id": "johor-bahru",
+      "name": "Johor Bahru and UTM",
+      "lon": 103.68,
+      "lat": 1.53
+    },
+    {
+      "id": "sarawak",
+      "name": "Sarawak",
+      "lon": 113.2,
+      "lat": 2.6
+    }
+  ],
+  "projects": [
+    {
+      "id": "klang-valley-digital-twin",
+      "collection": "engineering",
+      "title": "Klang Valley Digital Twin | 3D Urban & Environmental Observatory",
+      "year": "2026",
+      "location": "Klang Valley, Malaysia",
+      "categoryLabel": "3D Web GIS / Geospatial Data Engineering / Environmental Data Visualisation",
+      "categories": [
+        "web-gis",
+        "gis",
+        "spatial-analysis",
+        "data-visualization",
+        "environmental"
+      ],
+      "tools": [
+        "CesiumJS",
+        "React",
+        "TypeScript",
+        "Vite",
+        "Zustand",
+        "Turf.js",
+        "h3-js",
+        "Web Workers",
+        "uPlot",
+        "Vitest",
+        "Vercel"
+      ],
+      "keywords": [
+        "3D Web GIS",
+        "Urban Digital Twin",
+        "Geospatial Data Engineering",
+        "Interactive Environmental Visualisation",
+        "Model-based Weather & Air Quality Data",
+        "Spatial Analysis",
+        "H3 Hexagonal Grid",
+        "Time-series Visualisation",
+        "Forecast Exploration",
+        "Open Data Integration"
+      ],
+      "description": "Developed an interactive 3D Web GIS for Klang Valley using CesiumJS, React and TypeScript. Integrated model-based weather and air-quality forecasts, terrain data and public transit stops, with spatial interpolation, H3 grid analysis, time-series charts and geospatial exports.",
+      "dataNote": "Weather and air-quality values are model-based estimates from Open-Meteo, not ground station observations.",
+      "role": "Independent portfolio project. Designed and developed the 3D application, its data integration and the spatial analysis features.",
+      "methodology": [
+        "3D map with terrain and OpenStreetMap buildings via Cesium ion",
+        "Open-Meteo API integration for model-based weather and air quality",
+        "IDW spatial interpolation and bilinear sampling",
+        "Time-travel controls to explore past and forecast data",
+        "Processing of GTFS transit stops, elevation data and H3 hexagonal grid",
+        "Straight-line transit accessibility analysis",
+        "Web Workers and batched rendering for heavy geospatial computation",
+        "GeoJSON/CSV export, caching, snapshot fallback and automated tests"
+      ],
+      "outputs": [
+        "Interactive 3D view of Klang Valley with terrain and OpenStreetMap buildings",
+        "Model-based weather and air-quality exploration across past and forecast hours",
+        "H3 grid analysis and straight-line transit accessibility layers",
+        "GeoJSON and CSV exports of the analysed data"
+      ],
+      "learned": "Keeping heavy geospatial computation responsive in the browser, and labelling model-based environmental data clearly so it is never mistaken for ground observations.",
+      "links": {
+        "Go to Site": "https://klang-valley-digital-twin.vercel.app"
+      },
+      "gallery": [
+        {
+          "label": "3D city view of Kuala Lumpur",
+          "caption": "Screenshot of the published application, captured on 28 November 2026. Buildings are coloured by height; environmental values are model-based and change over time.",
+          "src": "assets/projects/klang-valley-digital-twin/overview.webp",
+          "screenshot": true
+        }
+      ],
+      "place": "klang-valley",
+      "dataSources": [
+        "Open-Meteo API (model-based weather and air quality, not ground station observations)",
+        "Cesium ion terrain and OpenStreetMap buildings",
+        "GTFS public transit stops",
+        "Elevation data"
+      ]
+    },
+    {
+      "id": "malaysia-transit-live",
+      "collection": "engineering",
+      "title": "Malaysia Transit Live",
+      "year": "2026",
+      "date": "December 2026",
+      "location": "Malaysia",
+      "place": "klang-valley",
+      "categoryLabel": "Transport Web GIS / 3D Visualisation / Open Data Engineering",
+      "categories": [
+        "web-gis",
+        "gis",
+        "data-visualization"
+      ],
+      "summary": "A journey planner, live transit map and 3D view of Malaysian public transport, built only from official open data.",
+      "tags": [
+        "React",
+        "TypeScript",
+        "MapLibre GL",
+        "CesiumJS",
+        "GTFS-Realtime"
+      ],
+      "tools": [
+        "React 19",
+        "TypeScript",
+        "Vite",
+        "Tailwind CSS v4",
+        "Zustand",
+        "TanStack Query",
+        "MapLibre GL (custom instanced WebGL layer)",
+        "CesiumJS",
+        "glTF-Transform",
+        "meshoptimizer",
+        "Web Workers",
+        "Workbox",
+        "Cloudflare Pages",
+        "Pages Functions",
+        "GitHub Actions",
+        "Vitest",
+        "Lighthouse CI"
+      ],
+      "dataSources": [
+        "data.gov.my GTFS and GTFS-Realtime (Prasarana, KTMB, BAS.MY)",
+        "OpenStreetMap"
+      ],
+      "description": "A journey planner, live transit map and 3D view of Malaysian public transport, built only from official open data. Vehicles from realtime feeds are badged LIVE, lines without a feed show timetable positions badged SCHEDULED, and every dataset shows its source and last update.",
+      "role": "Solo developer: product, frontend, data pipeline, 3D and deployment.",
+      "links": {
+        "Go to Site": "https://malaysia-transit-live.pages.dev"
+      },
+      "codeNote": "Code available on request",
+      "caseStudy": [
+        {
+          "heading": "Problem",
+          "body": [
+            "Malaysian rail and bus data is scattered across separate operator feeds. Most lines publish no realtime positions, timetables expire, and there was no single place to plan a trip, see where trains are, and know which information is live and which is only scheduled."
+          ]
+        },
+        {
+          "heading": "What I built",
+          "items": [
+            [
+              "Journey planner",
+              "A RAPTOR route planner running in a Web Worker across KTM, ETS, MRT, LRT, Monorail, BRT, Rapid KL buses, MRT feeders and myBAS. It supports leave now, depart at and arrive by, and shows per-leg times, transfer waits and a warning when a trip depends on the last train of the day."
+            ],
+            [
+              "Live map",
+              "Vehicles reported by GTFS-Realtime feeds are badged LIVE. Lines without a feed show timetable positions badged SCHEDULED. Every dataset shows its source and when it was last updated."
+            ],
+            [
+              "Timetables",
+              "Built from official GTFS: next departures per direction with a countdown, first and last trains, frequency by time of day, full line timetables with filters, and warnings when a timetable is about to expire."
+            ],
+            [
+              "3D view",
+              "A light X-ray style CesiumJS scene with see-through ground and translucent buildings. Tunnels and viaducts come from OpenStreetMap. Each line has its own train model generated from code (glTF, 332 to 1,668 triangles each, one draw call per train). Camera presets dive under the city, ride a train, frame the city core or show the whole valley, and a timeline replays the day's timetable at 60x or 600x."
+            ],
+            [
+              "App",
+              "An installable PWA with an offline planner, English and Bahasa Melayu, and light and dark themes."
+            ]
+          ]
+        },
+        {
+          "heading": "Data rule",
+          "body": [
+            "No fake or placeholder data. LIVE comes only from real feeds. SCHEDULED comes from official GTFS and is labelled. 3D heights and depths come from OpenStreetMap tags and are labelled approximate. When open data has no timetable for a service, the app says so instead of guessing."
+          ]
+        },
+        {
+          "heading": "Engineering highlights",
+          "items": [
+            [
+              "Performance",
+              "All vehicles are drawn in one instanced WebGL draw call inside a custom MapLibre layer. Polling adapts and uses ETag and 304 responses, the 3D view chooses Low, Medium or High quality automatically, and CI enforces bundle budgets."
+            ],
+            [
+              "Security",
+              "A strict Content Security Policy with a hashed inline script (Cesium's single eval is patched at build time), HSTS, a hardened edge proxy with a feed whitelist, pinned dependencies, Dependabot and CodeQL."
+            ],
+            [
+              "Edge proxy",
+              "Cloudflare Pages Functions fetch the official feeds and decode GTFS-Realtime protobuf at the edge."
+            ],
+            [
+              "A bug worth fixing properly",
+              "Tunnels were drawn above ground because depths were stored as negative heights. I corrected the model and added tests so it stays fixed."
+            ]
+          ]
+        },
+        {
+          "heading": "Results",
+          "body": [
+            "Under 4x CPU throttling, 2D panning went from 24 to 44 fps and zooming from 31 to 58 fps. Interaction to Next Paint improved from 560 ms to 440 ms.",
+            "Honest limits: the open feeds publish vehicle positions only, so there are no live delays or service alerts. Some phone performance targets are not yet met on low-end devices, and the 3D view falls back to 2D when a device is too slow."
+          ]
+        },
+        {
+          "heading": "What I learned",
+          "body": [
+            "Labelling where every value comes from matters as much as the map itself, because a LIVE or SCHEDULED badge changes how people read a position. Measuring under CPU throttling, not on a fast laptop, showed where the real bottlenecks were. And small modelling choices, such as how depth is stored, decide whether a tunnel ends up under the ground or above it."
+          ]
+        }
+      ],
+      "gallery": [
+        {
+          "label": "Live map",
+          "caption": "Screenshot of the published application, captured on 12 December 2026. Vehicle counts and feed status reflect the moment of capture.",
+          "src": "assets/projects/malaysia-transit-live/live-map.webp",
+          "screenshot": true
+        },
+        {
+          "label": "Journey planner on mobile",
+          "caption": "Journey planner on mobile",
+          "pending": true,
+          "src": "assets/projects/malaysia-transit-live/journey-planner-mobile.webp"
+        },
+        {
+          "label": "Station timetable",
+          "caption": "Station timetable",
+          "pending": true,
+          "src": "assets/projects/malaysia-transit-live/station-timetable.webp"
+        },
+        {
+          "label": "3D X-ray view of KL city core",
+          "caption": "3D X-ray view of KL city core",
+          "pending": true,
+          "src": "assets/projects/malaysia-transit-live/3d-xray-city-core.webp"
+        },
+        {
+          "label": "Dive under: tunnel 48 m below ground",
+          "caption": "Dive under: tunnel 48 m below ground",
+          "pending": true,
+          "src": "assets/projects/malaysia-transit-live/dive-under-tunnel.webp"
+        }
+      ]
+    },
+    {
+      "id": "powergrid-intelligence",
+      "collection": "engineering",
+      "title": "PowerGrid Intelligence: Electricity Distribution Asset Management & Spatial Intelligence Web GIS",
+      "year": "2026",
+      "location": "Selangor, Malaysia",
+      "categoryLabel": "Utility Web GIS / Spatial Database / Full-stack GIS",
+      "categories": [
+        "web-gis",
+        "gis",
+        "spatial-analysis"
+      ],
+      "tools": [
+        "React",
+        "TypeScript",
+        "Vite",
+        "Tailwind CSS",
+        "Leaflet",
+        "Turf.js",
+        "Recharts",
+        "PostgreSQL",
+        "PostGIS",
+        "Supabase",
+        "Zod",
+        "Vitest",
+        "Cloudflare Pages"
+      ],
+      "keywords": [
+        "Utility Web GIS",
+        "PostGIS Spatial Analysis",
+        "Asset Management",
+        "Open Data Pipeline",
+        "Row Level Security",
+        "Audit Logging"
+      ],
+      "description": "A full-stack Web GIS for electricity infrastructure asset management covering all nine districts of Selangor, Malaysia. It manages 7,664 real OpenStreetMap power assets with full data provenance. Users can map, filter, analyse and report on substations, transmission lines, towers and transformers. All spatial analysis runs server-side in PostGIS. Access control, data-integrity rules and audit logging are enforced in the database. Built only with real open data.",
+      "role": "Independent portfolio project. Designed and built the full stack, from the open-data pipeline and PostGIS database to the mapping interface.",
+      "methodology": [
+        "Server-side PostGIS analysis: geodesic buffers, KNN nearest-asset search, point-in-polygon, density choropleths",
+        "Reproducible open-data pipeline (Overpass API and OpenDOSM API to GeoJSON to validated PostGIS import): 7,664 power assets and 12,276 road and river features across 9 districts",
+        "Expanded from a 3-district pilot to statewide without changing any existing record (verified by hash)",
+        "Row Level Security, role-based access (Admin / GIS Editor / Viewer / public read-only) and automatic audit trail"
+      ],
+      "outputs": [
+        "Asset management module with maintenance records, inspections and work orders, plus CSV, GeoJSON and PDF export",
+        "87 automated tests (unit, UI and database)",
+        "Spatial query optimisation, map data load time reduced from about 2.1 s to 1.4 s"
+      ],
+      "learned": "Moving spatial analysis, access control and data-integrity rules into the database, and keeping every record traceable to its open-data source.",
+      "links": {
+        "Go to Site": "https://powergrid-intelligence.pages.dev",
+        "View Code": "https://github.com/eqal11/powergrid-intelligence"
+      },
+      "gallery": [
+        {
+          "label": "Executive dashboard",
+          "caption": "Screenshot of the published application, captured on 28 November 2026. Figures are computed live from the database.",
+          "src": "assets/projects/powergrid-intelligence/dashboard.webp",
+          "screenshot": true
+        },
+        {
+          "label": "GIS Explorer",
+          "caption": "Screenshot of the GIS Explorer map with substations, power lines and district boundaries across Selangor, captured on 28 November 2026.",
+          "src": "assets/projects/powergrid-intelligence/gis-explorer.webp",
+          "screenshot": true
+        }
+      ],
+      "place": "klang-valley",
+      "dataSources": [
+        "OpenStreetMap power assets, roads and rivers via the Overpass API",
+        "OpenDOSM API"
+      ]
+    },
+    {
+      "id": "klia-live-flight-tracker",
+      "collection": "engineering",
+      "title": "KLIA Live Flight Tracker 3D",
+      "year": "2026",
+      "location": "KLIA, Sepang, Malaysia",
+      "categoryLabel": "3D Web GIS / Aviation Data Visualisation / Serverless Data Pipeline",
+      "categories": [
+        "web-gis",
+        "gis",
+        "spatial-analysis",
+        "data-visualization"
+      ],
+      "tools": [
+        "MapLibre GL JS",
+        "deck.gl",
+        "React",
+        "TypeScript",
+        "Vite",
+        "Tailwind CSS",
+        "Cloudflare Pages",
+        "Workers",
+        "D1",
+        "Vitest",
+        "Overpass API"
+      ],
+      "keywords": [
+        "3D Web GIS",
+        "Real-time ADS-B Tracking",
+        "ICAO Annex 14 OLS",
+        "Serverless Data Pipeline",
+        "H3 Density Analytics",
+        "Flight Replay"
+      ],
+      "description": "A real-time 3D Web GIS application that tracks aircraft around Kuala Lumpur International Airport using open ADS-B data. It models ICAO Annex 14 Obstacle Limitation Surfaces in 3D and checks 2,352 OpenStreetMap buildings for surface penetration. Live weather (METAR/TAF), terrain, H3 traffic density analytics and 72-hour flight replay are included. It runs fully serverless on Cloudflare, with an automated data collector storing flight history every minute.",
+      "role": "Independent portfolio project. Designed and developed the 3D tracking interface, the obstacle analysis and the serverless data collector.",
+      "methodology": [
+        "Real-time 3D tracking within a 100 NM radius of KLIA with automatic failover between two ADS-B sources",
+        "Serverless pipeline (Cloudflare Workers + D1) collecting snapshots every minute, about 12% of the free-tier write limit",
+        "METAR/TAF weather, headwind and crosswind calculation, dead reckoning and trajectory interpolation"
+      ],
+      "outputs": [
+        "5 ICAO Annex 14 obstacle limitation surfaces modelled for 3 runways, 2,352 buildings analysed, 6 penetrations identified",
+        "Analytics: runway usage, traffic flow, airline statistics, H3 density maps, flight movement classification (arrival, departure, overflight)",
+        "84 automated unit tests"
+      ],
+      "learned": "Turning an aviation standard into 3D geometry that can be tested against real buildings, and running a reliable data collector within a serverless free tier.",
+      "links": {
+        "Go to Site": "https://klia-flight-tracker.pages.dev"
+      },
+      "gallery": [
+        {
+          "label": "Live tracking view",
+          "caption": "Screenshot of the published application, captured on 28 November 2026. Aircraft and counts reflect traffic at the time of capture.",
+          "src": "assets/projects/klia-live-flight-tracker/live-tracking.webp",
+          "screenshot": true
+        }
+      ],
+      "place": "klang-valley",
+      "dataSources": [
+        "Open ADS-B data from two sources with automatic failover",
+        "METAR/TAF weather reports",
+        "OpenStreetMap buildings via the Overpass API"
+      ],
+      "todo": "Add \"View Code\": \"https://github.com/eqal11/klia-flight-tracker\" to links once the repository is made public.",
+      "codeNote": null
+    },
+    {
+      "id": "lenggong",
+      "title": "Assessing Land Cover Changes and Future Land Cover Prediction in Lenggong Geopark Using GIS Analysis",
+      "year": "2026",
+      "categoryLabel": "GIS Analysis / Remote Sensing / Spatial Modelling",
+      "categories": [
+        "gis",
+        "remote-sensing",
+        "spatial-analysis"
+      ],
+      "tools": [
+        "Google Earth Engine",
+        "QGIS",
+        "MOLUSCE",
+        "GIS",
+        "Satellite Imagery"
+      ],
+      "description": "Multi-temporal land cover analysis of Lenggong Geopark using satellite imagery from 2015–2025, followed by GIS-based modelling to predict future land cover scenarios and examine development pressure surrounding UNESCO Geosites.",
+      "role": "Sole researcher for this Final Year Project: designed the methodology, processed all imagery and produced the analysis and thematic maps under academic supervision.",
+      "methodology": [
+        "Multi-temporal land cover classification",
+        "Satellite imagery processing",
+        "Land cover change analysis",
+        "Future land cover prediction",
+        "Buffer zone analysis around UNESCO Geosites",
+        "Thematic map production"
+      ],
+      "outputs": [
+        "Classified land cover maps for 2015, 2020 and 2025",
+        "Land cover change map",
+        "2030 land cover prediction map",
+        "Geosite buffer / development pressure analysis"
+      ],
+      "learned": "Applying multi-temporal classification and CA-Markov style prediction (via MOLUSCE) to a real conservation landscape, and translating the results into planning-relevant outputs.",
+      "links": {},
+      "gallery": [
+        {
+          "label": "2015 Land Cover Classification",
+          "caption": "Classified satellite imagery representing six major land cover classes.",
+          "src": "assets/projects/lenggong/lc-15.png"
+        },
+        {
+          "label": "2020 Land Cover Classification",
+          "caption": "Mid-period classification showing land cover shifts.",
+          "src": "assets/projects/lenggong/lc20.png"
+        },
+        {
+          "label": "2025 Land Cover Classification",
+          "caption": "Most recent classification used as the modelling baseline.",
+          "src": "assets/projects/lenggong/lc-25.png"
+        },
+        {
+          "label": "Land Cover Change Map",
+          "caption": "Change detection between classification years.",
+          "src": "assets/projects/lenggong/changemap-15-25.png"
+        },
+        {
+          "label": "2030 & 2035 Prediction Map",
+          "caption": "Modelled future land cover scenario.",
+          "src": "assets/projects/lenggong/Simulate2030&2035.png"
+        },
+        {
+          "label": "Geosite Buffer Analysis",
+          "caption": "Development pressure analysis around UNESCO Geosites.",
+          "src": "assets/projects/lenggong/2025-4-geosite.png"
+        }
+      ],
+      "collection": "academic",
+      "place": "lenggong"
+    },
+    {
+      "id": "ev-charging",
+      "title": "Web GIS Dashboard for EV Charging Station Monitoring",
+      "year": "2025",
+      "location": "Johor Bahru",
+      "categoryLabel": "Web GIS / Interactive Mapping / Spatial Database",
+      "categories": [
+        "web-gis",
+        "gis",
+        "data-visualization"
+      ],
+      "tools": [
+        "Leaflet.js",
+        "HTML",
+        "CSS",
+        "JavaScript",
+        "Bootstrap 5",
+        "MySQL",
+        "PHP",
+        "OpenStreetMap"
+      ],
+      "description": "Designed and developed an interactive Web GIS dashboard integrating a dataset of 108 EV charging stations for spatial monitoring, visualization, search, and route-based location analysis.",
+      "role": "Designed and built the full dashboard for Web-Based GIS coursework, from database schema to the interactive map interface.",
+      "methodology": [
+        "Spatial database design in MySQL",
+        "Leaflet.js map integration with OpenStreetMap base layers",
+        "Station search and filter logic",
+        "Geolocation and nearest-station calculation",
+        "Routing to selected station"
+      ],
+      "outputs": [
+        "Interactive map of 108 EV charging stations",
+        "Search and filter interface",
+        "Nearest station and routing feature"
+      ],
+      "learned": "Connecting a spatial database to a Leaflet front end, and handling geolocation-based interactions on a live map.",
+      "links": {
+        "Go to Site": "https://eqal11.github.io/EV-Charger-Dashboard/"
+      },
+      "gallery": [
+        {
+          "label": "Published dashboard",
+          "caption": "Screenshot of the published application, captured on 12 December 2026.",
+          "src": "assets/projects/ev-charging/live-dashboard.webp",
+          "screenshot": true
+        },
+        {
+          "label": "Main Dashboard",
+          "caption": "Overview of the EV charging station dashboard.",
+          "src": "assets/projects/ev-charging/main_dashboard.png"
+        },
+        {
+          "label": "Interactive Map",
+          "caption": "Leaflet-based map of 108 charging stations.",
+          "src": "assets/projects/ev-charging/interactive_map.png"
+        },
+        {
+          "label": "Station Information",
+          "caption": "Detail popup for a selected charging station.",
+          "src": "assets/projects/ev-charging/Station_information.png"
+        },
+        {
+          "label": "Search / Filter Interface",
+          "caption": "Filtering stations by criteria.",
+          "src": "assets/projects/ev-charging/search_filter_interface.png"
+        },
+        {
+          "label": "Geolocation / Nearest Station",
+          "caption": "Locating the nearest station to the user.",
+          "src": "assets/projects/ev-charging/geolocation.png"
+        },
+        {
+          "label": "Routing Result",
+          "caption": "Route generated to the selected station.",
+          "src": "assets/projects/ev-charging/routing_result.png"
+        }
+      ],
+      "collection": "academic",
+      "place": "johor-bahru"
+    },
+    {
+      "id": "datacentre",
+      "title": "GIS-Based Data Centre Site Selection",
+      "year": "2025",
+      "categoryLabel": "Spatial Analysis / MCDM / AHP / Suitability Analysis",
+      "categories": [
+        "spatial-analysis",
+        "gis"
+      ],
+      "tools": [
+        "QGIS",
+        "GIS",
+        "MCDM",
+        "AHP"
+      ],
+      "description": "Applied Multi-Criteria Decision Making and Analytical Hierarchy Process to evaluate spatial suitability for data centre development using multiple geographic criteria.",
+      "role": "Carried out the criteria selection, weighting and overlay analysis for this coursework project.",
+      "methodology": [
+        "Criteria selection",
+        "Standardization / reclassification of input layers",
+        "AHP pairwise comparison for criteria weighting",
+        "Weighted overlay analysis"
+      ],
+      "outputs": [
+        "Reclassified suitability layers",
+        "Final site suitability map for data centre development"
+      ],
+      "learned": "Structuring a defensible AHP weighting scheme and combining it with GIS overlay analysis to support a siting decision.",
+      "links": {},
+      "gallery": [
+        {
+          "label": "Input Criteria Layers",
+          "caption": "Geographic criteria used in the analysis.",
+          "src": "assets/projects/datacentre/input_criteria_layer.png"
+        },
+        {
+          "label": "Reclassified Layers",
+          "caption": "Standardized criteria layers.",
+          "src": "assets/projects/datacentre/reclassified_layer.png"
+        },
+        {
+          "label": "Weighted Overlay (AHP)",
+          "caption": "Combined suitability surface.",
+          "src": "assets/projects/datacentre/AHP.png"
+        },
+        {
+          "label": "Final Suitability Map",
+          "caption": "Ranked site suitability output.",
+          "src": "assets/projects/datacentre/final_output.png"
+        }
+      ],
+      "collection": "academic"
+    },
+    {
+      "id": "agb",
+      "title": "GIS Training Camp 2: Above-Ground Biomass Estimation",
+      "year": "2025",
+      "categoryLabel": "Remote Sensing / GIS / Environmental Analysis",
+      "categories": [
+        "remote-sensing",
+        "environmental"
+      ],
+      "tools": [
+        "GIS",
+        "Remote Sensing",
+        "Allometric Equations"
+      ],
+      "description": "Field and remote sensing-based assessment of above-ground biomass in the UTM Recreational Forest, combining field measurements, allometric equations, spatial analysis and thematic mapping.",
+      "role": "Participated in field data collection and contributed to the biomass estimation and mapping workflow.",
+      "methodology": [
+        "Field data collection",
+        "Allometric equation application",
+        "Biomass estimation",
+        "Spatial analysis",
+        "Web-based visualization of results"
+      ],
+      "outputs": [
+        "Biomass distribution map",
+        "Web-based visualization of results"
+      ],
+      "learned": "Linking field-measured tree parameters to allometric biomass models and presenting the results spatially.",
+      "links": {},
+      "gallery": [
+        {
+          "label": "Field Data Collection",
+          "caption": "Collecting tree measurements in the UTM Recreational Forest.",
+          "src": "assets/projects/agb/field data collection.jpg"
+        },
+        {
+          "label": "Methodology / Workflow",
+          "caption": "Overview of the biomass estimation workflow.",
+          "src": "assets/projects/agb/methodology.png"
+        },
+        {
+          "label": "Biomass Analysis",
+          "caption": "Applying allometric equations to field data.",
+          "src": "assets/projects/agb/Biomass_analysis.png"
+        },
+        {
+          "label": "Biomass Distribution Map",
+          "caption": "Spatial distribution of estimated biomass.",
+          "src": "assets/projects/agb/Biomass_Distribution_Map.png"
+        }
+      ],
+      "collection": "academic",
+      "place": "johor-bahru"
+    },
+    {
+      "id": "poi",
+      "title": "Web GIS Application Development: POI System",
+      "year": "2025",
+      "categoryLabel": "Web GIS / Database / Spatial Data Management",
+      "categories": [
+        "web-gis"
+      ],
+      "tools": [
+        "PHP",
+        "MySQL",
+        "Bootstrap",
+        "Leaflet.js"
+      ],
+      "description": "Developed a Web GIS application for managing and visualizing flora and fauna point-of-interest data with spatial database functionality.",
+      "role": "Built the application end to end, including the spatial database and the map-based management interface.",
+      "methodology": [
+        "Spatial database design for POI records",
+        "CRUD interface for flora and fauna data",
+        "Leaflet-based POI visualization"
+      ],
+      "outputs": [
+        "Interactive POI map",
+        "Add / edit interface for POI records"
+      ],
+      "learned": "Managing spatial data through a full CRUD workflow rather than static mapping alone.",
+      "links": {},
+      "gallery": [
+        {
+          "label": "Main Interface",
+          "caption": "Landing view of the POI Web GIS application.",
+          "src": "assets/projects/poi/main_interface.png"
+        },
+        {
+          "label": "POI Map",
+          "caption": "Flora and fauna points of interest on the map.",
+          "src": "assets/projects/poi/poi_map.png"
+        },
+        {
+          "label": "Add / Edit POI Interface",
+          "caption": "Form for managing POI records.",
+          "src": "assets/projects/poi/add_edit_poi.png"
+        },
+        {
+          "label": "Database / Management Interface",
+          "caption": "Backend view of stored spatial data.",
+          "src": "assets/projects/poi/Database.png"
+        }
+      ],
+      "collection": "academic"
+    },
+    {
+      "id": "wind-sarawak",
+      "title": "Monitoring Wind Speed and Direction in Sarawak",
+      "year": "2025",
+      "categoryLabel": "Environmental Data Analysis / Remote Sensing / Geospatial Visualization",
+      "subject": "Non-Imaging Remote Sensing",
+      "categories": [
+        "environmental",
+        "remote-sensing",
+        "data-visualization"
+      ],
+      "tools": [
+        "GIS",
+        "Remote Sensing",
+        "Environmental Data"
+      ],
+      "description": "Analysed wind speed and wind direction patterns in Sarawak using environmental and spatial data to visualize geographic variation and identify spatial patterns.",
+      "role": "Processed the environmental dataset and produced the wind speed and direction visualizations for this non-imaging remote sensing project.",
+      "methodology": [
+        "Environmental and spatial data processing",
+        "Wind speed mapping",
+        "Wind direction vector visualization"
+      ],
+      "outputs": [
+        "Wind speed distribution map",
+        "Wind direction vector visualization",
+        "Analytical summary chart"
+      ],
+      "learned": "Representing directional environmental data spatially using vector symbology.",
+      "links": {},
+      "gallery": [
+        {
+          "label": "Input Data Visualization",
+          "caption": "Environmental dataset used for the analysis.",
+          "src": "assets/projects/sarawak-wind/input_data_visualization.jpg"
+        },
+        {
+          "label": "Wind Speed Map",
+          "caption": "Spatial distribution of wind speed across Sarawak.",
+          "src": "assets/projects/sarawak-wind/wind_speed_map.jpg"
+        },
+        {
+          "label": "Wind Direction Visualization",
+          "caption": "Vector-based wind direction pattern.",
+          "src": "assets/projects/sarawak-wind/wind_direction_vizualization.png"
+        },
+        {
+          "label": "Final Analytical Output",
+          "caption": "Summary chart of findings.",
+          "src": "assets/projects/sarawak-wind/final_output.png"
+        }
+      ],
+      "collection": "academic",
+      "place": "sarawak"
+    },
+    {
+      "id": "malaysia-haze-watch",
+      "title": "Malaysia Haze Watch",
+      "year": "2026",
+      "location": "Malaysia",
+      "categoryLabel": "Environmental Web GIS / AI-assisted Development",
+      "categories": [
+        "web-gis",
+        "gis",
+        "ai-assisted",
+        "environmental"
+      ],
+      "tools": [
+        "Web GIS",
+        "Air Quality",
+        "Satellite Data"
+      ],
+      "description": "Explore Malaysian haze observations alongside air-pollution, wind and satellite heat-detection context. Station observations and district estimates are distinguished; heat detections do not establish burned area or the cause of haze.",
+      "role": "Personal vibe-coding project developed with AI assistance, focused on the application concept and iterative refinement of the interface.",
+      "methodology": [
+        "AI-assisted prototyping and iterative development",
+        "Station IPU and labelled district estimates",
+        "PM2.5, wind and satellite-hotspot context",
+        "Source and interpretation guidance"
+      ],
+      "outputs": [
+        "Station IPU and labelled district estimates",
+        "PM2.5, wind and satellite-hotspot context",
+        "Source and interpretation guidance"
+      ],
+      "learned": "Exploring how interactive geospatial interfaces communicate data, scenarios and interpretation limits.",
+      "links": {
+        "Go to Site": "https://eqal11.github.io/malaysia-haze-watch/",
+        "View Code": "https://github.com/eqal11/malaysia-haze-watch"
+      },
+      "gallery": [
+        {
+          "label": "Air quality map",
+          "caption": "Screenshot of the published application, captured on 12 December 2026. The interface is in Bahasa Melayu by default.",
+          "src": "assets/projects/malaysia-haze-watch/air-quality-map.webp",
+          "screenshot": true
+        },
+        {
+          "label": "Project cover",
+          "caption": "Designed project cover, not a screenshot.",
+          "src": "assets/projects/new-projects/malaysia-haze-watch.svg"
+        }
+      ],
+      "previewLabel": "AI-assisted project",
+      "collection": "studio"
+    },
+    {
+      "id": "hulu-selangor-nrw",
+      "title": "Hulu Selangor NRW Monitor",
+      "year": "2026",
+      "location": "Hulu Selangor",
+      "categoryLabel": "Utility Web GIS / AI-assisted Development",
+      "categories": [
+        "web-gis",
+        "gis",
+        "ai-assisted",
+        "spatial-analysis"
+      ],
+      "tools": [
+        "Leaflet.js",
+        "GeoJSON",
+        "QA/QC"
+      ],
+      "description": "A demonstration dashboard for comparing non-revenue water across district metered areas, exploring infrastructure and leak reports, and checking data quality. All utility records and boundaries are synthetic; this is a portfolio demonstration.",
+      "role": "Personal vibe-coding project developed with AI assistance, focused on the application concept and iterative refinement of the interface.",
+      "methodology": [
+        "AI-assisted prototyping and iterative development",
+        "Monthly and annual DMA water balances",
+        "Infrastructure and leak-report layers",
+        "QA/QC checks and CSV issue export"
+      ],
+      "outputs": [
+        "Monthly and annual DMA water balances",
+        "Infrastructure and leak-report layers",
+        "QA/QC checks and CSV issue export"
+      ],
+      "learned": "Exploring how interactive geospatial interfaces communicate data, scenarios and interpretation limits.",
+      "links": {
+        "Go to Site": "https://eqal11.github.io/hulu-selangor-nrw/",
+        "View Code": "https://github.com/eqal11/hulu-selangor-nrw"
+      },
+      "gallery": [
+        {
+          "label": "Network map",
+          "caption": "Screenshot of the published application, captured on 12 December 2026. Utility records and boundaries are synthetic demonstration data, as labelled in the application.",
+          "src": "assets/projects/hulu-selangor-nrw/network-map.webp",
+          "screenshot": true
+        },
+        {
+          "label": "Project cover",
+          "caption": "Designed project cover, not a screenshot.",
+          "src": "assets/projects/new-projects/hulu-selangor-nrw.svg"
+        }
+      ],
+      "previewLabel": "AI-assisted project",
+      "collection": "studio",
+      "place": "klang-valley"
+    },
+    {
+      "id": "last-meter-delivery",
+      "title": "Last-Meter Delivery 3D",
+      "year": "2026",
+      "location": "Kuala Lumpur",
+      "categoryLabel": "3D Web GIS / AI-assisted Development",
+      "categories": [
+        "web-gis",
+        "gis",
+        "ai-assisted",
+        "spatial-analysis"
+      ],
+      "tools": [
+        "3D Visualization",
+        "Indoor Navigation",
+        "Simulation"
+      ],
+      "description": "A vertical-addressing and indoor-navigation simulator exploring the final metres of a delivery. Select a demonstration building, explore floors and try different user roles.",
+      "role": "Personal vibe-coding project developed with AI assistance, focused on the application concept and iterative refinement of the interface.",
+      "methodology": [
+        "AI-assisted prototyping and iterative development",
+        "Demonstration buildings and floor exploration",
+        "Explorer, food-rider and courier roles",
+        "Map-pin and camera controls"
+      ],
+      "outputs": [
+        "Demonstration buildings and floor exploration",
+        "Explorer, food-rider and courier roles",
+        "Map-pin and camera controls"
+      ],
+      "learned": "Exploring how interactive geospatial interfaces communicate data, scenarios and interpretation limits.",
+      "links": {
+        "Go to Site": "https://last-meter-delivery-kl.netlify.app/"
+      },
+      "gallery": [
+        {
+          "label": "Building explorer",
+          "caption": "Screenshot of the published application, captured on 12 December 2026. Buildings are demonstration models.",
+          "src": "assets/projects/last-meter-delivery/building-explorer.webp",
+          "screenshot": true
+        },
+        {
+          "label": "Project cover",
+          "caption": "Designed project cover, not a screenshot.",
+          "src": "assets/projects/new-projects/last-meter-delivery.svg"
+        }
+      ],
+      "previewLabel": "AI-assisted project",
+      "collection": "studio",
+      "place": "klang-valley"
+    },
+    {
+      "id": "site-selection-malaysia",
+      "title": "Site Selection Malaysia",
+      "year": "2026",
+      "location": "Malaysia",
+      "categoryLabel": "Spatial Decision Support / AI-assisted Development",
+      "categories": [
+        "web-gis",
+        "gis",
+        "ai-assisted",
+        "spatial-analysis"
+      ],
+      "tools": [
+        "Open Geospatial Data",
+        "Weighted Criteria",
+        "Scenario Exploration"
+      ],
+      "description": "Explore business-location suitability using open geospatial data. Adjust city, business type and criterion weights to compare scenarios; this supports exploration rather than guaranteeing business performance.",
+      "role": "Personal vibe-coding project developed with AI assistance, focused on the application concept and iterative refinement of the interface.",
+      "methodology": [
+        "AI-assisted prototyping and iterative development",
+        "City and business-type selection",
+        "Adjustable criterion weights",
+        "Shareable scenario URL"
+      ],
+      "outputs": [
+        "City and business-type selection",
+        "Adjustable criterion weights",
+        "Shareable scenario URL"
+      ],
+      "learned": "Exploring how interactive geospatial interfaces communicate data, scenarios and interpretation limits.",
+      "links": {
+        "Go to Site": "https://site-selection-malaysia.netlify.app/#city=kuala-lumpur&business=cafe&weights=25%2C20%2C20%2C15%2C10%2C10"
+      },
+      "gallery": [
+        {
+          "label": "Suitability map for Kuala Lumpur",
+          "caption": "Screenshot of the published application, captured on 12 December 2026. Shows the cafe scenario with the default criterion weights.",
+          "src": "assets/projects/site-selection-malaysia/suitability-map.webp",
+          "screenshot": true
+        },
+        {
+          "label": "Project cover",
+          "caption": "Designed project cover, not a screenshot.",
+          "src": "assets/projects/new-projects/site-selection-malaysia.svg"
+        }
+      ],
+      "previewLabel": "AI-assisted project",
+      "collection": "studio",
+      "place": "klang-valley"
+    },
+    {
+      "id": "kl-corporate-explorer",
+      "title": "KL Corporate District 3D Explorer",
+      "year": "2026",
+      "location": "Kuala Lumpur",
+      "categoryLabel": "3D Urban Exploration / AI-assisted Development",
+      "categories": [
+        "web-gis",
+        "gis",
+        "ai-assisted",
+        "data-visualization"
+      ],
+      "tools": [
+        "CesiumJS",
+        "3D City Visualization",
+        "Urban Exploration"
+      ],
+      "description": "Explore six Kuala Lumpur corporate districts in 3D, compare landmark heights and investigate rail connections and urban shadows through an interactive city interface.",
+      "role": "Personal vibe-coding project developed with AI assistance, focused on the application concept and iterative refinement of the interface.",
+      "methodology": [
+        "AI-assisted prototyping and iterative development",
+        "Six corporate districts",
+        "Landmark-height comparisons",
+        "Rail connections and urban shadows"
+      ],
+      "outputs": [
+        "Six corporate districts",
+        "Landmark-height comparisons",
+        "Rail connections and urban shadows"
+      ],
+      "learned": "Exploring how interactive geospatial interfaces communicate data, scenarios and interpretation limits.",
+      "links": {
+        "Go to Site": "https://kl-corporate-explorer.netlify.app/#klcc"
+      },
+      "gallery": [
+        {
+          "label": "KLCC district in 3D",
+          "caption": "Screenshot of the published application, captured on 12 December 2026.",
+          "src": "assets/projects/kl-corporate-explorer/klcc-3d.webp",
+          "screenshot": true
+        },
+        {
+          "label": "Project cover",
+          "caption": "Designed project cover, not a screenshot.",
+          "src": "assets/projects/new-projects/kl-corporate-explorer.svg"
+        }
+      ],
+      "previewLabel": "AI-assisted project",
+      "collection": "studio",
+      "place": "klang-valley"
+    }
+  ],
+  "certificates": [
+    {
+      "name": "Web GIS Development",
+      "year": "2026",
+      "topic": [
+        "web-gis"
+      ],
+      "file": "assets/certificates/webGIS_shazwan_UDEMY.jpg",
+      "thumb": "assets/thumbs/certificates/webGIS_shazwan_UDEMY.webp"
+    },
+    {
+      "name": "Grab GeoStars",
+      "year": "2025",
+      "topic": [
+        "gis"
+      ],
+      "file": "assets/certificates/GrabGeoStars_shazwan.pdf",
+      "thumb": "assets/thumbs/certificates/GrabGeoStars_shazwan.webp"
+    },
+    {
+      "name": "Getting Started with BigQuery GIS for Data Analysts — Google Cloud",
+      "year": "2026",
+      "topic": [
+        "data",
+        "gis"
+      ],
+      "file": "assets/certificates/Coursera_BigQueryGIS.pdf",
+      "thumb": "assets/thumbs/certificates/Coursera_BigQueryGIS.webp"
+    },
+    {
+      "name": "SuperMap Basic Training",
+      "year": "2026",
+      "topic": [
+        "gis"
+      ],
+      "file": "assets/certificates/supermap-basic-training.pdf",
+      "thumb": "assets/thumbs/certificates/supermap-basic-training.webp"
+    },
+    {
+      "name": "Talent & Competency Management Course",
+      "year": "2026",
+      "topic": [
+        "other"
+      ],
+      "file": "assets/certificates/talent-competency-management.pdf",
+      "thumb": "assets/thumbs/certificates/talent-competency-management.webp"
+    },
+    {
+      "name": "Master Microsoft Excel: Apply, Analyze & Visualize Data",
+      "year": "2026",
+      "topic": [
+        "other"
+      ],
+      "file": "assets/certificates/Coursera_excel.pdf",
+      "thumb": "assets/thumbs/certificates/Coursera_excel.webp"
+    }
+  ],
+  "showcases": [
+    {
+      "id": "grab-geostars-2025",
+      "title": "Grab GeoStars 2025, First Place",
+      "short": "Grab GeoStars 2025",
+      "summary": "My team, Group 6, placed first in GeoStars 2025, a mapping programme run by Grab with the Faculty of Built Environment and Surveying at Universiti Teknologi Malaysia.",
+      "meta": [
+        [
+          "Result",
+          "First place (team)"
+        ],
+        [
+          "Team",
+          "Group 6"
+        ],
+        [
+          "Programme",
+          "GeoStars x UTM 2025, by Grab"
+        ],
+        [
+          "Closing ceremony",
+          "17 June 2025"
+        ]
+      ],
+      "post": "https://www.linkedin.com/feed/update/urn:li:activity:7351915719283908608/",
+      "hero": {
+        "src": "assets/achievements/grab-geostars-2025/team-first-place.webp",
+        "label": "Group 6 with our first-place prize",
+        "caption": "Our team with the first-place prize at the GeoStars 2025 closing ceremony. I am fourth from the left.",
+        "alt": "Four UTM students holding Grab tote bags and a first place envelope, standing with two other people in front of a results screen"
+      },
+      "recognition": {
+        "src": "assets/achievements/grab-geostars-2025/grab-linkedin-post.webp",
+        "label": "Grab's LinkedIn post",
+        "caption": "Grab's post about GeoStars x UTM 2025, shown as it appears on my LinkedIn repost. Screenshot captured on 12 December 2026. Post and photos belong to Grab.",
+        "alt": "Screenshot of Grab's LinkedIn post about the GeoStars x UTM 2025 programme, with event photos",
+        "body": [
+          "Grab announced the programme on its LinkedIn page. According to the post, 31 students from the UTM Faculty of Built Environment and Surveying worked on real-world mapping issues that Grab driver-partners face, such as inaccurate pins and unlisted paths.",
+          "The post also says the cohort added more than 4,500 buildings to OpenStreetMap during a three-day mapathon, and that a UTM Skudai Outdoor Map created by the students is live in the Grab app. These figures describe the whole cohort, not my team alone."
+        ]
+      },
+      "fieldwork": {
+        "body": [
+          "The fieldwork involved collecting and documenting geospatial information across the building areas in our assigned zone.",
+          "We travelled through the area on foot and, at times, by motorcycle to reach locations that were difficult to reach or to identify from map pins alone. At each building block we photographed the front-facing view to support location documentation and identification."
+        ],
+        "tools": [
+          {
+            "name": "Avenza Maps",
+            "logo": "assets/logos/avenza-maps.svg",
+            "tile": "dark",
+            "text": "Our most important fieldwork tool. We used its GPS to see our current position, record points and paths, and document building photographs."
+          },
+          {
+            "name": "Overpass Turbo",
+            "logo": "assets/logos/overpass-turbo.svg",
+            "text": "Used to explore and retrieve relevant geospatial data from OpenStreetMap."
+          },
+          {
+            "name": "OpenStreetMap",
+            "logo": "assets/logos/openstreetmap.svg",
+            "text": "The open map data we explored through Overpass Turbo, and the basemap of our study area map."
+          }
+        ],
+        "images": [
+          {
+            "src": "assets/achievements/grab-geostars-2025/study-area-zone-6.webp",
+            "label": "Our study area",
+            "caption": "Our assigned study area, zone 6, outlined in red. Basemap and map data © OpenStreetMap contributors.",
+            "alt": "Map of part of the UTM Skudai campus divided into numbered zones, with zone 6 outlined in red"
+          },
+          {
+            "src": "assets/achievements/grab-geostars-2025/gps-track-ska.webp",
+            "label": "A recorded GPS track",
+            "caption": "Photo of a laptop screen showing one of the GPS tracks we recorded during fieldwork, around Sekolah Kejuruteraan Awam (SKA) at UTM.",
+            "alt": "Laptop screen showing a desktop GIS map with a line of green GPS points looping around a campus building"
+          }
+        ]
+      },
+      "experience": [
+        {
+          "src": "assets/achievements/grab-geostars-2025/closing-ceremony.webp",
+          "label": "Closing ceremony",
+          "caption": "The GeoStars 2025 closing ceremony screen, 17 June 2025.",
+          "alt": "Large screen reading Geostars 2025 Closing Ceremony, 17th June 2025, with Grab and UTM logos"
+        }
+      ],
+      "takeaway": "GeoStars gave me hands-on experience of field-based geospatial data collection with a GPS mapping app, of working with OpenStreetMap data through Overpass Turbo, and of doing both as part of a team.",
+      "organiser": {
+        "name": "Grab",
+        "logo": "assets/logos/grab.svg"
+      },
+      "credits": [
+        "Grab logo: Grab Holdings Inc., via Wikimedia Commons (File:Grab Logo.svg). Trademark of Grab.",
+        "Avenza Maps logo: Blue Marble Geographics, from bluemarblegeo.com. Trademark of its owner.",
+        "Overpass Turbo logo: from the overpass-turbo project by Martin Raifer (MIT License).",
+        "OpenStreetMap logo: OpenStreetMap Foundation, via Wikimedia Commons (CC BY-SA 3.0). Trademark of the OpenStreetMap Foundation.",
+        "Logos are shown only to name the organiser and the tools I used. No affiliation or endorsement is implied."
+      ]
+    }
+  ]
+}
