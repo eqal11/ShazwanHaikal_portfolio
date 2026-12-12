@@ -3,16 +3,17 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Mohamad Shazwan Haikal | Geoinformatics Graduate | GIS & Web GIS Portfolio</title>
-<meta name="description" content="Portfolio of Mohamad Shazwan Haikal, a Geoinformatics graduate from Universiti Teknologi Malaysia. 15 GIS, remote sensing, spatial analysis and Web GIS projects, including 3D digital twins, PostGIS asset management and live flight tracking.">
-<meta name="theme-color" content="#0b1622">
-<meta name="color-scheme" content="dark">
+<title>Mohamad Shazwan Haikal | Geoinformatics Graduate | GIS &amp; Web GIS Portfolio</title>
+<meta name="description" content="Portfolio of Mohamad Shazwan Haikal, a Geoinformatics graduate from Universiti Teknologi Malaysia. 15 GIS, remote sensing, spatial analysis and Web GIS projects, including 3D digital twins, PostGIS asset management, live flight tracking and a Malaysian transit planner.">
+<meta name="color-scheme" content="dark light">
+<meta name="theme-color" content="#15181c" media="(prefers-color-scheme: dark)">
+<meta name="theme-color" content="#f1f2ee" media="(prefers-color-scheme: light)">
 <link rel="canonical" href="https://eqal11.github.io/ShazwanHaikal_portfolio/">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
 
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Mohamad Shazwan Haikal">
-<meta property="og:title" content="Mohamad Shazwan Haikal | GIS & Web GIS Portfolio">
+<meta property="og:title" content="Mohamad Shazwan Haikal | GIS &amp; Web GIS Portfolio">
 <meta property="og:description" content="Geoinformatics graduate building Web GIS, spatial analysis and remote sensing projects in Malaysia.">
 <meta property="og:url" content="https://eqal11.github.io/ShazwanHaikal_portfolio/">
 <meta property="og:image" content="https://eqal11.github.io/ShazwanHaikal_portfolio/assets/og-image.jpg">
@@ -20,7 +21,7 @@
 <meta property="og:image:height" content="630">
 <meta property="og:image:alt" content="3D view of Kuala Lumpur from the Klang Valley Digital Twin project">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="Mohamad Shazwan Haikal | GIS & Web GIS Portfolio">
+<meta name="twitter:title" content="Mohamad Shazwan Haikal | GIS &amp; Web GIS Portfolio">
 <meta name="twitter:description" content="Geoinformatics graduate building Web GIS, spatial analysis and remote sensing projects in Malaysia.">
 <meta name="twitter:image" content="https://eqal11.github.io/ShazwanHaikal_portfolio/assets/og-image.jpg">
 <meta name="twitter:image:alt" content="3D view of Kuala Lumpur from the Klang Valley Digital Twin project">
@@ -41,28 +42,22 @@
   "sameAs": ["https://www.linkedin.com/in/mohamad-shazwan-haikal-71a690334/", "https://github.com/eqal11"]
 }
 </script>
-
+<!-- Sets the saved or preferred theme before first paint, so the page never flashes the wrong theme. -->
+<script>(function(){try{var t=localStorage.getItem('theme');if(t!=='light'&&t!=='dark'){t=matchMedia('(prefers-color-scheme: light)').matches?'light':'dark';}document.documentElement.dataset.theme=t;}catch(e){document.documentElement.dataset.theme='dark';}document.documentElement.classList.add('js');})();</script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,600;12..96,700&family=IBM+Plex+Sans:wght@400;500;600&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="portfolio-v20261129.css">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500..800&family=IBM+Plex+Sans:ital,wght@0,400;0,500;0,600;1,400&display=swap">
+<link rel="stylesheet" href="portfolio-v20261212.css">
 </head>
-<body>
+<body class="page-home">
 <a class="skip-link" href="#main">Skip to main content</a>
-
-<!-- Icon sprite (inline so icons never depend on a CDN) -->
+<!-- build:sprite -->
 <svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
   <defs>
     <symbol id="i-x" viewBox="0 0 24 24"><path d="M6 6l12 12M18 6L6 18"/></symbol>
     <symbol id="i-menu" viewBox="0 0 24 24"><path d="M4 7h16M4 12h16M4 17h16"/></symbol>
-    <symbol id="i-search" viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/></symbol>
-    <symbol id="i-external" viewBox="0 0 24 24"><path d="M7 17L17 7M9 7h8v8"/></symbol>
+    <symbol id="i-external" viewBox="0 0 24 24"><path d="M14 4h6v6M20 4l-9 9M18 14v5a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V7a1 1 0 0 1 1-1h5"/></symbol>
     <symbol id="i-arrow-left" viewBox="0 0 24 24"><path d="M19 12H5M11 18l-6-6 6-6"/></symbol>
-    <symbol id="i-arrow-right" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></symbol>
-    <symbol id="i-arrow-up" viewBox="0 0 24 24"><path d="M12 19V5M6 11l6-6 6 6"/></symbol>
-    <symbol id="i-chevron-left" viewBox="0 0 24 24"><path d="M15 18l-6-6 6-6"/></symbol>
-    <symbol id="i-chevron-right" viewBox="0 0 24 24"><path d="M9 18l6-6-6-6"/></symbol>
-    <symbol id="i-code" viewBox="0 0 24 24"><path d="M8 7l-5 5 5 5M16 7l5 5-5 5"/></symbol>
     <symbol id="i-info" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 11v5M12 8v.01"/></symbol>
     <symbol id="i-file" viewBox="0 0 24 24"><path d="M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8z"/><path d="M14 3v5h5M9 13h6M9 17h4"/></symbol>
     <symbol id="i-download" viewBox="0 0 24 24"><path d="M12 4v11M7 10l5 5 5-5M5 20h14"/></symbol>
@@ -70,360 +65,725 @@
     <symbol id="i-phone" viewBox="0 0 24 24"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2"/></symbol>
     <symbol id="i-pin" viewBox="0 0 24 24"><path d="M12 21s-7-6.2-7-12a7 7 0 0 1 14 0c0 5.8-7 12-7 12z"/><circle cx="12" cy="9" r="2.5"/></symbol>
     <symbol id="i-linkedin" viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="3"/><path d="M8 10v7M8 7v.01M12 17v-7M12 13a3 3 0 0 1 6 0v4"/></symbol>
+    <symbol id="i-github" viewBox="0 0 24 24"><path d="M9 19c-4 1.4-4-2-6-2.5M15 21v-3.5a3 3 0 0 0-.9-2.4c3-.3 6-1.5 6-6.6a5.2 5.2 0 0 0-1.4-3.6 4.8 4.8 0 0 0-.1-3.6s-1.1-.3-3.7 1.4a12.7 12.7 0 0 0-6.7 0C5.6 1 4.5 1.3 4.5 1.3a4.8 4.8 0 0 0-.1 3.6A5.2 5.2 0 0 0 3 8.5c0 5.1 3 6.3 6 6.6a3 3 0 0 0-.9 2.4V21"/></symbol>
+    <symbol id="i-sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></symbol>
+    <symbol id="i-moon" viewBox="0 0 24 24"><path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5z"/></symbol>
+    <symbol id="i-copy" viewBox="0 0 24 24"><rect x="9" y="9" width="11" height="11" rx="2"/><path d="M5 15V5a1 1 0 0 1 1-1h10"/></symbol>
+    <symbol id="i-check" viewBox="0 0 24 24"><path d="M5 12.5l4.5 4.5L19 7.5"/></symbol>
+    <symbol id="i-image" viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="16" rx="2"/><circle cx="9" cy="10" r="2"/><path d="M21 16l-5-5-9 9"/></symbol>
   </defs>
 </svg>
 
-<!-- ============ NAVIGATION ============ -->
-<header id="site-header">
-  <nav class="nav" aria-label="Primary">
-    <a href="#home" class="logo" aria-label="Mohamad Shazwan Haikal, back to top">SH</a>
-    <ul class="nav-links">
-      <li><a href="#projects" data-nav>Projects</a></li>
-      <li><a href="#about" data-nav>About</a></li>
-      <li><a href="#skills" data-nav>Skills</a></li>
-      <li><a href="#experience" data-nav>Experience</a></li>
-      <li><a href="#achievements" data-nav>Achievements</a></li>
-      <li><a href="#contact" data-nav>Contact</a></li>
+<!-- /build:sprite -->
+
+<header class="nav-shell">
+  <nav class="nav" aria-label="Main">
+    <a class="nav-brand" href="#home">Shazwan Haikal</a>
+    <ul class="nav-links" id="nav-links">
+      <li><a class="nav-link" href="#home">Home</a></li>
+      <li><a class="nav-link" href="#about">About</a></li>
+      <li><a class="nav-link" href="#skills">Skills</a></li>
+      <li><a class="nav-link" href="#projects">Projects</a></li>
+      <li><a class="nav-link" href="#experience">Experience</a></li>
+      <li><a class="nav-link" href="#achievements">Achievements</a></li>
+      <li><a class="nav-link" href="#contact">Contact</a></li>
+      <li class="nav-ind" aria-hidden="true"></li>
     </ul>
-    <div class="nav-cta">
-      <a href="assets/cv/RESUME_MohamadShazwanHaikal.pdf" target="_blank" rel="noopener" class="btn btn-ghost btn-sm">View CV<span class="sr-only"> (PDF, opens in a new tab)</span></a>
-      <button class="icon-btn hamburger" id="hamburger" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="mobile-menu"><svg class="icon" aria-hidden="true"><use href="#i-menu"></use></svg></button>
-    </div>
+    <button class="icon-btn theme-toggle" type="button" data-theme-toggle aria-label="Switch to light theme"><svg class="icon icon-sun" aria-hidden="true"><use href="#i-sun"></use></svg><svg class="icon icon-moon" aria-hidden="true"><use href="#i-moon"></use></svg></button>
+    <button class="icon-btn menu-btn" type="button" aria-controls="drawer" aria-expanded="false" aria-label="Open menu"><svg class="icon" aria-hidden="true"><use href="#i-menu"></use></svg></button>
   </nav>
 </header>
 
-<dialog class="mobile-menu" id="mobile-menu" aria-label="Site menu">
-  <button class="icon-btn mobile-close" id="mobile-close" type="button" aria-label="Close menu"><svg class="icon" aria-hidden="true"><use href="#i-x"></use></svg></button>
-  <nav aria-label="Mobile">
-    <a href="#home">Home</a>
-    <a href="#projects">Projects</a>
-    <a href="#about">About</a>
-    <a href="#skills">Skills</a>
-    <a href="#experience">Experience</a>
-    <a href="#achievements">Achievements</a>
-    <a href="#certifications">Certificates</a>
-    <a href="#contact">Contact</a>
-  </nav>
+<dialog class="drawer" id="drawer" aria-label="Menu">
+  <div class="drawer-head">
+    <span class="nav-brand">Shazwan Haikal</span>
+    <button class="icon-btn" type="button" data-close aria-label="Close menu"><svg class="icon" aria-hidden="true"><use href="#i-x"></use></svg></button>
+  </div>
+  <ul class="drawer-links">
+    <li><a href="#home">Home</a></li>
+    <li><a href="#about">About</a></li>
+    <li><a href="#skills">Skills</a></li>
+    <li><a href="#projects">Projects</a></li>
+    <li><a href="#experience">Experience</a></li>
+    <li><a href="#achievements">Achievements</a></li>
+    <li><a href="#contact">Contact</a></li>
+  </ul>
+  <a class="btn btn-quiet" href="assets/cv/RESUME_MohamadShazwanHaikal.pdf" download><svg class="icon" aria-hidden="true"><use href="#i-download"></use></svg>Download CV</a>
 </dialog>
 
 <main id="main" tabindex="-1">
 
-<!-- ============ HERO ============ -->
-<section class="hero" id="home" aria-labelledby="hero-title">
+<!-- ============ HOME ============ -->
+<section id="home" class="hero" aria-labelledby="hero-title">
   <div class="wrap hero-grid">
     <div class="hero-copy">
-      <p class="availability"><span class="pulse" aria-hidden="true"></span>Open to GIS &amp; geospatial opportunities</p>
       <p class="hero-name">Mohamad Shazwan Haikal</p>
-      <h1 id="hero-title">Geoinformatics graduate building insights from spatial data.</h1>
-      <p class="hero-sub">Fresh graduate in Geoinformatics with hands-on experience in GIS analysis, spatial data processing, remote sensing and Web GIS development through internship and academic projects.</p>
-      <div class="hero-ctas">
-        <a href="#projects" class="btn btn-primary">Explore projects</a>
-        <a href="assets/cv/RESUME_MohamadShazwanHaikal.pdf" target="_blank" rel="noopener" class="btn btn-ghost"><svg class="icon" aria-hidden="true"><use href="#i-download"></use></svg>Download CV<span class="sr-only"> (PDF, opens in a new tab)</span></a>
+      <h1 class="hero-title" id="hero-title"><span>Geospatial.</span> <span>Analytical.</span> <span>Innovative.</span></h1>
+      <p class="hero-lead">A Geoinformatics graduate passionate about transforming geographic data into practical solutions.</p>
+      <div class="hero-cta">
+        <a class="btn btn-primary" href="#projects">View projects</a>
+        <a class="btn btn-quiet" href="#contact">Contact</a>
+        <a class="btn btn-quiet" href="assets/cv/RESUME_MohamadShazwanHaikal.pdf" download><svg class="icon" aria-hidden="true"><use href="#i-download"></use></svg>Download CV</a>
       </div>
-      <p class="hero-link">Let's connect on <a href="https://www.linkedin.com/in/mohamad-shazwan-haikal-71a690334/" target="_blank" rel="noopener"><svg class="icon" aria-hidden="true"><use href="#i-linkedin"></use></svg>LinkedIn<span class="sr-only"> (opens in a new tab)</span></a></p>
+      <p class="hero-foot">BSc Geoinformatics (Honours), Universiti Teknologi Malaysia. Based in Selangor.</p>
     </div>
-
-    <figure class="sheet" aria-labelledby="sheet-caption">
-      <div class="sheet-frame">
-        <div class="graticule" aria-hidden="true">
-          <span class="tick t-top" style="--x:.18">101.55°E</span>
-          <span class="tick t-top" style="--x:.5">101.65°E</span>
-          <span class="tick t-top" style="--x:.82">101.75°E</span>
-          <span class="tick t-left" style="--y:.3">3.20°N</span>
-          <span class="tick t-left" style="--y:.72">3.10°N</span>
-        </div>
-        <a class="sheet-map" href="#projects">
-          <img src="assets/projects/klang-valley-digital-twin/overview.webp" alt="3D view of Kuala Lumpur buildings coloured by height in the Klang Valley Digital Twin application" width="1440" height="900" fetchpriority="high" decoding="async">
-        </a>
-        <div class="sheet-inset">
-          <img src="assets/thumbs/projects/lenggong/lc-25.webp" alt="2025 land cover classification map of Lenggong Geopark" width="679" height="960" loading="lazy" decoding="async">
-        </div>
-      </div>
-      <figcaption id="sheet-caption" class="sheet-caption">
-        <span><strong>Klang Valley Digital Twin</strong> 3D Web GIS, live site screenshot</span>
-        <span class="sheet-inset-label">Inset: Lenggong Geopark land cover, 2025</span>
+    <figure class="hero-map">
+<!-- build:map -->
+<div class="map-canvas" style="aspect-ratio:735.6/331.2" data-geo='{"ml":34,"mt":6,"w":735.6,"h":331.2,"k":44.0,"top":7.5,"panels":[{"x":0.0,"w":237.6,"h":299.2,"lon0":99.5},{"x":255.6,"w":440.0,"h":299.2,"lon0":109.4}]}'>
+<svg class="map-svg" viewBox="0 0 735.6 331.2" role="img" aria-labelledby="map-title map-desc" focusable="false">
+<title id="map-title">Map of Malaysia with project locations</title>
+<desc id="map-desc">Peninsular Malaysia and East Malaysia drawn side by side at the same scale, with the South China Sea between them shortened. Markers show where projects in this portfolio are located.</desc>
+<defs>
+<clipPath id="clip-peninsular"><rect x="0.0" y="0" width="237.6" height="299.2"/></clipPath>
+<clipPath id="clip-east"><rect x="255.6" y="0" width="440.0" height="299.2"/></clipPath>
+</defs>
+<g transform="translate(34 6)">
+<g class="map-panel" data-panel="peninsular" data-lon0="99.5" data-x="0.0" data-w="237.6">
+<rect class="map-sea" x="0.0" y="0" width="237.6" height="299.2"/>
+<g clip-path="url(#clip-peninsular)"><path class="map-grid" d="M22.0 0V299.2M66.0 0V299.2M110.0 0V299.2M154.0 0V299.2M198.0 0V299.2M0.0 22.0H237.6M0.0 66.0H237.6M0.0 110.0H237.6M0.0 154.0H237.6M0.0 198.0H237.6M0.0 242.0H237.6M0.0 286.0H237.6"/>
+<path class="map-nb" d="M-48.0,-17.7L-48.5,-14.5L-50.3,-14.5L-53.0,-12.1L-54.5,-18.7L-52.7,-28.0L-51.8,-29.3L-50.6,-26.9L-46.9,-25.8L-48.5,-20.4L-48.0,-17.7ZM27.4,-563.9L27.1,-561.3L28.1,-560.8L31.6,-564.9L33.7,-566.6L36.0,-567.0L38.4,-565.0L41.0,-560.6L43.6,-558.1L44.9,-557.8L45.9,-553.9L44.6,-549.8L39.5,-539.3L40.5,-534.4L44.6,-530.4L49.5,-528.0L54.7,-528.6L59.8,-531.7L64.5,-532.9L72.8,-531.5L75.3,-530.1L75.7,-527.4L74.7,-520.4L76.0,-515.3L78.3,-509.9L78.6,-505.0L73.3,-489.2L68.1,-481.4L68.2,-479.9L72.1,-474.6L72.3,-468.3L71.0,-463.5L62.0,-443.7L64.1,-441.8L70.6,-439.1L73.4,-440.0L84.2,-449.6L96.2,-457.1L98.7,-459.9L100.1,-463.5L102.0,-464.8L104.5,-464.0L107.7,-465.6L111.5,-469.5L114.5,-471.3L116.5,-471.0L125.5,-464.0L130.2,-461.3L134.3,-460.5L136.3,-458.8L136.2,-456.3L137.1,-454.7L139.1,-454.0L139.9,-454.3L139.7,-455.5L141.6,-457.3L145.5,-459.6L149.5,-461.0L153.6,-461.4L156.3,-463.3L158.0,-468.1L160.5,-471.8L162.8,-473.4L165.6,-474.3L166.3,-475.4L165.0,-476.9L165.1,-478.4L166.7,-480.0L170.1,-480.6L175.5,-480.4L181.7,-478.8L188.9,-475.9L193.5,-475.0L195.8,-476.0L200.1,-471.5L206.6,-461.5L216.8,-448.8L221.7,-444.8L226.9,-442.1L230.5,-438.3L233.9,-431.2L231.4,-421.4L230.7,-412.9L231.0,-402.5L234.1,-394.5L239.8,-389.0L243.1,-384.5L244.1,-381.1L248.5,-378.1L256.5,-375.7L259.9,-373.4L258.5,-371.5L258.4,-369.1L259.6,-366.5L262.3,-364.3L269.4,-360.8L270.2,-358.9L269.1,-351.5L267.2,-348.2L264.6,-345.9L263.6,-341.3L263.6,-335.6L265.5,-331.8L266.1,-327.0L265.0,-323.1L263.9,-312.0L262.9,-309.3L260.6,-306.8L257.1,-304.3L249.4,-300.8L245.3,-296.0L243.5,-296.0L242.2,-297.2L240.7,-302.1L232.3,-304.8L216.1,-302.3L208.0,-303.4L197.2,-301.7L186.6,-302.5L180.4,-304.5L162.8,-300.6L155.4,-297.1L150.0,-292.0L148.4,-288.4L142.1,-279.0L137.3,-273.5L134.0,-271.0L134.9,-269.6L134.1,-267.8L124.8,-266.7L124.1,-265.8L124.6,-254.7L126.0,-250.5L130.3,-242.7L132.0,-227.5L137.7,-223.1L143.2,-216.8L141.1,-209.2L142.4,-202.0L151.1,-185.1L150.1,-185.0L148.9,-188.0L144.8,-193.1L143.6,-198.5L136.1,-206.9L133.8,-202.8L125.1,-209.1L121.4,-215.4L120.1,-212.6L111.5,-221.4L105.1,-224.1L102.8,-226.2L97.8,-228.3L85.6,-225.2L70.0,-227.6L64.0,-225.3L61.5,-226.8L60.0,-229.4L61.4,-234.0L61.8,-243.5L63.6,-250.2L62.8,-255.3L64.4,-261.0L61.9,-262.3L50.9,-264.9L48.5,-267.0L45.6,-264.6L32.4,-263.3L27.4,-261.3L22.8,-257.5L21.6,-252.7L24.2,-249.5L26.0,-244.0L20.4,-228.4L22.2,-213.6L21.5,-205.5L18.9,-200.1L14.8,-195.2L13.1,-186.9L9.9,-183.1L5.6,-174.4L2.7,-163.5L0.6,-158.4L-0.6,-149.1L-9.5,-135.0L-11.6,-127.1L-14.7,-124.1L-13.6,-121.7L-13.4,-117.7L-14.9,-98.3L-13.6,-93.6L-9.3,-84.2L-10.8,-77.7L-4.7,-75.4L9.8,-79.8L14.8,-78.7L17.8,-71.0L20.3,-51.5L21.5,-47.9L27.7,-40.8L28.8,-41.5L29.2,-44.4L32.1,-40.7L34.3,-33.8L42.0,2.5L46.0,12.0L41.3,9.6L40.1,1.6L38.7,-1.8L34.5,-2.3L34.3,-3.7L36.3,-6.3L36.0,-9.5L33.3,-12.1L29.0,-10.0L29.1,-4.4L31.0,-0.0L40.6,13.7L43.5,14.9L47.8,14.3L56.9,22.2L66.8,28.1L79.3,26.0L83.6,26.4L87.9,27.9L93.0,32.8L101.2,45.1L114.4,55.3L113.0,57.9L112.4,61.7L107.2,66.9L104.4,73.7L100.8,75.7L95.9,75.7L94.6,75.0L92.5,71.4L90.5,70.1L77.3,75.3L74.4,80.6L71.0,82.0L65.2,76.1L65.7,72.8L69.3,67.9L69.8,64.5L69.3,58.7L68.4,55.3L65.5,54.7L60.5,55.2L57.9,51.4L56.9,47.2L55.2,45.8L53.5,44.9L49.7,46.3L37.2,41.8L33.5,36.0L29.8,36.4L27.2,46.6L16.2,33.0L8.6,27.4L9.7,17.3L7.4,15.4L4.5,15.2L2.3,12.4L4.3,6.4L1.3,7.5L-2.9,7.3L-6.2,5.6L-8.8,-2.7L-10.4,-5.2L-13.9,-9.6L-18.6,-9.6L-20.1,-11.7L-19.8,-17.1L-23.1,-20.4L-31.3,-24.6L-35.0,-33.3L-40.5,-37.1L-44.0,-36.0L-45.1,-32.9L-47.5,-29.8L-50.1,-30.2L-52.6,-32.0L-55.5,-40.6L-56.0,-45.9L-55.4,-55.8L-51.7,-64.6L-49.7,-78.8L-46.5,-87.7L-44.3,-90.7L-41.3,-102.9L-35.1,-118.4L-33.1,-125.4L-32.2,-129.0L-31.9,-134.5L-32.7,-139.1L-31.4,-141.2L-20.9,-150.5L-13.6,-158.6L-1.0,-181.0L3.2,-184.2L4.9,-187.0L5.0,-188.4L1.0,-201.9L-1.6,-206.4L-4.7,-218.8L-4.2,-222.1L-12.3,-230.5L-14.4,-236.8L-14.4,-240.3L-16.5,-243.4L-17.3,-246.6L-14.2,-252.3L-14.4,-263.9L-16.0,-273.5L-21.4,-283.7L-24.9,-288.2L-40.9,-301.8L-55.2,-321.8L-57.1,-328.9L-58.2,-336.5L-57.6,-339.0L-55.8,-340.6L-51.5,-342.3L-46.1,-345.7L-42.4,-345.4L-41.5,-346.2L-41.4,-363.8L-39.9,-376.2L-30.0,-382.0L-27.9,-384.4L-26.9,-387.1L-26.9,-389.5L-27.7,-391.3L-29.2,-392.4L-35.7,-387.4L-36.9,-388.5L-39.9,-396.7L-45.0,-406.2L-45.3,-413.4L-46.7,-416.9L-54.7,-424.5L-78.9,-453.1L-79.3,-454.7L-77.4,-459.2L-78.3,-463.6L-82.6,-473.4L-82.2,-474.8L-83.6,-475.3L-87.0,-475.0L-90.2,-477.8L-93.5,-484.8L-87.3,-483.9L-77.2,-487.9L-76.8,-489.3L-78.9,-503.0L-78.6,-505.8L-74.6,-511.7L-75.1,-517.7L-74.1,-526.2L-69.7,-532.1L-66.4,-534.8L-65.3,-539.0L-63.8,-539.9L-61.1,-539.5L-55.5,-536.4L-49.7,-536.3L-44.3,-536.9L-32.5,-539.9L-25.7,-540.0L-23.8,-541.4L-22.6,-543.9L-21.1,-551.8L-18.7,-554.4L-13.3,-555.1L-9.5,-553.5L-7.1,-553.5L-2.1,-555.2L-0.6,-556.6L0.1,-558.3L-2.3,-565.5L-1.8,-566.0L6.1,-564.1L9.7,-564.3L12.0,-565.0L17.2,-568.7L20.0,-568.3L27.4,-563.9ZM25.1,-91.8L25.3,-89.3L24.4,-86.3L20.3,-84.6L19.0,-86.9L20.0,-91.6L25.1,-91.8ZM7.2,43.0L6.3,43.3L4.7,39.7L6.8,34.6L8.9,40.9L7.2,43.0ZM-40.0,-19.1L-40.5,-18.3L-42.7,-26.8L-39.4,-24.5L-40.0,-19.1ZM-52.5,-68.3L-55.0,-67.8L-54.0,-71.7L-52.7,-72.1L-52.5,-68.3ZM-18.5,-4.0L-17.4,1.3L-19.0,0.2L-20.3,-2.1L-20.0,-6.0L-18.5,-4.0ZM196.7,271.4L190.1,274.3L182.6,271.7L185.0,267.4L190.0,266.3L197.8,269.9L196.7,271.4ZM-88.8,265.5L-79.3,277.9L-75.4,279.6L-69.0,287.1L-70.3,291.1L-71.4,302.4L-73.9,305.2L-79.9,303.8L-80.0,301.8L-83.4,293.3L-89.7,288.6L-92.2,288.3L-93.8,283.5L-96.9,277.8L-106.5,267.3L-99.3,267.4L-95.7,264.8L-94.3,262.3L-88.8,265.5ZM-14.8,408.2L-18.8,408.5L-27.5,403.2L-29.6,400.8L-30.1,397.7L-38.4,385.5L-39.5,382.7L-36.3,372.7L-27.8,370.3L-25.0,372.0L-24.0,376.5L-19.1,384.6L-15.8,392.4L-16.3,393.5L-10.2,401.6L-10.1,406.5L-14.8,408.2ZM-132.3,99.9L-126.9,100.3L-116.9,97.9L-111.4,98.2L-101.6,100.9L-90.1,99.6L-85.9,100.9L-78.9,108.2L-70.0,115.3L-67.5,119.8L-66.0,124.9L-55.1,135.8L-54.0,139.8L-55.4,145.4L-52.5,149.9L-37.0,157.2L-34.9,161.3L-31.8,164.6L-15.3,172.4L0.9,184.3L10.2,189.9L17.9,198.5L27.6,213.5L35.5,221.5L42.1,230.7L45.0,233.7L48.6,236.0L52.2,236.7L57.9,242.5L61.1,244.3L60.6,239.8L57.9,235.8L58.4,231.3L60.6,229.5L63.2,229.0L68.0,230.7L75.9,237.5L79.2,241.5L83.8,252.7L87.0,255.5L96.1,256.9L100.5,258.7L110.9,266.5L114.3,270.3L116.9,274.6L120.5,286.4L127.2,293.0L130.6,295.7L134.9,297.1L147.4,298.5L151.8,300.8L155.4,304.5L156.9,308.4L154.3,311.7L144.6,316.9L134.2,320.5L144.3,319.2L149.4,317.7L166.2,308.2L168.9,307.4L172.1,307.7L175.1,308.9L183.6,317.3L186.7,322.3L188.6,327.9L185.1,330.9L179.9,333.0L172.9,338.4L172.1,340.6L173.6,342.0L171.8,345.9L175.8,348.4L176.4,350.5L173.0,353.5L173.3,355.3L177.4,363.2L185.7,369.0L195.4,373.1L206.7,376.4L213.9,375.7L216.7,385.0L219.0,400.4L220.8,404.7L220.7,410.1L223.0,414.6L232.8,419.8L235.2,422.1L234.3,428.3L227.4,435.0L226.5,436.9L225.7,441.9L226.6,444.2L228.7,444.3L236.7,436.4L240.7,434.3L243.1,433.7L254.6,433.7L259.5,434.7L267.6,439.6L281.6,457.1L288.0,466.7L288.6,471.6L281.7,480.0L279.1,489.0L279.5,494.1L282.9,498.7L282.8,500.8L278.6,513.2L281.0,530.4L281.0,550.4L277.9,579.8L274.9,586.0L269.2,585.2L265.0,579.6L257.4,574.2L255.4,575.1L247.6,581.8L245.6,582.8L238.9,580.0L226.1,572.9L225.2,578.2L227.7,585.9L228.1,589.3L224.5,589.8L214.3,580.4L208.7,573.7L200.9,567.0L190.6,553.5L168.6,539.7L160.1,532.2L150.4,526.7L133.7,512.7L126.4,504.6L115.6,488.4L102.0,478.6L94.6,472.7L91.5,469.3L79.4,450.1L71.2,443.9L63.6,433.2L59.3,424.3L59.6,415.1L43.4,387.2L39.3,378.5L35.6,366.4L25.9,354.3L15.8,343.8L7.5,328.0L4.3,325.5L-7.3,320.8L-11.6,318.2L-15.0,314.5L-17.1,309.8L-19.4,299.8L-24.8,284.6L-31.0,264.2L-35.1,255.1L-39.8,248.0L-41.2,246.3L-62.2,233.4L-65.8,231.5L-75.0,229.6L-79.2,226.2L-80.9,220.3L-82.9,207.5L-84.0,204.8L-92.8,199.1L-111.4,172.7L-114.7,169.2L-118.8,166.8L-130.9,164.3L-134.4,162.1L-143.9,150.8L-154.5,142.4L-172.5,124.9L-176.2,120.5L-188.9,97.5L-187.1,91.9L-188.0,85.1L-185.7,83.9L-180.6,82.3L-170.3,83.2L-165.6,84.5L-161.0,87.4L-152.8,94.5L-148.1,97.1L-132.3,99.9ZM97.2,238.5L99.5,242.2L100.0,244.5L98.3,247.2L97.7,251.3L92.5,254.5L88.0,253.7L86.6,252.6L83.8,246.3L84.0,241.0L85.8,239.0L90.0,239.3L94.2,236.4L97.2,238.5ZM128.8,286.4L126.8,287.8L124.3,285.7L122.3,282.7L120.3,274.4L120.1,270.7L121.3,268.5L125.8,270.8L129.5,275.7L129.7,279.1L128.8,286.4ZM131.6,265.8L132.0,271.4L128.7,270.0L126.1,267.7L122.1,266.1L117.1,265.5L113.5,264.1L110.9,261.4L111.1,259.2L111.9,258.5L130.7,263.6L131.6,265.8ZM155.2,297.1L154.4,298.8L152.7,297.6L133.8,293.4L130.0,290.9L131.6,286.6L132.3,282.1L134.2,280.3L142.0,286.5L154.1,292.2L155.2,297.1ZM161.3,291.7L160.0,293.0L157.8,292.7L149.0,286.1L142.0,284.2L140.9,283.6L141.9,279.0L144.8,278.7L154.0,283.0L157.0,285.4L161.3,291.7ZM166.5,306.2L161.6,306.4L160.1,305.8L160.7,301.7L162.2,299.2L164.5,299.3L167.0,303.0L166.5,306.2ZM173.8,300.8L172.9,301.4L169.2,295.8L170.1,292.6L171.0,291.7L174.7,295.8L175.9,298.2L173.8,300.8ZM199.1,278.1L201.9,280.0L204.2,278.7L203.6,281.9L200.9,286.5L196.4,285.4L195.0,282.9L196.0,280.0L198.0,280.0L199.1,278.1ZM223.8,276.5L224.0,279.8L226.5,281.4L227.2,283.8L226.7,287.7L224.4,292.2L223.3,293.4L220.2,292.5L218.7,289.8L219.2,289.0L216.9,287.9L218.3,286.2L217.3,283.8L209.1,285.3L209.0,281.5L213.9,278.0L216.9,277.4L220.0,278.1L223.8,276.5ZM232.3,337.7L233.5,338.5L235.1,336.2L242.2,342.4L239.8,342.5L238.2,344.2L228.9,339.2L222.9,340.8L217.7,338.3L219.9,335.6L221.9,329.2L226.0,330.8L226.7,333.3L229.4,334.5L232.3,337.7ZM218.9,344.7L224.0,350.5L220.3,356.3L219.4,357.0L216.2,355.7L214.0,359.0L212.5,353.7L209.3,350.4L211.3,347.0L213.0,346.8L214.0,347.7L218.9,344.7ZM186.4,345.3L180.7,346.8L174.3,345.7L175.1,343.1L178.2,340.0L180.9,340.1L185.9,342.2L187.6,344.0L186.4,345.3ZM-45.8,353.3L-48.4,355.4L-52.4,353.4L-51.0,350.6L-50.4,346.7L-48.0,343.6L-47.2,340.0L-51.8,330.0L-49.5,329.7L-47.7,330.8L-42.1,341.3L-43.1,346.7L-45.8,353.3ZM172.7,283.9L172.9,286.3L170.0,285.7L167.9,282.9L169.6,280.8L170.7,280.1L172.7,283.9ZM190.5,294.8L190.7,296.0L186.7,293.5L186.6,291.6L187.1,290.8L189.5,292.8L190.5,294.8ZM208.5,293.3L205.8,294.6L202.3,290.6L202.8,288.9L203.4,288.5L205.5,290.5L208.0,291.3L208.5,293.3ZM228.3,327.4L228.7,328.5L224.6,325.8L220.0,319.8L221.9,320.2L228.3,327.4ZM298.6,191.1L298.5,194.1L295.4,192.3L294.8,189.0L295.8,187.9L297.9,188.5L298.6,191.1ZM275.5,204.0L273.6,204.2L273.1,202.9L272.5,195.2L274.1,196.4L278.8,199.0L277.6,202.2L275.5,204.0Z"/><path class="map-my" pathLength="1" d="M27.2,46.6L29.8,36.4L33.5,36.0L37.2,41.8L49.7,46.3L53.5,44.9L55.2,45.8L56.9,47.2L57.9,51.4L60.5,55.2L65.5,54.7L68.4,55.3L69.3,58.7L69.8,64.5L69.3,67.9L65.7,72.8L65.2,76.1L71.0,82.0L74.4,80.6L77.3,75.3L90.5,70.1L92.5,71.4L94.6,75.0L95.9,75.7L100.8,75.7L104.4,73.7L107.2,66.9L112.4,61.7L113.0,57.9L114.4,55.3L122.1,57.0L125.0,58.4L133.5,72.0L144.8,81.6L149.5,85.2L153.2,86.9L158.3,92.0L162.7,98.5L172.3,116.6L174.0,124.5L174.6,136.7L172.5,155.0L169.9,164.2L170.4,168.5L174.0,175.1L172.9,181.3L173.6,186.5L173.3,200.9L175.3,205.2L177.6,207.9L189.7,216.5L190.6,219.6L196.6,230.5L207.6,254.2L210.7,264.9L210.3,267.7L209.0,268.9L205.8,269.9L203.1,267.9L201.4,262.7L197.2,258.6L197.6,266.0L194.3,266.3L189.9,265.0L184.6,266.2L178.2,271.4L175.1,271.5L171.6,264.1L169.7,262.0L149.5,251.1L142.0,248.4L134.1,240.1L116.4,231.1L105.2,222.2L100.4,216.8L88.9,211.9L83.9,206.2L79.0,203.1L81.6,197.5L79.2,186.9L71.1,177.2L67.1,170.5L59.5,163.8L53.5,155.5L57.0,153.0L55.5,149.7L51.1,144.1L49.0,137.6L49.0,125.3L42.8,108.1L37.5,84.1L38.5,75.8L37.1,66.7L33.6,58.0L29.0,51.7L27.2,46.6ZM207.7,209.8L204.5,210.0L203.7,208.2L205.5,204.3L206.1,203.6L207.8,207.9L207.7,209.8ZM34.7,97.0L33.6,98.3L30.4,97.6L31.0,90.3L32.8,89.4L36.9,92.0L34.7,97.0ZM15.3,45.5L18.4,50.2L16.9,52.3L16.1,52.9L14.2,52.2L12.4,54.1L10.7,54.4L9.0,51.1L6.9,49.8L6.4,47.6L9.3,47.2L11.0,48.0L15.3,45.5ZM80.0,198.5L77.8,199.3L78.1,196.6L79.7,195.0L80.5,195.9L80.0,198.5Z"/></g>
+<rect class="map-frame" x="0.0" y="0" width="237.6" height="299.2"/>
+<text class="map-label" x="8.0" y="16">Peninsular Malaysia</text>
+<text class="map-tick" x="22.0" y="315.2" text-anchor="middle">100°E</text>
+<text class="map-tick" x="110.0" y="315.2" text-anchor="middle">102°E</text>
+<text class="map-tick" x="198.0" y="315.2" text-anchor="middle">104°E</text>
+</g>
+<g class="map-panel" data-panel="east" data-lon0="109.4" data-x="255.6" data-w="440.0">
+<rect class="map-sea" x="255.6" y="0" width="440.0" height="299.2"/>
+<g clip-path="url(#clip-east)"><path class="map-grid" d="M282.0 0V299.2M326.0 0V299.2M370.0 0V299.2M414.0 0V299.2M458.0 0V299.2M502.0 0V299.2M546.0 0V299.2M590.0 0V299.2M634.0 0V299.2M678.0 0V299.2M255.6 22.0H695.6M255.6 66.0H695.6M255.6 110.0H695.6M255.6 154.0H695.6M255.6 198.0H695.6M255.6 242.0H695.6M255.6 286.0H695.6"/>
+<path class="map-nb" d="M603.7,-41.3L599.6,-38.2L600.1,-42.1L601.3,-45.8L605.4,-53.4L608.4,-55.7L616.1,-64.6L628.9,-76.6L635.0,-77.9L639.1,-81.3L657.5,-100.9L666.0,-111.5L671.2,-115.8L679.0,-125.6L684.3,-128.0L687.8,-131.0L690.6,-135.3L691.8,-140.2L689.5,-147.2L691.4,-152.8L700.1,-169.2L702.3,-167.8L702.7,-165.7L701.4,-158.5L702.7,-156.0L701.2,-151.9L708.1,-134.3L708.2,-132.0L704.2,-127.9L694.3,-124.4L690.5,-121.1L686.4,-112.7L675.7,-109.7L668.4,-106.3L667.2,-103.9L668.0,-99.7L659.1,-84.6L653.1,-77.3L649.4,-74.9L644.1,-73.4L639.9,-70.5L633.5,-60.6L624.3,-54.1L615.2,-50.2L612.7,-45.7L603.7,-41.3ZM773.0,62.7L775.4,65.8L778.4,65.0L783.2,65.9L784.2,67.6L784.1,68.6L779.0,71.7L775.6,68.5L769.7,70.7L766.8,69.4L762.9,70.6L760.6,68.1L761.5,65.7L767.7,61.8L773.0,62.7ZM593.5,-16.9L591.2,-13.5L588.7,-17.4L588.9,-22.7L589.7,-24.2L593.4,-25.0L593.5,-16.9ZM733.0,98.7L731.8,101.4L730.4,102.6L727.2,100.5L726.4,102.6L722.6,103.4L720.2,106.5L716.6,107.4L714.1,106.9L714.4,104.1L721.2,99.9L725.5,98.4L729.3,95.4L731.2,95.0L733.0,98.7ZM605.6,-31.4L602.6,-30.4L602.0,-33.2L602.4,-35.9L605.6,-34.7L605.6,-31.4ZM207.9,167.7L201.9,169.3L198.4,167.0L202.2,164.2L204.4,163.5L204.7,162.3L197.9,160.5L196.0,158.9L194.1,154.8L194.2,152.1L202.9,145.2L204.9,144.4L205.2,147.3L211.3,154.6L211.3,161.2L207.9,167.7ZM937.1,286.2L928.7,293.7L923.9,301.2L916.8,309.3L907.5,313.3L902.5,313.5L887.2,316.6L877.1,316.8L865.7,315.6L861.9,311.7L857.6,308.6L853.9,308.3L822.4,308.8L803.0,310.8L788.7,308.1L766.6,310.6L762.0,310.3L752.8,307.4L747.5,306.8L742.2,307.5L737.4,310.2L735.5,312.0L727.6,322.7L725.4,328.3L722.6,338.6L723.4,349.0L726.3,358.6L732.6,368.2L733.9,369.6L740.7,372.3L744.8,375.7L748.6,385.4L751.4,390.3L757.1,390.0L767.5,391.9L772.5,388.9L778.2,379.2L785.0,371.3L788.9,367.6L791.3,366.5L793.8,367.0L798.5,370.7L803.5,371.6L808.7,371.1L814.1,368.5L817.7,364.9L822.3,363.3L839.0,363.9L849.1,363.2L849.0,361.8L846.5,359.0L861.5,355.1L866.4,356.0L870.7,358.5L872.4,361.1L873.1,364.2L870.6,374.2L867.2,375.1L863.9,374.1L860.7,369.9L856.2,368.4L849.7,369.6L845.5,372.5L832.3,389.3L821.0,398.4L803.8,404.5L800.3,407.7L797.6,412.0L794.6,413.4L791.2,413.9L783.4,410.7L781.6,412.6L781.3,415.6L783.9,416.7L788.1,420.0L791.3,424.6L797.9,427.2L799.9,428.6L803.3,432.6L808.8,441.9L810.6,446.9L813.6,451.0L822.8,457.9L823.3,459.9L822.8,462.2L823.5,464.3L826.8,468.3L827.6,470.8L824.0,474.1L823.8,478.8L821.6,485.2L821.1,489.3L824.5,492.5L829.1,494.6L833.3,499.5L835.5,500.8L836.8,502.6L836.7,505.3L838.6,506.9L840.3,509.7L843.0,510.4L845.1,508.4L847.3,508.8L848.6,510.8L849.6,516.1L849.5,521.4L848.4,523.2L846.0,523.2L841.7,521.0L841.8,524.1L830.7,524.6L819.1,527.8L815.0,529.8L812.4,533.3L812.2,535.7L813.2,540.8L811.7,542.6L806.3,543.3L794.4,540.6L791.9,539.4L788.6,536.0L787.4,531.6L789.8,518.4L792.9,512.9L793.2,510.1L789.6,506.7L784.3,505.3L779.8,502.5L762.2,486.5L761.2,484.9L761.9,479.8L768.4,469.4L769.1,462.4L768.3,451.1L765.6,447.5L760.7,446.4L755.7,446.2L750.8,447.4L737.0,456.3L733.5,459.8L733.2,464.3L737.9,472.9L739.3,477.3L741.2,493.1L741.1,494.9L738.9,499.5L737.9,509.8L738.9,524.3L740.5,533.2L739.8,538.0L735.6,548.4L734.3,556.4L739.2,567.3L740.9,576.0L735.7,573.8L725.4,575.3L719.9,575.4L714.0,579.1L709.6,580.5L702.5,576.9L698.4,573.0L694.6,568.7L693.9,563.8L697.1,553.5L700.9,544.6L700.7,538.6L704.1,529.0L704.9,524.6L705.4,507.5L699.1,494.1L699.8,486.4L696.5,482.9L693.9,482.2L677.8,485.7L674.6,483.2L672.2,479.5L669.7,468.9L670.2,463.8L671.8,458.9L668.5,451.6L668.5,449.7L669.6,448.0L676.2,444.3L682.1,439.2L684.0,434.8L684.1,429.4L685.6,424.2L692.2,414.9L693.3,410.3L691.6,403.0L692.3,399.7L691.6,392.0L693.8,384.7L700.4,369.9L706.8,362.0L709.3,360.0L712.6,363.6L715.2,367.9L715.2,364.0L712.0,351.3L709.8,333.9L710.4,332.2L712.6,332.5L714.9,331.0L716.1,328.2L713.7,321.8L713.6,319.5L718.2,310.4L723.5,305.1L724.5,299.5L728.9,295.9L732.1,292.1L733.9,287.3L736.2,286.7L738.1,290.9L740.3,292.7L744.7,294.0L748.5,292.4L751.0,288.5L755.2,284.4L760.2,274.9L764.5,272.3L769.6,271.6L775.2,274.4L783.8,275.3L788.6,281.4L792.0,283.0L804.2,282.1L814.8,284.6L829.2,285.2L838.9,288.6L846.9,292.8L849.3,292.6L852.2,289.4L856.9,288.6L866.2,289.2L891.3,293.1L895.0,292.6L910.0,285.0L916.1,277.9L921.5,275.9L923.3,272.6L924.4,268.7L932.7,265.4L935.9,260.7L941.5,255.2L946.9,255.8L949.3,257.7L952.3,263.9L947.2,269.3L943.2,278.1L937.1,286.2ZM265.7,240.8L261.7,246.6L263.1,250.5L266.0,251.8L266.8,258.9L274.0,266.7L279.6,271.1L283.8,275.6L287.0,277.6L295.9,286.2L304.3,292.1L309.0,291.4L323.3,285.2L330.5,283.8L338.6,284.1L347.3,286.2L350.1,286.2L352.7,285.0L359.9,286.0L361.6,285.5L366.6,281.0L373.5,279.7L377.4,271.1L378.2,266.7L381.0,264.9L391.0,261.4L411.5,261.1L413.5,261.9L413.5,265.9L414.3,266.9L417.0,267.0L434.2,272.7L436.6,272.4L441.4,275.6L447.5,272.3L453.7,266.9L458.0,266.0L470.1,265.3L475.0,264.0L480.5,266.1L482.0,265.4L485.8,258.9L489.0,248.6L493.2,246.7L494.5,242.9L492.7,239.7L491.4,234.9L492.6,231.0L500.6,226.6L509.9,219.0L510.0,217.1L505.6,214.1L505.8,205.0L507.2,202.6L512.9,196.9L515.6,198.3L522.0,196.5L523.7,192.4L523.5,188.8L524.6,182.9L526.9,178.4L527.1,175.9L526.0,170.1L527.0,156.7L528.2,155.1L531.9,145.5L536.4,142.8L539.9,138.7L541.4,138.7L546.9,141.2L551.9,138.4L556.4,138.0L560.1,138.4L564.2,140.4L568.6,137.7L571.9,139.1L576.7,138.4L594.4,139.2L602.2,140.8L609.8,145.5L615.3,146.5L611.9,148.1L610.5,150.7L614.6,154.5L614.9,157.1L622.0,162.9L624.2,167.7L621.4,169.6L617.7,170.0L612.4,165.9L611.8,168.7L609.8,170.3L597.5,169.9L592.5,170.6L597.3,172.0L605.2,179.2L606.9,181.9L604.2,187.3L605.5,189.5L612.3,193.4L615.0,193.7L616.9,195.2L616.9,197.8L618.1,200.2L615.0,201.1L620.7,203.0L618.1,205.7L624.6,209.1L625.4,212.6L629.0,218.2L635.5,225.4L636.9,228.0L636.9,230.4L635.8,232.5L632.1,235.0L628.8,239.3L624.7,240.8L628.0,243.4L630.9,247.9L637.5,255.1L654.8,267.7L662.1,272.0L671.5,281.8L676.4,284.1L677.3,286.8L673.3,291.0L667.3,293.1L657.5,294.2L642.6,291.5L638.2,289.1L634.7,284.3L630.1,281.7L633.0,287.6L632.4,290.9L630.6,293.4L622.8,297.9L614.3,315.0L613.0,319.6L610.4,338.8L610.4,344.2L614.2,354.4L615.2,362.0L614.7,363.9L600.6,370.7L596.4,374.4L590.1,382.3L586.2,383.8L583.4,383.6L581.1,382.1L578.6,375.9L578.1,380.6L579.9,385.7L579.2,388.4L577.5,390.5L570.4,394.9L570.0,398.3L568.8,400.3L560.6,405.4L558.1,408.5L564.7,408.5L564.9,412.0L565.9,414.6L564.6,420.3L559.8,424.2L564.4,426.2L569.2,427.1L570.9,431.2L570.2,436.1L569.3,440.5L565.8,441.7L561.5,440.9L559.9,442.3L559.5,444.5L562.5,443.4L562.4,449.1L560.5,457.7L558.7,460.2L555.9,461.0L553.3,459.1L552.8,461.3L557.3,467.6L553.4,470.1L552.6,472.3L548.5,477.3L546.7,481.0L546.0,485.0L544.1,488.2L488.5,513.5L486.7,512.7L485.5,510.9L484.7,492.9L481.6,483.8L481.1,478.6L477.6,483.2L473.2,481.6L471.4,480.0L471.3,478.0L473.2,472.3L468.4,477.9L465.8,477.6L463.6,476.4L462.8,474.5L461.6,474.3L456.2,479.4L449.0,482.1L445.0,482.0L441.9,480.5L441.7,472.8L440.8,470.6L438.9,469.8L437.1,470.1L432.0,472.1L430.2,471.8L429.1,472.8L415.5,459.1L412.7,470.2L403.4,476.2L396.4,479.6L382.5,476.1L375.6,478.8L368.0,485.3L365.9,486.3L363.8,486.3L362.2,485.4L362.8,475.5L362.2,464.5L361.6,462.4L359.4,459.3L356.6,457.1L353.5,460.9L347.8,460.8L342.2,459.1L337.4,460.1L328.0,464.5L322.9,465.1L320.2,464.1L318.5,461.8L319.5,459.6L321.6,458.0L317.7,459.3L312.9,462.9L311.4,462.2L307.3,457.2L298.6,459.1L295.3,461.4L293.3,460.5L292.2,458.7L291.9,448.3L287.5,428.3L286.2,418.1L285.3,415.6L280.2,412.0L280.4,406.7L283.0,402.3L283.6,397.1L281.3,386.1L279.3,382.0L272.6,374.5L268.0,371.5L258.0,368.2L252.7,368.5L249.4,365.5L249.9,362.2L251.7,359.9L254.1,359.4L254.4,358.1L249.3,355.4L245.1,351.8L243.7,349.6L243.3,347.2L243.4,341.7L246.6,330.4L249.3,328.6L241.3,318.9L235.6,314.4L233.9,295.1L234.3,289.8L236.2,280.1L239.4,277.0L243.8,274.8L238.5,275.5L241.3,264.2L250.0,255.0L254.7,245.4L265.7,240.8ZM269.3,381.9L260.5,386.4L258.4,386.2L256.8,384.6L257.8,375.9L258.9,373.4L265.0,373.1L268.8,374.3L270.7,375.7L271.5,378.6L271.0,380.4L269.3,381.9ZM233.0,202.2L230.9,204.5L228.6,203.0L232.2,198.4L233.0,198.0L233.0,202.2ZM618.6,146.6L628.9,145.8L630.6,151.6L622.4,153.8L617.5,148.7L618.6,146.6ZM619.0,185.7L618.4,187.1L614.7,183.6L613.6,181.0L614.1,179.0L618.0,178.8L620.0,180.1L619.0,185.7ZM508.2,114.4L512.0,121.0L513.7,126.1L514.3,133.9L516.4,137.2L514.8,138.5L512.9,138.7L506.7,136.8L503.2,123.6L503.2,114.4L508.2,114.4ZM503.2,114.4L492.5,120.8L490.9,122.4L492.8,133.6L495.0,136.7L492.5,141.6L493.7,142.3L492.2,146.6L489.9,149.8L486.8,152.3L484.8,152.9L480.5,149.0L476.3,142.7L472.2,142.4L470.7,140.6L470.7,138.4L467.9,133.0L460.8,127.9L471.2,127.3L476.7,124.9L482.0,122.1L495.0,112.4L501.8,109.0L504.1,109.3L503.2,114.4Z"/><path class="map-my" pathLength="1" d="M615.3,146.5L609.8,145.5L602.2,140.8L594.4,139.2L576.7,138.4L571.9,139.1L568.6,137.7L564.2,140.4L560.1,138.4L556.4,138.0L551.9,138.4L546.9,141.2L541.4,138.7L538.8,139.3L536.4,142.8L531.9,145.5L528.2,155.1L527.0,156.7L526.0,170.1L527.1,175.9L526.9,178.4L524.6,182.9L523.5,188.8L523.7,192.4L522.0,196.5L515.6,198.3L512.9,196.9L507.2,202.6L505.8,205.0L505.6,214.1L510.0,217.1L509.9,219.0L500.6,226.6L492.6,231.0L491.4,234.9L492.7,239.7L494.5,242.9L493.2,246.7L489.0,248.6L487.1,255.8L482.0,265.4L480.5,266.1L475.0,264.0L470.1,265.3L458.0,266.0L453.7,266.9L447.5,272.3L441.4,275.6L436.6,272.4L434.2,272.7L417.0,267.0L414.3,266.9L413.5,265.9L413.5,261.9L411.5,261.1L391.0,261.4L381.0,264.9L378.2,266.7L377.4,271.1L373.5,279.7L366.6,281.0L361.6,285.5L359.9,286.0L352.7,285.0L350.1,286.2L347.3,286.2L338.6,284.1L330.5,283.8L323.3,285.2L309.0,291.4L304.3,292.1L295.9,286.2L287.0,277.6L283.8,275.6L279.6,271.1L274.0,266.7L266.8,258.9L266.0,251.8L263.1,250.5L261.7,246.6L265.7,240.8L269.7,248.3L276.1,252.4L281.3,254.4L287.0,255.3L292.8,255.4L297.4,254.3L311.7,261.9L316.4,263.1L321.4,262.6L323.4,263.2L330.3,268.4L332.4,269.0L335.8,268.6L328.6,264.6L327.3,261.5L328.0,258.1L332.8,253.5L333.5,246.3L334.7,242.7L337.0,239.2L337.8,235.9L335.2,233.3L334.6,228.9L335.2,225.3L336.7,222.8L341.5,226.0L345.5,225.2L345.5,214.1L348.5,209.3L353.4,206.0L358.0,204.4L375.2,201.8L402.4,194.9L413.5,190.9L416.0,189.0L433.6,165.4L445.3,153.9L454.7,143.3L455.9,141.3L457.5,135.5L457.3,130.0L460.4,127.9L467.9,133.0L470.7,138.4L470.7,140.6L472.2,142.4L476.3,142.7L483.2,151.8L484.8,152.9L486.8,152.3L489.9,149.8L492.2,146.6L493.7,142.3L492.5,141.6L495.0,136.7L492.8,133.6L490.9,122.4L492.5,120.8L503.2,114.4L503.2,123.6L506.7,136.8L512.9,138.7L516.0,137.9L516.4,137.2L514.3,133.9L513.7,126.1L512.0,121.0L508.2,114.4L518.5,113.0L526.4,105.9L527.6,101.5L522.5,98.8L520.6,95.5L520.4,91.8L528.6,83.4L529.5,85.8L534.6,86.5L537.1,86.4L540.6,83.0L542.4,78.1L548.6,71.2L550.8,65.9L552.1,60.3L567.8,43.0L579.0,23.0L580.2,22.4L582.7,24.1L583.4,29.6L580.7,39.3L586.2,37.0L590.8,30.9L593.4,25.7L595.7,23.4L600.1,24.6L601.1,25.6L600.8,29.3L602.9,36.2L606.7,39.1L616.8,43.4L618.4,45.2L620.5,50.6L620.6,54.0L617.1,57.4L618.6,62.8L618.4,65.9L617.2,68.6L612.1,71.1L626.0,68.6L629.4,67.2L634.2,63.7L636.7,66.7L639.1,72.1L637.2,73.4L631.1,75.4L630.8,76.2L632.8,78.9L640.4,76.8L645.0,73.9L649.5,74.5L656.6,77.9L658.8,79.9L660.2,83.9L665.4,85.4L676.1,91.1L680.2,91.7L685.9,91.0L687.8,91.8L689.2,93.9L689.7,96.4L689.0,101.3L687.7,103.0L683.8,105.6L674.1,109.0L663.6,111.6L658.3,111.4L650.8,109.2L645.5,110.5L642.2,117.5L648.3,124.6L658.7,131.9L660.2,133.7L659.8,136.0L658.1,137.3L644.1,140.1L634.4,143.0L629.4,142.4L622.6,139.1L620.6,138.9L618.6,140.6L616.6,145.2L615.3,146.5ZM596.2,14.6L593.5,16.9L592.6,14.1L592.8,10.5L596.5,7.2L601.6,6.5L602.4,9.2L601.7,12.3L600.5,13.9L596.2,14.6ZM343.1,223.7L341.8,224.3L339.7,222.7L339.2,209.4L340.7,208.2L341.6,208.4L342.6,210.8L343.1,223.7ZM628.9,145.8L618.6,146.6L619.3,145.0L619.1,143.0L621.2,142.5L623.5,142.9L628.9,145.8Z"/></g>
+<rect class="map-frame" x="255.6" y="0" width="440.0" height="299.2"/>
+<text class="map-label" x="263.6" y="16">East Malaysia</text>
+<text class="map-tick" x="282.0" y="315.2" text-anchor="middle">110°E</text>
+<text class="map-tick" x="370.0" y="315.2" text-anchor="middle">112°E</text>
+<text class="map-tick" x="458.0" y="315.2" text-anchor="middle">114°E</text>
+<text class="map-tick" x="546.0" y="315.2" text-anchor="middle">116°E</text>
+<text class="map-tick" x="634.0" y="315.2" text-anchor="middle">118°E</text>
+</g>
+<text class="map-tick" x="-6" y="69.5" text-anchor="end">6°N</text>
+<text class="map-tick" x="-6" y="157.5" text-anchor="end">4°N</text>
+<text class="map-tick" x="-6" y="245.5" text-anchor="end">2°N</text>
+<text class="map-tick" x="-6" y="289.5" text-anchor="end">1°N</text>
+<path class="map-break" d="M243.6 0l6 8-6 8 6 8-6 8M243.6 267.2l6 8-6 8 6 8-6 8"/>
+<text class="map-gap" transform="translate(250.1 149.6) rotate(-90)" text-anchor="middle">South China Sea, not to scale</text>
+</g></svg>
+<button class="pin" type="button" style="--x:16.88%;--y:58.94%" data-place="klang-valley" aria-expanded="false" aria-controls="map-pop" aria-label="Selangor and the Klang Valley: 8 projects"><span class="pin-dot" aria-hidden="true"></span><span class="pin-n" aria-hidden="true">8</span></button>
+<button class="pin" type="button" style="--x:13.41%;--y:33.70%" data-place="lenggong" aria-expanded="false" aria-controls="map-pop" aria-label="Lenggong Geopark, Perak: 1 project"><span class="pin-dot" aria-hidden="true"></span><span class="pin-n" aria-hidden="true">1</span></button>
+<button class="pin" type="button" style="--x:29.62%;--y:81.12%" data-place="johor-bahru" aria-expanded="false" aria-controls="map-pop" aria-label="Johor Bahru and UTM: 2 projects"><span class="pin-dot" aria-hidden="true"></span><span class="pin-n" aria-hidden="true">2</span></button>
+<button class="pin" type="button" style="--x:62.10%;--y:66.91%" data-place="sarawak" aria-expanded="false" aria-controls="map-pop" aria-label="Sarawak: 1 project"><span class="pin-dot" aria-hidden="true"></span><span class="pin-n" aria-hidden="true">1</span></button>
+</div>
+<!-- /build:map -->
+      <div class="map-pop" id="map-pop" hidden></div>
+      <figcaption class="map-bar">
+        <span class="map-readout" id="map-coord">Point at the map to read coordinates</span>
+        <span class="map-key"><span class="pin-dot" aria-hidden="true"></span>Project locations. Select a marker to see them.</span>
       </figcaption>
     </figure>
   </div>
 </section>
 
-<!-- ============ PROJECTS ============ -->
-<section id="projects" aria-labelledby="projects-title">
-  <div class="wrap">
-    <div class="section-head">
-      <h2 class="section-title" id="projects-title">A portfolio of spatial thinking</h2>
-      <p class="section-lead">Geospatial engineering builds, academic GIS research and personal Web GIS explorations. Open a project for its technical detail and gallery, or go straight to the live site.</p>
-    </div>
-
-    <div class="filter-bar">
-      <div class="filter-tabs" id="filter-tabs" role="group" aria-label="Filter projects by category">
-        <button class="filter-tab" type="button" data-filter="all" aria-pressed="true">All <span class="count">15</span></button>
-        <button class="filter-tab" type="button" data-filter="geospatial-engineering" aria-pressed="false">Geospatial Engineering <span class="count">3</span></button>
-        <button class="filter-tab" type="button" data-filter="web-gis" aria-pressed="false">Web GIS <span class="count">11</span></button>
-        <button class="filter-tab" type="button" data-filter="gis" aria-pressed="false">GIS <span class="count">12</span></button>
-        <button class="filter-tab" type="button" data-filter="spatial-analysis" aria-pressed="false">Spatial Analysis <span class="count">8</span></button>
-        <button class="filter-tab" type="button" data-filter="remote-sensing" aria-pressed="false">Remote Sensing <span class="count">3</span></button>
-        <button class="filter-tab" type="button" data-filter="environmental" aria-pressed="false">Environmental <span class="count">4</span></button>
-        <button class="filter-tab" type="button" data-filter="data-visualization" aria-pressed="false">Data Visualisation <span class="count">6</span></button>
-        <button class="filter-tab" type="button" data-filter="ai-assisted" aria-pressed="false">AI-Assisted Development <span class="count">6</span></button>
-        <button class="filter-tab" type="button" data-filter="academic" aria-pressed="false">Academic Projects <span class="count">6</span></button>
-      </div>
-      <div class="search-box">
-        <svg class="icon" aria-hidden="true"><use href="#i-search"></use></svg>
-        <label class="sr-only" for="project-search">Search projects by title, description or technology</label>
-        <input type="search" id="project-search" placeholder="Search projects or tools" autocomplete="off">
-      </div>
-    </div>
-    <p id="project-status" class="project-status" role="status" aria-live="polite">Showing all 15 projects</p>
-
-    <div class="projects-grid" id="projects-grid">
-      <!-- Static fallback, replaced by portfolio-app script. -->
-      <div class="fallback">
-        <h3>Geospatial Engineering &amp; Web GIS</h3>
-        <ul>
-          <li><a href="https://klang-valley-digital-twin.vercel.app">Klang Valley Digital Twin | 3D Urban &amp; Environmental Observatory</a></li>
-          <li><a href="https://powergrid-intelligence.pages.dev">PowerGrid Intelligence: Electricity Distribution Asset Management &amp; Spatial Intelligence Web GIS</a></li>
-          <li><a href="https://klia-flight-tracker.pages.dev">KLIA Live Flight Tracker 3D</a></li>
-        </ul>
-        <h3>Academic &amp; university projects</h3>
-        <ul>
-          <li>Assessing Land Cover Changes and Future Land Cover Prediction in Lenggong Geopark Using GIS Analysis</li>
-          <li><a href="https://eqal11.github.io/EV-Charger-Dashboard/">Web GIS Dashboard for EV Charging Station Monitoring</a></li>
-          <li>GIS-Based Data Centre Site Selection</li>
-          <li>GIS Training Camp 2: Above-Ground Biomass Estimation</li>
-          <li>Web GIS Application Development: POI System</li>
-          <li>Monitoring Wind Speed and Direction in Sarawak (Subject: Non-Imaging Remote Sensing)</li>
-        </ul>
-        <h3>Geospatial Application Studio</h3>
-        <ul>
-          <li><a href="https://eqal11.github.io/malaysia-haze-watch/">Malaysia Haze Watch</a></li>
-          <li><a href="https://eqal11.github.io/hulu-selangor-nrw/">Hulu Selangor NRW Monitor</a></li>
-          <li><a href="https://malaysia-transit-live.netlify.app/">Malaysia Transit Live</a></li>
-          <li><a href="https://last-meter-delivery-kl.netlify.app/">Last-Meter Delivery 3D</a></li>
-          <li><a href="https://site-selection-malaysia.netlify.app/">Site Selection Malaysia</a></li>
-          <li><a href="https://kl-corporate-explorer.netlify.app/#klcc">KL Corporate District 3D Explorer</a></li>
-        </ul>
-      </div>
-    </div>
-  </div>
-</section>
-
 <!-- ============ ABOUT ============ -->
-<section id="about" aria-labelledby="about-title">
-  <div class="wrap about-grid">
-    <div>
-      <h2 class="section-title" id="about-title">Who I am</h2>
-      <div class="about-text">
+<section id="about" class="section" aria-labelledby="about-title">
+  <div class="wrap">
+    <div class="section-head" data-reveal>
+      <h2 id="about-title">About</h2>
+    </div>
+    <div class="about-grid">
+      <div class="about-text" data-reveal>
         <p>I am a Bachelor of Science in Geoinformatics (Honours) graduate from Universiti Teknologi Malaysia with a CGPA of 3.55.</p>
         <p>My experience includes GIS analysis, spatial data processing, remote sensing, GIS digitization, QA/QC, spatial modelling and Web GIS development.</p>
         <p>I gained practical industry exposure during my GIS internship at Lat Connect 60 AI in Damansara Heights, Kuala Lumpur.</p>
         <p>I am currently seeking opportunities where I can apply my geospatial knowledge while continuing to develop my technical skills.</p>
       </div>
+      <div class="profile" data-reveal>
+        <p class="profile-name">Mohamad Shazwan Haikal bin Sartunis</p>
+        <p class="profile-role">Geoinformatics graduate</p>
+        <dl class="profile-list">
+          <div><dt>University</dt><dd>Universiti Teknologi Malaysia (UTM)</dd></div>
+          <div><dt>CGPA</dt><dd>3.55</dd></div>
+          <div><dt>Based in</dt><dd>Hulu Bernam, Selangor</dd></div>
+          <div><dt>Languages</dt><dd>Malay (native), English and Indonesian (professional working proficiency)</dd></div>
+          <div><dt>Status</dt><dd>Seeking GIS and geospatial roles</dd></div>
+        </dl>
+        <a class="btn btn-quiet btn-sm" href="assets/cv/RESUME_MohamadShazwanHaikal.pdf" target="_blank" rel="noopener"><svg class="icon" aria-hidden="true"><use href="#i-file"></use></svg>View CV<span class="sr-only"> (PDF, opens in a new tab)</span></a>
+      </div>
     </div>
-    <div class="profile-card">
-      <h3>Mohamad Shazwan Haikal bin Sartunis</h3>
-      <p class="profile-role">Geoinformatics Graduate</p>
-      <dl>
-        <div class="profile-row"><dt>University</dt><dd>UTM</dd></div>
-        <div class="profile-row"><dt>CGPA</dt><dd>3.55</dd></div>
-        <div class="profile-row"><dt>Location</dt><dd>Selangor, Malaysia</dd></div>
-        <div class="profile-row"><dt>Status</dt><dd>Seeking GIS roles</dd></div>
-      </dl>
+
+    <h3 class="sub-title" id="timeline-title" data-reveal>Education and career</h3>
+    <ol class="timeline" aria-labelledby="timeline-title">
+      <li class="tl-item" data-reveal>
+        <p class="tl-when"><time datetime="2020">2020</time> to <time datetime="2022">2022</time></p>
+        <div class="tl-body">
+          <h4>Sijil Tinggi Pelajaran Malaysia (STPM)</h4>
+          <p>Sekolah Menengah Kebangsaan Proton City, Tanjong Malim, Perak. CGPA 3.33.</p>
+        </div>
+      </li>
+      <li class="tl-item" data-reveal>
+        <p class="tl-when"><time datetime="2022">2022</time> to <time datetime="2026">2026</time></p>
+        <div class="tl-body">
+          <h4>Bachelor of Science in Geoinformatics (Honours)</h4>
+          <p>Universiti Teknologi Malaysia. CGPA 3.55. Dean's List Award in 2025 and 2026.</p>
+        </div>
+      </li>
+      <li class="tl-item" data-reveal>
+        <p class="tl-when"><time datetime="2024">2024</time></p>
+        <div class="tl-body">
+          <h4>Committee member, Geoinfo Club</h4>
+          <p>Student club at UTM.</p>
+        </div>
+      </li>
+      <li class="tl-item tl-item--key" data-reveal>
+        <p class="tl-when"><time datetime="2025-07">July</time> to <time datetime="2025-10">October 2025</time></p>
+        <div class="tl-body">
+          <h4>GIS intern, Lat Connect 60 AI</h4>
+          <p>Damansara Heights, Kuala Lumpur. GIS digitization, QA/QC, ModelBuilder automation and satellite data processing.</p>
+        </div>
+      </li>
+      <li class="tl-item" data-reveal>
+        <p class="tl-when"><time datetime="2025">2025</time></p>
+        <div class="tl-body">
+          <h4>First place, Grab GeoStars Competition</h4>
+          <p>Participant in the 2025 GeoStars Program. <a href="achievements/grab-geostars-2025/">Read about GeoStars</a>.</p>
+        </div>
+      </li>
+      <li class="tl-item" data-reveal>
+        <p class="tl-when"><time datetime="2026">2026</time></p>
+        <div class="tl-body">
+          <h4>Final year project</h4>
+          <p><a href="projects/lenggong/">Land cover change and future land cover prediction in Lenggong Geopark</a>.</p>
+        </div>
+      </li>
+    </ol>
+  </div>
+</section>
+
+<!-- ============ SKILLS ============ -->
+<section id="skills" class="section" aria-labelledby="skills-title">
+  <div class="wrap">
+    <div class="section-head" data-reveal>
+      <h2 id="skills-title">Skills</h2>
+      <p>Tools and methods I have applied in coursework, my internship and the projects on this page.</p>
+    </div>
+    <div class="skills-grid">
+      <div class="skill" data-reveal><h3>GIS software</h3>
+        <ul class="chips"><li>ArcGIS Pro</li><li>ArcMap</li><li>QGIS</li><li>SuperMap</li></ul></div>
+      <div class="skill" data-reveal><h3>Remote sensing and Earth observation</h3>
+        <ul class="chips"><li>Google Earth Engine</li><li>Satellite imagery processing</li><li>Land cover classification</li><li>NDVI</li><li>NDMI</li><li>NBR</li><li>Shoreline change analysis</li></ul></div>
+      <div class="skill skill--wide" data-reveal><h3>Spatial analysis and modelling</h3>
+        <ul class="chips"><li>Suitability analysis</li><li>MCDM</li><li>AHP</li><li>Constraint mapping</li><li>Buffer analysis</li><li>Zonal analysis</li><li>DEM terrain analysis</li><li>Network analysis</li><li>Land cover prediction (MOLUSCE, FLUS)</li></ul></div>
+      <div class="skill" data-reveal><h3>GIS automation</h3>
+        <ul class="chips"><li>ArcGIS ModelBuilder</li><li>Basic Python</li></ul></div>
+      <div class="skill skill--wide" data-reveal><h3>Web GIS and development</h3>
+        <ul class="chips"><li>Leaflet.js</li><li>HTML</li><li>CSS</li><li>JavaScript</li><li>React.js</li><li>PHP</li><li>MySQL</li></ul>
+        <p class="skill-note">Also used in my portfolio projects: TypeScript, CesiumJS, MapLibre GL and PostGIS.</p></div>
+      <div class="skill" data-reveal><h3>Geospatial data</h3>
+        <ul class="chips"><li>Shapefile</li><li>GeoJSON</li><li>KML/KMZ</li><li>Vector data</li><li>Raster data</li></ul></div>
+      <div class="skill" data-reveal><h3>Other tools</h3>
+        <ul class="chips"><li>Microsoft Excel</li><li>Microsoft Word</li><li>PowerPoint</li><li>Canva</li><li>Ocean Data View</li></ul></div>
+      <div class="skill" data-reveal><h3>AI and digital tools</h3>
+        <ul class="chips"><li>Generative AI</li><li>Prompt engineering</li><li>AI-assisted research</li><li>AI-assisted coding</li><li>AI content evaluation</li></ul></div>
     </div>
   </div>
 </section>
 
-<!-- ============ STATS ============ -->
-<section class="stats" aria-label="Portfolio at a glance">
-  <dl class="wrap stats-grid">
-    <div class="stat"><dt>GIS internship</dt><dd class="stat-num">1</dd><dd class="stat-sub">Industry experience</dd></div>
-    <div class="stat"><dt>Projects in this portfolio</dt><dd class="stat-num" data-stat="projects">15</dd><dd class="stat-sub">Academic, engineering and studio work</dd></div>
-    <div class="stat"><dt>Published web applications</dt><dd class="stat-num" data-stat="live">10</dd><dd class="stat-sub">Each with a live link</dd></div>
-    <div class="stat"><dt>CGPA</dt><dd class="stat-num">3.55</dd><dd class="stat-sub">BSc Geoinformatics, UTM</dd></div>
-  </dl>
-</section>
-
-<!-- ============ SKILLS ============ -->
-<section id="skills" aria-labelledby="skills-title">
+<!-- ============ PROJECTS ============ -->
+<section id="projects" class="section" aria-labelledby="projects-title">
   <div class="wrap">
-    <div class="section-head">
-      <h2 class="section-title" id="skills-title">Technical toolkit</h2>
-      <p class="section-lead">Tools and methods I've applied across GIS, remote sensing and Web GIS coursework and internship work.</p>
+    <div class="section-head" data-reveal>
+      <h2 id="projects-title">Projects</h2>
+      <p><!-- build:count -->15<!-- /build:count --> projects: published Web GIS applications, university research and coursework, and personal builds made with AI assistance. Each one has its own page with methods, tools and results.</p>
     </div>
-    <div class="skills-grid">
-      <div class="skill-cat"><h3>GIS &amp; Geospatial</h3>
-        <ul class="tags"><li>ArcGIS Pro</li><li>ArcMap</li><li>QGIS</li><li>SuperMap</li><li>Google Earth Engine</li></ul></div>
-      <div class="skill-cat"><h3>Spatial Analysis</h3>
-        <ul class="tags"><li>Suitability Analysis</li><li>MCDM</li><li>AHP</li><li>Buffer Analysis</li><li>Zonal Analysis</li><li>DEM Terrain Analysis</li><li>Network Analysis</li><li>Land Cover Classification</li><li>Shoreline Change</li></ul></div>
-      <div class="skill-cat"><h3>Remote Sensing</h3>
-        <ul class="tags"><li>Satellite Imagery</li><li>NDVI</li><li>NDMI</li><li>NBR</li><li>Land Cover Classification</li></ul></div>
-      <div class="skill-cat"><h3>GIS Automation</h3>
-        <ul class="tags"><li>ArcGIS ModelBuilder</li><li>Basic Python</li></ul></div>
-      <div class="skill-cat"><h3>Web GIS</h3>
-        <ul class="tags"><li>Leaflet.js</li><li>HTML</li><li>CSS</li><li>JavaScript</li><li>React.js</li><li>PHP</li><li>MySQL</li></ul></div>
-      <div class="skill-cat"><h3>Geospatial Data</h3>
-        <ul class="tags"><li>Shapefile</li><li>GeoJSON</li><li>KML/KMZ</li><li>Vector Data</li><li>Raster Data</li></ul></div>
-      <div class="skill-cat"><h3>Other Tools</h3>
-        <ul class="tags"><li>Excel</li><li>PowerPoint</li><li>Canva</li><li>Ocean Data View</li><li>FLUS</li></ul></div>
-      <div class="skill-cat"><h3>AI &amp; Digital Tools</h3>
-        <ul class="tags"><li>Generative AI</li><li>Prompt Engineering</li><li>AI-Assisted Research</li><li>AI-Assisted Coding</li><li>AI Content Evaluation</li></ul></div>
+    <div class="filter-bar js-only" role="group" aria-label="Filter projects by category">
+<!-- build:filters -->
+<button class="chip-btn" type="button" data-filter="all" aria-pressed="true">All <span class="count">15</span></button>
+<button class="chip-btn" type="button" data-filter="web-gis" aria-pressed="false">Web GIS <span class="count">11</span></button>
+<button class="chip-btn" type="button" data-filter="spatial" aria-pressed="false">GIS &amp; spatial analysis <span class="count">12</span></button>
+<button class="chip-btn" type="button" data-filter="remote-sensing" aria-pressed="false">Remote sensing <span class="count">3</span></button>
+<button class="chip-btn" type="button" data-filter="environmental" aria-pressed="false">Environmental <span class="count">4</span></button>
+<button class="chip-btn" type="button" data-filter="development" aria-pressed="false">Geospatial development <span class="count">4</span></button>
+<button class="chip-btn" type="button" data-filter="academic" aria-pressed="false">Academic <span class="count">6</span></button>
+<button class="chip-btn" type="button" data-filter="ai-assisted" aria-pressed="false">AI-assisted <span class="count">5</span></button>
+<!-- /build:filters -->
+    </div>
+    <p class="filter-status js-only" id="filter-status" role="status" aria-live="polite"></p>
+    <div class="groups" id="project-groups">
+<!-- build:projects -->
+<section class="group" data-group="engineering" aria-labelledby="group-engineering">
+  <div class="group-head">
+    <h3 id="group-engineering">Geospatial engineering and Web GIS</h3>
+    <p>Full-stack and 3D Web GIS applications built with real open data.</p>
+  </div>
+  <div class="bento">
+<article class="card card--feature" id="card-klang-valley-digital-twin" data-filters="web-gis spatial environmental development">
+  <button class="card-media" type="button" data-preview="klang-valley-digital-twin" aria-label="Quick preview: Klang Valley Digital Twin | 3D Urban &amp; Environmental Observatory">
+    <img src="assets/thumbs/projects/klang-valley-digital-twin/overview.webp" width="960" height="600" alt="Screenshot from Klang Valley Digital Twin | 3D Urban &amp; Environmental Observatory: 3D city view of Kuala Lumpur" decoding="async" loading="lazy" sizes="(min-width: 1100px) 50vw, 100vw">
+  </button>
+  <div class="card-body">
+    <p class="card-meta">2026 / Klang Valley, Malaysia</p>
+    <h4 class="card-title"><a href="projects/klang-valley-digital-twin/">Klang Valley Digital Twin | 3D Urban &amp; Environmental Observatory</a></h4>
+    <p class="card-cat">3D Web GIS / Geospatial Data Engineering / Environmental Data Visualisation</p>
+    
+    <p class="card-desc">Developed an interactive 3D Web GIS for Klang Valley using CesiumJS, React and TypeScript. Integrated model-based weather and air-quality forecasts, terrain data and public transit stops, with spatial interpolation, H3 grid analysis, time-series charts and geospatial exports.</p>
+    <ul class="chips" aria-label="Technologies"><li>CesiumJS</li><li>React</li><li>TypeScript</li><li>Vite</li></ul>
+    <div class="card-actions">
+      <a class="btn btn-primary btn-sm" href="projects/klang-valley-digital-twin/">View project<span class="sr-only">: Klang Valley Digital Twin | 3D Urban &amp; Environmental Observatory</span></a>
+      <button class="btn btn-quiet btn-sm js-only" type="button" data-preview="klang-valley-digital-twin">Preview<span class="sr-only">: Klang Valley Digital Twin | 3D Urban &amp; Environmental Observatory</span></button>
+      <a class="btn btn-quiet btn-sm" href="https://klang-valley-digital-twin.vercel.app" target="_blank" rel="noopener"><svg class="icon" aria-hidden="true"><use href="#i-external"></use></svg>Live demo<span class="sr-only"> (opens in a new tab)</span></a>
+    </div>
+  </div>
+</article>
+<article class="card card--wide" id="card-malaysia-transit-live" data-filters="web-gis spatial development">
+  <button class="card-media" type="button" data-preview="malaysia-transit-live" aria-label="Quick preview: Malaysia Transit Live">
+    <img src="assets/thumbs/projects/malaysia-transit-live/live-map.webp" width="960" height="600" alt="Screenshot from Malaysia Transit Live: Live map" decoding="async" loading="lazy" sizes="(min-width: 1100px) 50vw, 100vw">
+  </button>
+  <div class="card-body">
+    <p class="card-meta">December 2026 / Malaysia</p>
+    <h4 class="card-title"><a href="projects/malaysia-transit-live/">Malaysia Transit Live</a></h4>
+    <p class="card-cat">Transport Web GIS / 3D Visualisation / Open Data Engineering</p>
+    
+    <p class="card-desc">A journey planner, live transit map and 3D view of Malaysian public transport, built only from official open data.</p>
+    <ul class="chips" aria-label="Technologies"><li>React</li><li>TypeScript</li><li>MapLibre GL</li><li>CesiumJS</li><li>GTFS-Realtime</li></ul>
+    <div class="card-actions">
+      <a class="btn btn-primary btn-sm" href="projects/malaysia-transit-live/">View project<span class="sr-only">: Malaysia Transit Live</span></a>
+      <button class="btn btn-quiet btn-sm js-only" type="button" data-preview="malaysia-transit-live">Preview<span class="sr-only">: Malaysia Transit Live</span></button>
+      <a class="btn btn-quiet btn-sm" href="https://malaysia-transit-live.pages.dev" target="_blank" rel="noopener"><svg class="icon" aria-hidden="true"><use href="#i-external"></use></svg>Live demo<span class="sr-only"> (opens in a new tab)</span></a><span class="code-note">Code available on request</span>
+    </div>
+  </div>
+</article>
+<article class="card " id="card-powergrid-intelligence" data-filters="web-gis spatial development">
+  <button class="card-media" type="button" data-preview="powergrid-intelligence" aria-label="Quick preview: PowerGrid Intelligence: Electricity Distribution Asset Management &amp; Spatial Intelligence Web GIS">
+    <img src="assets/thumbs/projects/powergrid-intelligence/dashboard.webp" width="960" height="600" alt="Screenshot from PowerGrid Intelligence: Electricity Distribution Asset Management &amp; Spatial Intelligence Web GIS: Executive dashboard" decoding="async" loading="lazy" sizes="(min-width: 1100px) 50vw, 100vw">
+  </button>
+  <div class="card-body">
+    <p class="card-meta">2026 / Selangor, Malaysia</p>
+    <h4 class="card-title"><a href="projects/powergrid-intelligence/">PowerGrid Intelligence: Electricity Distribution Asset Management &amp; Spatial Intelligence Web GIS</a></h4>
+    <p class="card-cat">Utility Web GIS / Spatial Database / Full-stack GIS</p>
+    
+    <p class="card-desc">A full-stack Web GIS for electricity infrastructure asset management covering all nine districts of Selangor, Malaysia. It manages 7,664 real OpenStreetMap power assets with full data provenance. Users can map, filter, analyse and report on substations, transmission lines, towers and transformers. All spatial analysis runs server-side in PostGIS. Access control, data-integrity rules and audit logging are enforced in the database. Built only with real open data.</p>
+    <ul class="chips" aria-label="Technologies"><li>React</li><li>TypeScript</li><li>Vite</li><li>Tailwind CSS</li></ul>
+    <div class="card-actions">
+      <a class="btn btn-primary btn-sm" href="projects/powergrid-intelligence/">View project<span class="sr-only">: PowerGrid Intelligence: Electricity Distribution Asset Management &amp; Spatial Intelligence Web GIS</span></a>
+      <button class="btn btn-quiet btn-sm js-only" type="button" data-preview="powergrid-intelligence">Preview<span class="sr-only">: PowerGrid Intelligence: Electricity Distribution Asset Management &amp; Spatial Intelligence Web GIS</span></button>
+      <a class="btn btn-quiet btn-sm" href="https://powergrid-intelligence.pages.dev" target="_blank" rel="noopener"><svg class="icon" aria-hidden="true"><use href="#i-external"></use></svg>Live demo<span class="sr-only"> (opens in a new tab)</span></a><a class="btn btn-quiet btn-sm" href="https://github.com/eqal11/powergrid-intelligence" target="_blank" rel="noopener"><svg class="icon" aria-hidden="true"><use href="#i-github"></use></svg>GitHub<span class="sr-only"> (opens in a new tab)</span></a>
+    </div>
+  </div>
+</article>
+<article class="card " id="card-klia-live-flight-tracker" data-filters="web-gis spatial development">
+  <button class="card-media" type="button" data-preview="klia-live-flight-tracker" aria-label="Quick preview: KLIA Live Flight Tracker 3D">
+    <img src="assets/thumbs/projects/klia-live-flight-tracker/live-tracking.webp" width="960" height="600" alt="Screenshot from KLIA Live Flight Tracker 3D: Live tracking view" decoding="async" loading="lazy" sizes="(min-width: 1100px) 50vw, 100vw">
+  </button>
+  <div class="card-body">
+    <p class="card-meta">2026 / KLIA, Sepang, Malaysia</p>
+    <h4 class="card-title"><a href="projects/klia-live-flight-tracker/">KLIA Live Flight Tracker 3D</a></h4>
+    <p class="card-cat">3D Web GIS / Aviation Data Visualisation / Serverless Data Pipeline</p>
+    
+    <p class="card-desc">A real-time 3D Web GIS application that tracks aircraft around Kuala Lumpur International Airport using open ADS-B data. It models ICAO Annex 14 Obstacle Limitation Surfaces in 3D and checks 2,352 OpenStreetMap buildings for surface penetration. Live weather (METAR/TAF), terrain, H3 traffic density analytics and 72-hour flight replay are included. It runs fully serverless on Cloudflare, with an automated data collector storing flight history every minute.</p>
+    <ul class="chips" aria-label="Technologies"><li>MapLibre GL JS</li><li>deck.gl</li><li>React</li><li>TypeScript</li></ul>
+    <div class="card-actions">
+      <a class="btn btn-primary btn-sm" href="projects/klia-live-flight-tracker/">View project<span class="sr-only">: KLIA Live Flight Tracker 3D</span></a>
+      <button class="btn btn-quiet btn-sm js-only" type="button" data-preview="klia-live-flight-tracker">Preview<span class="sr-only">: KLIA Live Flight Tracker 3D</span></button>
+      <a class="btn btn-quiet btn-sm" href="https://klia-flight-tracker.pages.dev" target="_blank" rel="noopener"><svg class="icon" aria-hidden="true"><use href="#i-external"></use></svg>Live demo<span class="sr-only"> (opens in a new tab)</span></a>
+    </div>
+  </div>
+</article>
+  </div>
+</section>
+<section class="group" data-group="academic" aria-labelledby="group-academic">
+  <div class="group-head">
+    <h3 id="group-academic">Academic and university projects</h3>
+    <p>Final year research, coursework and training camp work at UTM.</p>
+  </div>
+  <div class="bento">
+<article class="card card--wide" id="card-lenggong" data-filters="spatial remote-sensing academic">
+  <button class="card-media card-media--contain" type="button" data-preview="lenggong" aria-label="Quick preview: Assessing Land Cover Changes and Future Land Cover Prediction in Lenggong Geopark Using GIS Analysis">
+    <img src="assets/thumbs/projects/lenggong/lc-15.webp" width="679" height="960" alt="Figure from Assessing Land Cover Changes and Future Land Cover Prediction in Lenggong Geopark Using GIS Analysis: 2015 Land Cover Classification" decoding="async" loading="lazy" sizes="(min-width: 1100px) 50vw, 100vw">
+  </button>
+  <div class="card-body">
+    <p class="card-meta">2026</p>
+    <h4 class="card-title"><a href="projects/lenggong/">Assessing Land Cover Changes and Future Land Cover Prediction in Lenggong Geopark Using GIS Analysis</a></h4>
+    <p class="card-cat">GIS Analysis / Remote Sensing / Spatial Modelling</p>
+    
+    <p class="card-desc">Multi-temporal land cover analysis of Lenggong Geopark using satellite imagery from 2015–2025, followed by GIS-based modelling to predict future land cover scenarios and examine development pressure surrounding UNESCO Geosites.</p>
+    <ul class="chips" aria-label="Technologies"><li>Google Earth Engine</li><li>QGIS</li><li>MOLUSCE</li><li>GIS</li></ul>
+    <div class="card-actions">
+      <a class="btn btn-primary btn-sm" href="projects/lenggong/">View project<span class="sr-only">: Assessing Land Cover Changes and Future Land Cover Prediction in Lenggong Geopark Using GIS Analysis</span></a>
+      <button class="btn btn-quiet btn-sm js-only" type="button" data-preview="lenggong">Preview<span class="sr-only">: Assessing Land Cover Changes and Future Land Cover Prediction in Lenggong Geopark Using GIS Analysis</span></button>
+      
+    </div>
+  </div>
+</article>
+<article class="card " id="card-ev-charging" data-filters="web-gis spatial academic">
+  <button class="card-media" type="button" data-preview="ev-charging" aria-label="Quick preview: Web GIS Dashboard for EV Charging Station Monitoring">
+    <img src="assets/thumbs/projects/ev-charging/live-dashboard.webp" width="960" height="600" alt="Screenshot from Web GIS Dashboard for EV Charging Station Monitoring: Published dashboard" decoding="async" loading="lazy" sizes="(min-width: 1100px) 50vw, 100vw">
+  </button>
+  <div class="card-body">
+    <p class="card-meta">2025 / Johor Bahru</p>
+    <h4 class="card-title"><a href="projects/ev-charging/">Web GIS Dashboard for EV Charging Station Monitoring</a></h4>
+    <p class="card-cat">Web GIS / Interactive Mapping / Spatial Database</p>
+    
+    <p class="card-desc">Designed and developed an interactive Web GIS dashboard integrating a dataset of 108 EV charging stations for spatial monitoring, visualization, search, and route-based location analysis.</p>
+    <ul class="chips" aria-label="Technologies"><li>Leaflet.js</li><li>HTML</li><li>CSS</li><li>JavaScript</li></ul>
+    <div class="card-actions">
+      <a class="btn btn-primary btn-sm" href="projects/ev-charging/">View project<span class="sr-only">: Web GIS Dashboard for EV Charging Station Monitoring</span></a>
+      <button class="btn btn-quiet btn-sm js-only" type="button" data-preview="ev-charging">Preview<span class="sr-only">: Web GIS Dashboard for EV Charging Station Monitoring</span></button>
+      <a class="btn btn-quiet btn-sm" href="https://eqal11.github.io/EV-Charger-Dashboard/" target="_blank" rel="noopener"><svg class="icon" aria-hidden="true"><use href="#i-external"></use></svg>Live demo<span class="sr-only"> (opens in a new tab)</span></a>
+    </div>
+  </div>
+</article>
+<article class="card " id="card-datacentre" data-filters="spatial academic">
+  <button class="card-media card-media--contain" type="button" data-preview="datacentre" aria-label="Quick preview: GIS-Based Data Centre Site Selection">
+    <img src="assets/thumbs/projects/datacentre/input_criteria_layer.webp" width="650" height="286" alt="Figure from GIS-Based Data Centre Site Selection: Input Criteria Layers" decoding="async" loading="lazy" sizes="(min-width: 1100px) 50vw, 100vw">
+  </button>
+  <div class="card-body">
+    <p class="card-meta">2025</p>
+    <h4 class="card-title"><a href="projects/datacentre/">GIS-Based Data Centre Site Selection</a></h4>
+    <p class="card-cat">Spatial Analysis / MCDM / AHP / Suitability Analysis</p>
+    
+    <p class="card-desc">Applied Multi-Criteria Decision Making and Analytical Hierarchy Process to evaluate spatial suitability for data centre development using multiple geographic criteria.</p>
+    <ul class="chips" aria-label="Technologies"><li>QGIS</li><li>GIS</li><li>MCDM</li><li>AHP</li></ul>
+    <div class="card-actions">
+      <a class="btn btn-primary btn-sm" href="projects/datacentre/">View project<span class="sr-only">: GIS-Based Data Centre Site Selection</span></a>
+      <button class="btn btn-quiet btn-sm js-only" type="button" data-preview="datacentre">Preview<span class="sr-only">: GIS-Based Data Centre Site Selection</span></button>
+      
+    </div>
+  </div>
+</article>
+<article class="card " id="card-agb" data-filters="remote-sensing environmental academic">
+  <button class="card-media card-media--contain" type="button" data-preview="agb" aria-label="Quick preview: GIS Training Camp 2: Above-Ground Biomass Estimation">
+    <img src="assets/thumbs/projects/agb/field%20data%20collection.webp" width="720" height="960" alt="Figure from GIS Training Camp 2: Above-Ground Biomass Estimation: Field Data Collection" decoding="async" loading="lazy" sizes="(min-width: 1100px) 50vw, 100vw">
+  </button>
+  <div class="card-body">
+    <p class="card-meta">2025</p>
+    <h4 class="card-title"><a href="projects/agb/">GIS Training Camp 2: Above-Ground Biomass Estimation</a></h4>
+    <p class="card-cat">Remote Sensing / GIS / Environmental Analysis</p>
+    
+    <p class="card-desc">Field and remote sensing-based assessment of above-ground biomass in the UTM Recreational Forest, combining field measurements, allometric equations, spatial analysis and thematic mapping.</p>
+    <ul class="chips" aria-label="Technologies"><li>GIS</li><li>Remote Sensing</li><li>Allometric Equations</li></ul>
+    <div class="card-actions">
+      <a class="btn btn-primary btn-sm" href="projects/agb/">View project<span class="sr-only">: GIS Training Camp 2: Above-Ground Biomass Estimation</span></a>
+      <button class="btn btn-quiet btn-sm js-only" type="button" data-preview="agb">Preview<span class="sr-only">: GIS Training Camp 2: Above-Ground Biomass Estimation</span></button>
+      
+    </div>
+  </div>
+</article>
+<article class="card " id="card-poi" data-filters="web-gis academic">
+  <button class="card-media card-media--contain" type="button" data-preview="poi" aria-label="Quick preview: Web GIS Application Development: POI System">
+    <img src="assets/thumbs/projects/poi/main_interface.webp" width="960" height="471" alt="Figure from Web GIS Application Development: POI System: Main Interface" decoding="async" loading="lazy" sizes="(min-width: 1100px) 50vw, 100vw">
+  </button>
+  <div class="card-body">
+    <p class="card-meta">2025</p>
+    <h4 class="card-title"><a href="projects/poi/">Web GIS Application Development: POI System</a></h4>
+    <p class="card-cat">Web GIS / Database / Spatial Data Management</p>
+    
+    <p class="card-desc">Developed a Web GIS application for managing and visualizing flora and fauna point-of-interest data with spatial database functionality.</p>
+    <ul class="chips" aria-label="Technologies"><li>PHP</li><li>MySQL</li><li>Bootstrap</li><li>Leaflet.js</li></ul>
+    <div class="card-actions">
+      <a class="btn btn-primary btn-sm" href="projects/poi/">View project<span class="sr-only">: Web GIS Application Development: POI System</span></a>
+      <button class="btn btn-quiet btn-sm js-only" type="button" data-preview="poi">Preview<span class="sr-only">: Web GIS Application Development: POI System</span></button>
+      
+    </div>
+  </div>
+</article>
+<article class="card card--wide" id="card-wind-sarawak" data-filters="remote-sensing environmental academic">
+  <button class="card-media card-media--contain" type="button" data-preview="wind-sarawak" aria-label="Quick preview: Monitoring Wind Speed and Direction in Sarawak">
+    <img src="assets/thumbs/projects/sarawak-wind/input_data_visualization.webp" width="960" height="526" alt="Figure from Monitoring Wind Speed and Direction in Sarawak: Input Data Visualization" decoding="async" loading="lazy" sizes="(min-width: 1100px) 50vw, 100vw">
+  </button>
+  <div class="card-body">
+    <p class="card-meta">2025</p>
+    <h4 class="card-title"><a href="projects/wind-sarawak/">Monitoring Wind Speed and Direction in Sarawak</a></h4>
+    <p class="card-cat">Environmental Data Analysis / Remote Sensing / Geospatial Visualization</p>
+    <p class="card-subject">Subject: Non-Imaging Remote Sensing</p>
+    <p class="card-desc">Analysed wind speed and wind direction patterns in Sarawak using environmental and spatial data to visualize geographic variation and identify spatial patterns.</p>
+    <ul class="chips" aria-label="Technologies"><li>GIS</li><li>Remote Sensing</li><li>Environmental Data</li></ul>
+    <div class="card-actions">
+      <a class="btn btn-primary btn-sm" href="projects/wind-sarawak/">View project<span class="sr-only">: Monitoring Wind Speed and Direction in Sarawak</span></a>
+      <button class="btn btn-quiet btn-sm js-only" type="button" data-preview="wind-sarawak">Preview<span class="sr-only">: Monitoring Wind Speed and Direction in Sarawak</span></button>
+      
+    </div>
+  </div>
+</article>
+  </div>
+</section>
+<section class="group" data-group="studio" aria-labelledby="group-studio">
+  <div class="group-head">
+    <h3 id="group-studio">AI-assisted application studio</h3>
+    <p>Personal explorations developed with AI assistance.</p>
+  </div>
+  <div class="bento">
+<article class="card card--wide" id="card-malaysia-haze-watch" data-filters="web-gis spatial environmental ai-assisted">
+  <button class="card-media" type="button" data-preview="malaysia-haze-watch" aria-label="Quick preview: Malaysia Haze Watch">
+    <img src="assets/thumbs/projects/malaysia-haze-watch/air-quality-map.webp" width="960" height="536" alt="Screenshot from Malaysia Haze Watch: Air quality map" decoding="async" loading="lazy" sizes="(min-width: 1100px) 50vw, 100vw">
+  </button>
+  <div class="card-body">
+    <p class="card-meta">2026 / Malaysia</p>
+    <h4 class="card-title"><a href="projects/malaysia-haze-watch/">Malaysia Haze Watch</a></h4>
+    <p class="card-cat">Environmental Web GIS / AI-assisted Development</p>
+    
+    <p class="card-desc">Explore Malaysian haze observations alongside air-pollution, wind and satellite heat-detection context. Station observations and district estimates are distinguished; heat detections do not establish burned area or the cause of haze.</p>
+    <ul class="chips" aria-label="Technologies"><li>Web GIS</li><li>Air Quality</li><li>Satellite Data</li></ul>
+    <div class="card-actions">
+      <a class="btn btn-primary btn-sm" href="projects/malaysia-haze-watch/">View project<span class="sr-only">: Malaysia Haze Watch</span></a>
+      <button class="btn btn-quiet btn-sm js-only" type="button" data-preview="malaysia-haze-watch">Preview<span class="sr-only">: Malaysia Haze Watch</span></button>
+      <a class="btn btn-quiet btn-sm" href="https://eqal11.github.io/malaysia-haze-watch/" target="_blank" rel="noopener"><svg class="icon" aria-hidden="true"><use href="#i-external"></use></svg>Live demo<span class="sr-only"> (opens in a new tab)</span></a><a class="btn btn-quiet btn-sm" href="https://github.com/eqal11/malaysia-haze-watch" target="_blank" rel="noopener"><svg class="icon" aria-hidden="true"><use href="#i-github"></use></svg>GitHub<span class="sr-only"> (opens in a new tab)</span></a>
+    </div>
+  </div>
+</article>
+<article class="card card--wide" id="card-hulu-selangor-nrw" data-filters="web-gis spatial ai-assisted">
+  <button class="card-media" type="button" data-preview="hulu-selangor-nrw" aria-label="Quick preview: Hulu Selangor NRW Monitor">
+    <img src="assets/thumbs/projects/hulu-selangor-nrw/network-map.webp" width="960" height="600" alt="Screenshot from Hulu Selangor NRW Monitor: Network map" decoding="async" loading="lazy" sizes="(min-width: 1100px) 50vw, 100vw">
+  </button>
+  <div class="card-body">
+    <p class="card-meta">2026 / Hulu Selangor</p>
+    <h4 class="card-title"><a href="projects/hulu-selangor-nrw/">Hulu Selangor NRW Monitor</a></h4>
+    <p class="card-cat">Utility Web GIS / AI-assisted Development</p>
+    
+    <p class="card-desc">A demonstration dashboard for comparing non-revenue water across district metered areas, exploring infrastructure and leak reports, and checking data quality. All utility records and boundaries are synthetic; this is a portfolio demonstration.</p>
+    <ul class="chips" aria-label="Technologies"><li>Leaflet.js</li><li>GeoJSON</li><li>QA/QC</li></ul>
+    <div class="card-actions">
+      <a class="btn btn-primary btn-sm" href="projects/hulu-selangor-nrw/">View project<span class="sr-only">: Hulu Selangor NRW Monitor</span></a>
+      <button class="btn btn-quiet btn-sm js-only" type="button" data-preview="hulu-selangor-nrw">Preview<span class="sr-only">: Hulu Selangor NRW Monitor</span></button>
+      <a class="btn btn-quiet btn-sm" href="https://eqal11.github.io/hulu-selangor-nrw/" target="_blank" rel="noopener"><svg class="icon" aria-hidden="true"><use href="#i-external"></use></svg>Live demo<span class="sr-only"> (opens in a new tab)</span></a><a class="btn btn-quiet btn-sm" href="https://github.com/eqal11/hulu-selangor-nrw" target="_blank" rel="noopener"><svg class="icon" aria-hidden="true"><use href="#i-github"></use></svg>GitHub<span class="sr-only"> (opens in a new tab)</span></a>
+    </div>
+  </div>
+</article>
+<article class="card card--wide" id="card-last-meter-delivery" data-filters="web-gis spatial ai-assisted">
+  <button class="card-media" type="button" data-preview="last-meter-delivery" aria-label="Quick preview: Last-Meter Delivery 3D">
+    <img src="assets/thumbs/projects/last-meter-delivery/building-explorer.webp" width="960" height="600" alt="Screenshot from Last-Meter Delivery 3D: Building explorer" decoding="async" loading="lazy" sizes="(min-width: 1100px) 50vw, 100vw">
+  </button>
+  <div class="card-body">
+    <p class="card-meta">2026 / Kuala Lumpur</p>
+    <h4 class="card-title"><a href="projects/last-meter-delivery/">Last-Meter Delivery 3D</a></h4>
+    <p class="card-cat">3D Web GIS / AI-assisted Development</p>
+    
+    <p class="card-desc">A vertical-addressing and indoor-navigation simulator exploring the final metres of a delivery. Select a demonstration building, explore floors and try different user roles.</p>
+    <ul class="chips" aria-label="Technologies"><li>3D Visualization</li><li>Indoor Navigation</li><li>Simulation</li></ul>
+    <div class="card-actions">
+      <a class="btn btn-primary btn-sm" href="projects/last-meter-delivery/">View project<span class="sr-only">: Last-Meter Delivery 3D</span></a>
+      <button class="btn btn-quiet btn-sm js-only" type="button" data-preview="last-meter-delivery">Preview<span class="sr-only">: Last-Meter Delivery 3D</span></button>
+      <a class="btn btn-quiet btn-sm" href="https://last-meter-delivery-kl.netlify.app/" target="_blank" rel="noopener"><svg class="icon" aria-hidden="true"><use href="#i-external"></use></svg>Live demo<span class="sr-only"> (opens in a new tab)</span></a>
+    </div>
+  </div>
+</article>
+<article class="card " id="card-site-selection-malaysia" data-filters="web-gis spatial ai-assisted">
+  <button class="card-media" type="button" data-preview="site-selection-malaysia" aria-label="Quick preview: Site Selection Malaysia">
+    <img src="assets/thumbs/projects/site-selection-malaysia/suitability-map.webp" width="960" height="600" alt="Screenshot from Site Selection Malaysia: Suitability map for Kuala Lumpur" decoding="async" loading="lazy" sizes="(min-width: 1100px) 50vw, 100vw">
+  </button>
+  <div class="card-body">
+    <p class="card-meta">2026 / Malaysia</p>
+    <h4 class="card-title"><a href="projects/site-selection-malaysia/">Site Selection Malaysia</a></h4>
+    <p class="card-cat">Spatial Decision Support / AI-assisted Development</p>
+    
+    <p class="card-desc">Explore business-location suitability using open geospatial data. Adjust city, business type and criterion weights to compare scenarios; this supports exploration rather than guaranteeing business performance.</p>
+    <ul class="chips" aria-label="Technologies"><li>Open Geospatial Data</li><li>Weighted Criteria</li><li>Scenario Exploration</li></ul>
+    <div class="card-actions">
+      <a class="btn btn-primary btn-sm" href="projects/site-selection-malaysia/">View project<span class="sr-only">: Site Selection Malaysia</span></a>
+      <button class="btn btn-quiet btn-sm js-only" type="button" data-preview="site-selection-malaysia">Preview<span class="sr-only">: Site Selection Malaysia</span></button>
+      <a class="btn btn-quiet btn-sm" href="https://site-selection-malaysia.netlify.app/#city=kuala-lumpur&amp;business=cafe&amp;weights=25%2C20%2C20%2C15%2C10%2C10" target="_blank" rel="noopener"><svg class="icon" aria-hidden="true"><use href="#i-external"></use></svg>Live demo<span class="sr-only"> (opens in a new tab)</span></a>
+    </div>
+  </div>
+</article>
+<article class="card " id="card-kl-corporate-explorer" data-filters="web-gis spatial ai-assisted">
+  <button class="card-media" type="button" data-preview="kl-corporate-explorer" aria-label="Quick preview: KL Corporate District 3D Explorer">
+    <img src="assets/thumbs/projects/kl-corporate-explorer/klcc-3d.webp" width="960" height="600" alt="Screenshot from KL Corporate District 3D Explorer: KLCC district in 3D" decoding="async" loading="lazy" sizes="(min-width: 1100px) 50vw, 100vw">
+  </button>
+  <div class="card-body">
+    <p class="card-meta">2026 / Kuala Lumpur</p>
+    <h4 class="card-title"><a href="projects/kl-corporate-explorer/">KL Corporate District 3D Explorer</a></h4>
+    <p class="card-cat">3D Urban Exploration / AI-assisted Development</p>
+    
+    <p class="card-desc">Explore six Kuala Lumpur corporate districts in 3D, compare landmark heights and investigate rail connections and urban shadows through an interactive city interface.</p>
+    <ul class="chips" aria-label="Technologies"><li>CesiumJS</li><li>3D City Visualization</li><li>Urban Exploration</li></ul>
+    <div class="card-actions">
+      <a class="btn btn-primary btn-sm" href="projects/kl-corporate-explorer/">View project<span class="sr-only">: KL Corporate District 3D Explorer</span></a>
+      <button class="btn btn-quiet btn-sm js-only" type="button" data-preview="kl-corporate-explorer">Preview<span class="sr-only">: KL Corporate District 3D Explorer</span></button>
+      <a class="btn btn-quiet btn-sm" href="https://kl-corporate-explorer.netlify.app/#klcc" target="_blank" rel="noopener"><svg class="icon" aria-hidden="true"><use href="#i-external"></use></svg>Live demo<span class="sr-only"> (opens in a new tab)</span></a>
+    </div>
+  </div>
+</article>
+  </div>
+</section>
+<!-- /build:projects -->
     </div>
   </div>
 </section>
 
 <!-- ============ EXPERIENCE ============ -->
-<section id="experience" aria-labelledby="experience-title">
+<section id="experience" class="section" aria-labelledby="experience-title">
   <div class="wrap">
-    <div class="section-head">
-      <h2 class="section-title" id="experience-title">Industry experience</h2>
+    <div class="section-head" data-reveal>
+      <h2 id="experience-title">Experience</h2>
     </div>
-    <article class="exp-card">
-      <div class="exp-top">
-        <div>
-          <h3 class="exp-role">GIS Intern</h3>
-          <p class="exp-company">Lat Connect 60 AI</p>
-        </div>
-        <p class="exp-meta">Damansara Heights, Kuala Lumpur<br><time datetime="2025-07">July 2025</time> to <time datetime="2025-10">October 2025</time></p>
-      </div>
-      <ul class="exp-list">
-        <li>Executed GIS digitization and spatial data processing for agriculture-related applications.</li>
-        <li>Performed QA/QC procedures to maintain spatial data accuracy and consistency.</li>
-        <li>Collected, processed and analyzed geospatial data for fire detection analysis in Western Australia.</li>
-        <li>Developed and applied ArcGIS ModelBuilder workflows to automate geoprocessing tasks.</li>
-        <li>Processed satellite data and imagery for GIS, agriculture and remote sensing applications.</li>
-        <li>Applied remote sensing techniques and received training in above-ground biomass estimation.</li>
-        <li>Participated in geospatial and agriculture industry events including AgriMalaysia.</li>
-      </ul>
-      <ul class="tags tool-row" aria-label="Tools used">
-        <li>ArcGIS Pro</li><li>ModelBuilder</li><li>Remote Sensing</li><li>Satellite Imagery</li><li>Spatial Data</li><li>QA/QC</li>
-      </ul>
-    </article>
+    <ol class="xp">
+      <li class="xp-item xp-item--main" data-reveal>
+        <div class="xp-when"><time datetime="2025-07">July 2025</time> to <time datetime="2025-10">October 2025</time></div>
+        <article class="xp-card">
+          <h3>GIS Intern</h3>
+          <p class="xp-org">Lat Connect 60 AI, Damansara Heights, Kuala Lumpur</p>
+          <ul class="xp-list">
+            <li>Executed GIS digitization and spatial data processing for agriculture-related applications.</li>
+            <li>Performed QA/QC procedures to maintain spatial data accuracy and consistency.</li>
+            <li>Collected, processed and analyzed geospatial data for fire detection analysis in Western Australia.</li>
+            <li>Developed and applied ArcGIS ModelBuilder workflows to automate geoprocessing tasks.</li>
+            <li>Processed satellite data and imagery for GIS, agriculture and remote sensing applications.</li>
+            <li>Applied remote sensing techniques and received training in above-ground biomass estimation.</li>
+            <li>Participated in geospatial and agriculture industry events including AgriMalaysia.</li>
+          </ul>
+          <ul class="chips" aria-label="Tools used"><li>ArcGIS Pro</li><li>ModelBuilder</li><li>Remote Sensing</li><li>Satellite Imagery</li><li>Spatial Data</li><li>QA/QC</li></ul>
+        </article>
+      </li>
+      <li class="xp-item" data-reveal>
+        <div class="xp-when"><time datetime="2024">2024</time></div>
+        <article class="xp-card xp-card--small">
+          <h3>Committee Member</h3>
+          <p class="xp-org">Geoinfo Club, Universiti Teknologi Malaysia</p>
+        </article>
+      </li>
+    </ol>
   </div>
 </section>
 
 <!-- ============ ACHIEVEMENTS ============ -->
-<section id="achievements" aria-labelledby="achievements-title">
+<section id="achievements" class="section" aria-labelledby="achievements-title">
   <div class="wrap">
-    <div class="section-head">
-      <h2 class="section-title" id="achievements-title">Recognition</h2>
+    <div class="section-head" data-reveal>
+      <h2 id="achievements-title">Achievements</h2>
     </div>
-    <ul class="ach-grid">
-      <li class="ach-card"><p class="ach-rank">1st</p><h3 class="ach-title">First Place</h3><p class="ach-sub">Grab GeoStars Competition</p></li>
-      <li class="ach-card"><p class="ach-rank">3rd</p><h3 class="ach-title">Third Place</h3><p class="ach-sub">Non-Imaging Remote Sensing Project: “Wind Speed and Direction in Sarawak”</p></li>
-      <li class="ach-card"><p class="ach-rank">2×</p><h3 class="ach-title">Dean's List Award</h3><p class="ach-sub">2025 &amp; 2026, Bachelor of Science in Geoinformatics (Honours)</p></li>
-    </ul>
-  </div>
-</section>
-
-<!-- ============ CERTIFICATIONS ============ -->
-<section id="certifications" aria-labelledby="cert-title">
-  <div class="wrap">
-    <div class="section-head">
-      <h2 class="section-title" id="cert-title">Certificates &amp; training</h2>
-      <p class="section-lead">Each card links to the actual certificate document.</p>
-    </div>
-    <div class="filter-tabs cert-filter" id="cert-filter" role="group" aria-label="Filter certificates">
-      <button class="filter-tab" type="button" data-cfilter="all" aria-pressed="true">All</button>
-      <button class="filter-tab" type="button" data-cfilter="2026" aria-pressed="false">2026</button>
-      <button class="filter-tab" type="button" data-cfilter="2025" aria-pressed="false">2025</button>
-      <button class="filter-tab" type="button" data-cfilter="gis" aria-pressed="false">GIS</button>
-      <button class="filter-tab" type="button" data-cfilter="web-gis" aria-pressed="false">Web GIS</button>
-      <button class="filter-tab" type="button" data-cfilter="data" aria-pressed="false">Data / Analytics</button>
-      <button class="filter-tab" type="button" data-cfilter="other" aria-pressed="false">Other Training</button>
-    </div>
-    <div class="cert-grid" id="cert-grid">
-      <article class="cert"><div class="cert-body"><p class="cert-year">2026</p><h3 class="cert-name">Web GIS Development</h3><a class="link-ext" href="assets/certificates/webGIS_shazwan_UDEMY.jpg">View certificate</a></div></article>
-      <article class="cert"><div class="cert-body"><p class="cert-year">2025</p><h3 class="cert-name">Grab GeoStars</h3><a class="link-ext" href="assets/certificates/GrabGeoStars_shazwan.pdf">View certificate</a></div></article>
-      <article class="cert"><div class="cert-body"><p class="cert-year">2026</p><h3 class="cert-name">Getting Started with BigQuery GIS for Data Analysts — Google Cloud</h3><a class="link-ext" href="assets/certificates/Coursera_BigQueryGIS.pdf">View certificate</a></div></article>
-      <article class="cert"><div class="cert-body"><p class="cert-year">2026</p><h3 class="cert-name">SuperMap Basic Training</h3><a class="link-ext" href="assets/certificates/supermap-basic-training.pdf">View certificate</a></div></article>
-      <article class="cert"><div class="cert-body"><p class="cert-year">2026</p><h3 class="cert-name">Talent &amp; Competency Management Course</h3><a class="link-ext" href="assets/certificates/talent-competency-management.pdf">View certificate</a></div></article>
-      <article class="cert"><div class="cert-body"><p class="cert-year">2026</p><h3 class="cert-name">Master Microsoft Excel: Apply, Analyze &amp; Visualize Data</h3><a class="link-ext" href="assets/certificates/Coursera_excel.pdf">View certificate</a></div></article>
-    </div>
-  </div>
-</section>
-
-<!-- ============ RESUME ============ -->
-<section id="resume" aria-labelledby="resume-title">
-  <div class="wrap">
-    <div class="resume-panel">
-      <div class="cv-preview" aria-hidden="true">
-        <svg class="icon" aria-hidden="true"><use href="#i-file"></use></svg>
-        <span>Curriculum Vitae, PDF</span>
-      </div>
-      <div>
-        <h2 class="section-title" id="resume-title">Curriculum Vitae</h2>
-        <p>View or download my latest CV for a detailed overview of my education, internship experience, technical skills and academic projects.</p>
-        <div class="resume-actions">
-          <a href="assets/cv/RESUME_MohamadShazwanHaikal.pdf" target="_blank" rel="noopener" class="btn btn-primary">View CV<span class="sr-only"> (PDF, opens in a new tab)</span></a>
-          <a href="assets/cv/RESUME_MohamadShazwanHaikal.pdf" download class="btn btn-ghost"><svg class="icon" aria-hidden="true"><use href="#i-download"></use></svg>Download CV</a>
+    <ul class="awards">
+<!-- build:feature-award -->
+<li class="award award--lead award--photo" data-reveal>
+        <a class="award-photo" href="achievements/grab-geostars-2025/" tabindex="-1" aria-hidden="true"><img src="assets/thumbs/achievements/grab-geostars-2025/team-first-place.webp" width="960" height="640" alt="Four UTM students holding Grab tote bags and a first place envelope, standing with two other people in front of a results screen" decoding="async" loading="lazy" sizes="(min-width: 1000px) 40vw, 100vw"></a>
+        <div class="award-text">
+          <p class="award-mark">1st</p>
+          <h3>GeoStars 2025, First Place</h3>
+          <p>Grab GeoStars Competition, with my team, Group 6. Field mapping with Avenza Maps, Overpass Turbo and OpenStreetMap.</p>
+          <a class="btn btn-primary btn-sm" href="achievements/grab-geostars-2025/">See the GeoStars story</a>
         </div>
+      </li>
+<!-- /build:feature-award -->
+      <li class="award" data-reveal>
+        <p class="award-mark">3rd</p>
+        <h3>Non-Imaging Remote Sensing, Third Place</h3>
+        <p>Project: <a href="projects/wind-sarawak/">Wind Speed and Direction in Sarawak</a>.</p>
+      </li>
+      <li class="award" data-reveal>
+        <p class="award-mark">2025, 2026</p>
+        <h3>Dean's List Award</h3>
+        <p>Bachelor of Science in Geoinformatics (Honours).</p>
+      </li>
+      <li class="award" data-reveal>
+        <p class="award-mark">Bronze</p>
+        <h3>Faculty Sports Games, Frisbee</h3>
+        <p>Bronze in the frisbee event.</p>
+      </li>
+    </ul>
+
+    <div class="certs-block" id="certifications">
+      <h3 class="sub-title" data-reveal>Certificates and training</h3>
+      <p class="sub-lead">Each card opens the certificate document.</p>
+      <ul class="certs">
+<!-- build:certs -->
+<li class="cert">
+  <a class="cert-link" href="assets/certificates/webGIS_shazwan_UDEMY.jpg" target="_blank" rel="noopener">
+    <span class="cert-thumb"><img src="assets/thumbs/certificates/webGIS_shazwan_UDEMY.webp" width="960" height="714" alt="" decoding="async" loading="lazy" sizes="(min-width: 900px) 33vw, 100vw"></span>
+    <span class="cert-body"><span class="cert-name">Web GIS Development</span><span class="cert-year">2026, view certificate (image)</span></span><span class="sr-only"> (opens in a new tab)</span>
+  </a>
+</li>
+<li class="cert">
+  <a class="cert-link" href="assets/certificates/GrabGeoStars_shazwan.pdf" target="_blank" rel="noopener">
+    <span class="cert-thumb"><img src="assets/thumbs/certificates/GrabGeoStars_shazwan.webp" width="960" height="694" alt="" decoding="async" loading="lazy" sizes="(min-width: 900px) 33vw, 100vw"></span>
+    <span class="cert-body"><span class="cert-name">Grab GeoStars</span><span class="cert-year">2025, view certificate (PDF)</span></span><span class="sr-only"> (opens in a new tab)</span>
+  </a>
+</li>
+<li class="cert">
+  <a class="cert-link" href="assets/certificates/Coursera_BigQueryGIS.pdf" target="_blank" rel="noopener">
+    <span class="cert-thumb"><img src="assets/thumbs/certificates/Coursera_BigQueryGIS.webp" width="960" height="742" alt="" decoding="async" loading="lazy" sizes="(min-width: 900px) 33vw, 100vw"></span>
+    <span class="cert-body"><span class="cert-name">Getting Started with BigQuery GIS for Data Analysts — Google Cloud</span><span class="cert-year">2026, view certificate (PDF)</span></span><span class="sr-only"> (opens in a new tab)</span>
+  </a>
+</li>
+<li class="cert">
+  <a class="cert-link" href="assets/certificates/supermap-basic-training.pdf" target="_blank" rel="noopener">
+    <span class="cert-thumb"><img src="assets/thumbs/certificates/supermap-basic-training.webp" width="960" height="678" alt="" decoding="async" loading="lazy" sizes="(min-width: 900px) 33vw, 100vw"></span>
+    <span class="cert-body"><span class="cert-name">SuperMap Basic Training</span><span class="cert-year">2026, view certificate (PDF)</span></span><span class="sr-only"> (opens in a new tab)</span>
+  </a>
+</li>
+<li class="cert">
+  <a class="cert-link" href="assets/certificates/talent-competency-management.pdf" target="_blank" rel="noopener">
+    <span class="cert-thumb"><img src="assets/thumbs/certificates/talent-competency-management.webp" width="679" height="960" alt="" decoding="async" loading="lazy" sizes="(min-width: 900px) 33vw, 100vw"></span>
+    <span class="cert-body"><span class="cert-name">Talent &amp; Competency Management Course</span><span class="cert-year">2026, view certificate (PDF)</span></span><span class="sr-only"> (opens in a new tab)</span>
+  </a>
+</li>
+<li class="cert">
+  <a class="cert-link" href="assets/certificates/Coursera_excel.pdf" target="_blank" rel="noopener">
+    <span class="cert-thumb"><img src="assets/thumbs/certificates/Coursera_excel.webp" width="960" height="742" alt="" decoding="async" loading="lazy" sizes="(min-width: 900px) 33vw, 100vw"></span>
+    <span class="cert-body"><span class="cert-name">Master Microsoft Excel: Apply, Analyze &amp; Visualize Data</span><span class="cert-year">2026, view certificate (PDF)</span></span><span class="sr-only"> (opens in a new tab)</span>
+  </a>
+</li>
+<!-- /build:certs -->
+      </ul>
+      <div class="also" data-reveal>
+        <h4>Also completed at Universiti Teknologi Malaysia</h4>
+        <ul>
+          <li>Data Analytics for Organization</li>
+          <li>English Communication Skills for Graduating Students (ECS)</li>
+          <li>Quality Management for Built Environment and Engineering Professionals</li>
+          <li>Design Thinking for Entrepreneur</li>
+        </ul>
       </div>
     </div>
   </div>
 </section>
 
 <!-- ============ CONTACT ============ -->
-<section id="contact" aria-labelledby="contact-title">
+<section id="contact" class="section section--contact" aria-labelledby="contact-title">
   <div class="wrap contact-grid">
-    <div>
-      <h2 class="section-title" id="contact-title">Let's build something with spatial data.</h2>
-      <p class="section-lead">I am currently seeking opportunities in GIS, geospatial analysis, remote sensing, Web GIS and related fields.</p>
-      <ul class="contact-cards">
-        <li><a class="contact-card" href="mailto:haikals2002@gmail.com"><svg class="icon" aria-hidden="true"><use href="#i-mail"></use></svg><span><span class="cc-label">Email</span><span class="cc-value">haikals2002@gmail.com</span></span></a></li>
-        <li><a class="contact-card" href="tel:+60174578913"><svg class="icon" aria-hidden="true"><use href="#i-phone"></use></svg><span><span class="cc-label">Phone</span><span class="cc-value">+60 17-457 8913</span></span></a></li>
-        <li><div class="contact-card"><svg class="icon" aria-hidden="true"><use href="#i-pin"></use></svg><span><span class="cc-label">Location</span><span class="cc-value">Hulu Bernam, Selangor</span></span></div></li>
-        <li><a class="contact-card" href="https://www.linkedin.com/in/mohamad-shazwan-haikal-71a690334/" target="_blank" rel="noopener"><svg class="icon" aria-hidden="true"><use href="#i-linkedin"></use></svg><span><span class="cc-label">LinkedIn</span><span class="cc-value">Mohamad Shazwan Haikal</span></span><span class="sr-only"> (opens in a new tab)</span></a></li>
-      </ul>
-      <p class="open-badge"><span class="pulse" aria-hidden="true"></span>Open to GIS &amp; geospatial opportunities</p>
+    <div data-reveal>
+      <h2 id="contact-title">Contact</h2>
+      <p class="contact-lead">I am looking for opportunities in GIS, geospatial analysis, remote sensing, Web GIS and related fields. Email is the quickest way to reach me.</p>
+      <div class="email-row">
+        <a class="email-link" href="mailto:haikals2002@gmail.com">haikals2002@gmail.com</a>
+        <button class="btn btn-quiet btn-sm js-only" type="button" data-copy="haikals2002@gmail.com"><svg class="icon" aria-hidden="true"><use href="#i-copy"></use></svg><span data-copy-label>Copy email</span></button>
+        <span class="sr-only" role="status" id="copy-status"></span>
+      </div>
+      <a class="btn btn-primary" href="mailto:haikals2002@gmail.com"><svg class="icon" aria-hidden="true"><use href="#i-mail"></use></svg>Send an email</a>
     </div>
-    <form id="contact-form" class="contact-form" aria-labelledby="form-title">
-      <h3 id="form-title" class="form-title">Send a message</h3>
-      <div class="form-group"><label for="cf-name">Name</label><input type="text" id="cf-name" name="name" autocomplete="name" required></div>
-      <div class="form-group"><label for="cf-email">Email</label><input type="email" id="cf-email" name="email" autocomplete="email" required></div>
-      <div class="form-group"><label for="cf-msg">Message</label><textarea id="cf-msg" name="message" rows="5" required></textarea></div>
-      <button type="submit" class="btn btn-primary btn-block">Continue in email</button>
-      <p class="form-note">Submitting opens your email app with your message ready to send.</p>
-    </form>
+    <ul class="contact-list" data-reveal>
+      <li><a href="https://www.linkedin.com/in/mohamad-shazwan-haikal-71a690334/" target="_blank" rel="noopener"><svg class="icon" aria-hidden="true"><use href="#i-linkedin"></use></svg><span><span class="cl-label">LinkedIn</span><span class="cl-value">Mohamad Shazwan Haikal</span></span><span class="sr-only"> (opens in a new tab)</span></a></li>
+      <li><a href="https://github.com/eqal11" target="_blank" rel="noopener"><svg class="icon" aria-hidden="true"><use href="#i-github"></use></svg><span><span class="cl-label">GitHub</span><span class="cl-value">eqal11</span></span><span class="sr-only"> (opens in a new tab)</span></a></li>
+      <li><a href="tel:+60174578913"><svg class="icon" aria-hidden="true"><use href="#i-phone"></use></svg><span><span class="cl-label">Phone</span><span class="cl-value">+60 17-457 8913</span></span></a></li>
+      <li><div><svg class="icon" aria-hidden="true"><use href="#i-pin"></use></svg><span><span class="cl-label">Location</span><span class="cl-value">Hulu Bernam, Selangor</span></span></div></li>
+      <li><a href="assets/cv/RESUME_MohamadShazwanHaikal.pdf" target="_blank" rel="noopener"><svg class="icon" aria-hidden="true"><use href="#i-file"></use></svg><span><span class="cl-label">Curriculum vitae</span><span class="cl-value">View CV (PDF)</span></span><span class="sr-only"> (opens in a new tab)</span></a></li>
+    </ul>
   </div>
 </section>
 
 </main>
 
-<!-- ============ FOOTER ============ -->
-<footer>
-  <div class="wrap footer-grid">
-    <div>
-      <p class="footer-name">Mohamad Shazwan Haikal bin Sartunis</p>
-      <p class="footer-tag">Geoinformatics graduate working across GIS, remote sensing and Web GIS.</p>
-    </div>
-    <ul class="footer-links">
-      <li><a href="https://www.linkedin.com/in/mohamad-shazwan-haikal-71a690334/" target="_blank" rel="noopener" aria-label="LinkedIn (opens in a new tab)"><svg class="icon" aria-hidden="true"><use href="#i-linkedin"></use></svg></a></li>
-      <li><a href="mailto:haikals2002@gmail.com" aria-label="Email"><svg class="icon" aria-hidden="true"><use href="#i-mail"></use></svg></a></li>
-      <li><a href="tel:+60174578913" aria-label="Phone"><svg class="icon" aria-hidden="true"><use href="#i-phone"></use></svg></a></li>
-    </ul>
+<footer class="site-footer">
+  <div class="wrap">
+    <p>© 2026 Mohamad Shazwan Haikal</p>
+    <p><a href="#home">Back to top</a></p>
   </div>
-  <p class="wrap footer-copy">© 2026 Mohamad Shazwan Haikal</p>
 </footer>
 
-<button id="backtotop" class="icon-btn backtotop" type="button" aria-label="Back to top"><svg class="icon" aria-hidden="true"><use href="#i-arrow-up"></use></svg></button>
-
-<!-- Project detail dialog -->
-<dialog class="modal" id="project-modal" aria-labelledby="modal-title">
-  <div class="modal-panel" id="modal-panel"></div>
+<!-- Quick project preview, filled from the data below -->
+<dialog class="preview" id="preview" aria-labelledby="pv-title">
+  <div class="pv-panel">
+    <button class="icon-btn pv-close" type="button" data-close aria-label="Close preview"><svg class="icon" aria-hidden="true"><use href="#i-x"></use></svg></button>
+    <figure class="pv-media"><img id="pv-img" alt="" decoding="async"><figcaption id="pv-note"></figcaption></figure>
+    <div class="pv-body">
+      <p class="pv-meta" id="pv-meta"></p>
+      <h2 id="pv-title"></h2>
+      <p class="pv-cat" id="pv-cat"></p>
+      <p class="pv-desc" id="pv-desc"></p>
+      <h3 class="pv-sub">Technologies</h3>
+      <ul class="chips" id="pv-tools"></ul>
+      <div class="pv-actions" id="pv-actions"></div>
+    </div>
+  </div>
 </dialog>
-
-<!-- Image viewer -->
-<dialog class="lightbox" id="lightbox" aria-label="Image viewer">
-  <button class="icon-btn lb-close" id="lb-close" type="button" aria-label="Close image viewer"><svg class="icon" aria-hidden="true"><use href="#i-x"></use></svg></button>
-  <figure class="lb-figure">
-    <img id="lb-img" alt="" decoding="async">
-    <figcaption><span id="lb-count"></span><span id="lb-caption"></span></figcaption>
-  </figure>
-  <button class="icon-btn lb-nav lb-prev" id="lb-prev" type="button" aria-label="Previous image"><svg class="icon" aria-hidden="true"><use href="#i-chevron-left"></use></svg></button>
-  <button class="icon-btn lb-nav lb-next" id="lb-next" type="button" aria-label="Next image"><svg class="icon" aria-hidden="true"><use href="#i-chevron-right"></use></svg></button>
-</dialog>
-
-<script src="portfolio-app-v20261129.js" defer></script>
-<script src="portfolio-ui-v20261129.js" defer></script>
+<!-- build:data -->
+<script type="application/json" id="portfolio-data">{"projects":[{"id":"klang-valley-digital-twin","title":"Klang Valley Digital Twin | 3D Urban & Environmental Observatory","cat":"3D Web GIS / Geospatial Data Engineering / Environmental Data Visualisation","meta":"2026 / Klang Valley, Malaysia","desc":"Developed an interactive 3D Web GIS for Klang Valley using CesiumJS, React and TypeScript. Integrated model-based weather and air-quality forecasts, terrain data and public transit stops, with spatial interpolation, H3 grid analysis, time-series charts and geospatial exports.","tools":["CesiumJS","React","TypeScript","Vite","Zustand","Turf.js","h3-js","Web Workers","uPlot","Vitest","Vercel"],"links":{"Go to Site":"https://klang-valley-digital-twin.vercel.app"},"codeNote":null,"img":"assets/thumbs/projects/klang-valley-digital-twin/overview.webp","imgW":960,"imgH":600,"alt":"Screenshot from Klang Valley Digital Twin | 3D Urban & Environmental Observatory: 3D city view of Kuala Lumpur","imgNote":"Screenshot of the published application, captured on 28 November 2026. Buildings are coloured by height; environmental values are model-based and change over time.","place":"klang-valley","shot":true},{"id":"malaysia-transit-live","title":"Malaysia Transit Live","cat":"Transport Web GIS / 3D Visualisation / Open Data Engineering","meta":"December 2026 / Malaysia","desc":"A journey planner, live transit map and 3D view of Malaysian public transport, built only from official open data. Vehicles from realtime feeds are badged LIVE, lines without a feed show timetable positions badged SCHEDULED, and every dataset shows its source and last update.","tools":["React 19","TypeScript","Vite","Tailwind CSS v4","Zustand","TanStack Query","MapLibre GL (custom instanced WebGL layer)","CesiumJS","glTF-Transform","meshoptimizer","Web Workers","Workbox","Cloudflare Pages","Pages Functions","GitHub Actions","Vitest","Lighthouse CI"],"links":{"Go to Site":"https://malaysia-transit-live.pages.dev"},"codeNote":"Code available on request","img":"assets/thumbs/projects/malaysia-transit-live/live-map.webp","imgW":960,"imgH":600,"alt":"Screenshot from Malaysia Transit Live: Live map","imgNote":"Screenshot of the published application, captured on 12 December 2026. Vehicle counts and feed status reflect the moment of capture.","place":"klang-valley","shot":true},{"id":"powergrid-intelligence","title":"PowerGrid Intelligence: Electricity Distribution Asset Management & Spatial Intelligence Web GIS","cat":"Utility Web GIS / Spatial Database / Full-stack GIS","meta":"2026 / Selangor, Malaysia","desc":"A full-stack Web GIS for electricity infrastructure asset management covering all nine districts of Selangor, Malaysia. It manages 7,664 real OpenStreetMap power assets with full data provenance. Users can map, filter, analyse and report on substations, transmission lines, towers and transformers. All spatial analysis runs server-side in PostGIS. Access control, data-integrity rules and audit logging are enforced in the database. Built only with real open data.","tools":["React","TypeScript","Vite","Tailwind CSS","Leaflet","Turf.js","Recharts","PostgreSQL","PostGIS","Supabase","Zod","Vitest","Cloudflare Pages"],"links":{"Go to Site":"https://powergrid-intelligence.pages.dev","View Code":"https://github.com/eqal11/powergrid-intelligence"},"codeNote":null,"img":"assets/thumbs/projects/powergrid-intelligence/dashboard.webp","imgW":960,"imgH":600,"alt":"Screenshot from PowerGrid Intelligence: Electricity Distribution Asset Management & Spatial Intelligence Web GIS: Executive dashboard","imgNote":"Screenshot of the published application, captured on 28 November 2026. Figures are computed live from the database.","place":"klang-valley","shot":true},{"id":"klia-live-flight-tracker","title":"KLIA Live Flight Tracker 3D","cat":"3D Web GIS / Aviation Data Visualisation / Serverless Data Pipeline","meta":"2026 / KLIA, Sepang, Malaysia","desc":"A real-time 3D Web GIS application that tracks aircraft around Kuala Lumpur International Airport using open ADS-B data. It models ICAO Annex 14 Obstacle Limitation Surfaces in 3D and checks 2,352 OpenStreetMap buildings for surface penetration. Live weather (METAR/TAF), terrain, H3 traffic density analytics and 72-hour flight replay are included. It runs fully serverless on Cloudflare, with an automated data collector storing flight history every minute.","tools":["MapLibre GL JS","deck.gl","React","TypeScript","Vite","Tailwind CSS","Cloudflare Pages","Workers","D1","Vitest","Overpass API"],"links":{"Go to Site":"https://klia-flight-tracker.pages.dev"},"codeNote":null,"img":"assets/thumbs/projects/klia-live-flight-tracker/live-tracking.webp","imgW":960,"imgH":600,"alt":"Screenshot from KLIA Live Flight Tracker 3D: Live tracking view","imgNote":"Screenshot of the published application, captured on 28 November 2026. Aircraft and counts reflect traffic at the time of capture.","place":"klang-valley","shot":true},{"id":"lenggong","title":"Assessing Land Cover Changes and Future Land Cover Prediction in Lenggong Geopark Using GIS Analysis","cat":"GIS Analysis / Remote Sensing / Spatial Modelling","meta":"2026","desc":"Multi-temporal land cover analysis of Lenggong Geopark using satellite imagery from 2015–2025, followed by GIS-based modelling to predict future land cover scenarios and examine development pressure surrounding UNESCO Geosites.","tools":["Google Earth Engine","QGIS","MOLUSCE","GIS","Satellite Imagery"],"links":{},"codeNote":null,"img":"assets/thumbs/projects/lenggong/lc-15.webp","imgW":679,"imgH":960,"alt":"Figure from Assessing Land Cover Changes and Future Land Cover Prediction in Lenggong Geopark Using GIS Analysis: 2015 Land Cover Classification","imgNote":"Classified satellite imagery representing six major land cover classes.","place":"lenggong","shot":false},{"id":"ev-charging","title":"Web GIS Dashboard for EV Charging Station Monitoring","cat":"Web GIS / Interactive Mapping / Spatial Database","meta":"2025 / Johor Bahru","desc":"Designed and developed an interactive Web GIS dashboard integrating a dataset of 108 EV charging stations for spatial monitoring, visualization, search, and route-based location analysis.","tools":["Leaflet.js","HTML","CSS","JavaScript","Bootstrap 5","MySQL","PHP","OpenStreetMap"],"links":{"Go to Site":"https://eqal11.github.io/EV-Charger-Dashboard/"},"codeNote":null,"img":"assets/thumbs/projects/ev-charging/live-dashboard.webp","imgW":960,"imgH":600,"alt":"Screenshot from Web GIS Dashboard for EV Charging Station Monitoring: Published dashboard","imgNote":"Screenshot of the published application, captured on 12 December 2026.","place":"johor-bahru","shot":true},{"id":"datacentre","title":"GIS-Based Data Centre Site Selection","cat":"Spatial Analysis / MCDM / AHP / Suitability Analysis","meta":"2025","desc":"Applied Multi-Criteria Decision Making and Analytical Hierarchy Process to evaluate spatial suitability for data centre development using multiple geographic criteria.","tools":["QGIS","GIS","MCDM","AHP"],"links":{},"codeNote":null,"img":"assets/thumbs/projects/datacentre/input_criteria_layer.webp","imgW":650,"imgH":286,"alt":"Figure from GIS-Based Data Centre Site Selection: Input Criteria Layers","imgNote":"Geographic criteria used in the analysis.","place":null,"shot":false},{"id":"agb","title":"GIS Training Camp 2: Above-Ground Biomass Estimation","cat":"Remote Sensing / GIS / Environmental Analysis","meta":"2025","desc":"Field and remote sensing-based assessment of above-ground biomass in the UTM Recreational Forest, combining field measurements, allometric equations, spatial analysis and thematic mapping.","tools":["GIS","Remote Sensing","Allometric Equations"],"links":{},"codeNote":null,"img":"assets/thumbs/projects/agb/field data collection.webp","imgW":720,"imgH":960,"alt":"Figure from GIS Training Camp 2: Above-Ground Biomass Estimation: Field Data Collection","imgNote":"Collecting tree measurements in the UTM Recreational Forest.","place":"johor-bahru","shot":false},{"id":"poi","title":"Web GIS Application Development: POI System","cat":"Web GIS / Database / Spatial Data Management","meta":"2025","desc":"Developed a Web GIS application for managing and visualizing flora and fauna point-of-interest data with spatial database functionality.","tools":["PHP","MySQL","Bootstrap","Leaflet.js"],"links":{},"codeNote":null,"img":"assets/thumbs/projects/poi/main_interface.webp","imgW":960,"imgH":471,"alt":"Figure from Web GIS Application Development: POI System: Main Interface","imgNote":"Landing view of the POI Web GIS application.","place":null,"shot":false},{"id":"wind-sarawak","title":"Monitoring Wind Speed and Direction in Sarawak","cat":"Environmental Data Analysis / Remote Sensing / Geospatial Visualization","meta":"2025","desc":"Analysed wind speed and wind direction patterns in Sarawak using environmental and spatial data to visualize geographic variation and identify spatial patterns.","tools":["GIS","Remote Sensing","Environmental Data"],"links":{},"codeNote":null,"img":"assets/thumbs/projects/sarawak-wind/input_data_visualization.webp","imgW":960,"imgH":526,"alt":"Figure from Monitoring Wind Speed and Direction in Sarawak: Input Data Visualization","imgNote":"Environmental dataset used for the analysis.","place":"sarawak","shot":false},{"id":"malaysia-haze-watch","title":"Malaysia Haze Watch","cat":"Environmental Web GIS / AI-assisted Development","meta":"2026 / Malaysia","desc":"Explore Malaysian haze observations alongside air-pollution, wind and satellite heat-detection context. Station observations and district estimates are distinguished; heat detections do not establish burned area or the cause of haze.","tools":["Web GIS","Air Quality","Satellite Data"],"links":{"Go to Site":"https://eqal11.github.io/malaysia-haze-watch/","View Code":"https://github.com/eqal11/malaysia-haze-watch"},"codeNote":null,"img":"assets/thumbs/projects/malaysia-haze-watch/air-quality-map.webp","imgW":960,"imgH":536,"alt":"Screenshot from Malaysia Haze Watch: Air quality map","imgNote":"Screenshot of the published application, captured on 12 December 2026. The interface is in Bahasa Melayu by default.","place":null,"shot":true},{"id":"hulu-selangor-nrw","title":"Hulu Selangor NRW Monitor","cat":"Utility Web GIS / AI-assisted Development","meta":"2026 / Hulu Selangor","desc":"A demonstration dashboard for comparing non-revenue water across district metered areas, exploring infrastructure and leak reports, and checking data quality. All utility records and boundaries are synthetic; this is a portfolio demonstration.","tools":["Leaflet.js","GeoJSON","QA/QC"],"links":{"Go to Site":"https://eqal11.github.io/hulu-selangor-nrw/","View Code":"https://github.com/eqal11/hulu-selangor-nrw"},"codeNote":null,"img":"assets/thumbs/projects/hulu-selangor-nrw/network-map.webp","imgW":960,"imgH":600,"alt":"Screenshot from Hulu Selangor NRW Monitor: Network map","imgNote":"Screenshot of the published application, captured on 12 December 2026. Utility records and boundaries are synthetic demonstration data, as labelled in the application.","place":"klang-valley","shot":true},{"id":"last-meter-delivery","title":"Last-Meter Delivery 3D","cat":"3D Web GIS / AI-assisted Development","meta":"2026 / Kuala Lumpur","desc":"A vertical-addressing and indoor-navigation simulator exploring the final metres of a delivery. Select a demonstration building, explore floors and try different user roles.","tools":["3D Visualization","Indoor Navigation","Simulation"],"links":{"Go to Site":"https://last-meter-delivery-kl.netlify.app/"},"codeNote":null,"img":"assets/thumbs/projects/last-meter-delivery/building-explorer.webp","imgW":960,"imgH":600,"alt":"Screenshot from Last-Meter Delivery 3D: Building explorer","imgNote":"Screenshot of the published application, captured on 12 December 2026. Buildings are demonstration models.","place":"klang-valley","shot":true},{"id":"site-selection-malaysia","title":"Site Selection Malaysia","cat":"Spatial Decision Support / AI-assisted Development","meta":"2026 / Malaysia","desc":"Explore business-location suitability using open geospatial data. Adjust city, business type and criterion weights to compare scenarios; this supports exploration rather than guaranteeing business performance.","tools":["Open Geospatial Data","Weighted Criteria","Scenario Exploration"],"links":{"Go to Site":"https://site-selection-malaysia.netlify.app/#city=kuala-lumpur&business=cafe&weights=25%2C20%2C20%2C15%2C10%2C10"},"codeNote":null,"img":"assets/thumbs/projects/site-selection-malaysia/suitability-map.webp","imgW":960,"imgH":600,"alt":"Screenshot from Site Selection Malaysia: Suitability map for Kuala Lumpur","imgNote":"Screenshot of the published application, captured on 12 December 2026. Shows the cafe scenario with the default criterion weights.","place":"klang-valley","shot":true},{"id":"kl-corporate-explorer","title":"KL Corporate District 3D Explorer","cat":"3D Urban Exploration / AI-assisted Development","meta":"2026 / Kuala Lumpur","desc":"Explore six Kuala Lumpur corporate districts in 3D, compare landmark heights and investigate rail connections and urban shadows through an interactive city interface.","tools":["CesiumJS","3D City Visualization","Urban Exploration"],"links":{"Go to Site":"https://kl-corporate-explorer.netlify.app/#klcc"},"codeNote":null,"img":"assets/thumbs/projects/kl-corporate-explorer/klcc-3d.webp","imgW":960,"imgH":600,"alt":"Screenshot from KL Corporate District 3D Explorer: KLCC district in 3D","imgNote":"Screenshot of the published application, captured on 12 December 2026.","place":"klang-valley","shot":true}],"places":{"klang-valley":"Selangor and the Klang Valley","lenggong":"Lenggong Geopark, Perak","johor-bahru":"Johor Bahru and UTM","sarawak":"Sarawak"}}</script>
+<!-- /build:data -->
+<script src="portfolio-v20261212.js" defer></script>
 </body>
 </html>

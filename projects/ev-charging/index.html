@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Web GIS Dashboard for EV Charging Station Monitoring | Mohamad Shazwan Haikal, GIS portfolio</title>
+<meta name="description" content="Designed and developed an interactive Web GIS dashboard integrating a dataset of 108 EV charging stations for spatial monitoring, visualization, search, and…">
+<meta name="color-scheme" content="dark light">
+<link rel="canonical" href="https://eqal11.github.io/ShazwanHaikal_portfolio/projects/ev-charging/">
+<link rel="icon" href="../../favicon.svg" type="image/svg+xml">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Mohamad Shazwan Haikal">
+<meta property="og:title" content="Web GIS Dashboard for EV Charging Station Monitoring | Mohamad Shazwan Haikal, GIS portfolio">
+<meta property="og:description" content="Designed and developed an interactive Web GIS dashboard integrating a dataset of 108 EV charging stations for spatial monitoring, visualization, search, and…">
+<meta property="og:url" content="https://eqal11.github.io/ShazwanHaikal_portfolio/projects/ev-charging/">
+<meta property="og:image" content="https://eqal11.github.io/ShazwanHaikal_portfolio/assets/projects/ev-charging/live-dashboard.webp">
+<meta name="twitter:card" content="summary_large_image">
+<script>(function(){try{var t=localStorage.getItem('theme');if(t!=='light'&&t!=='dark'){t=matchMedia('(prefers-color-scheme: light)').matches?'light':'dark';}document.documentElement.dataset.theme=t;}catch(e){document.documentElement.dataset.theme='dark';}document.documentElement.classList.add('js');})();</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500..800&family=IBM+Plex+Sans:ital,wght@0,400;0,500;0,600;1,400&display=swap">
+<link rel="stylesheet" href="../../portfolio-v20261212.css">
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "CreativeWork",
+   "name": "Web GIS Dashboard for EV Charging Station Monitoring",
+   "description": "Designed and developed an interactive Web GIS dashboard integrating a dataset of 108 EV charging stations for spatial monitoring, visualization, search, and…",
+   "url": "https://eqal11.github.io/ShazwanHaikal_portfolio/projects/ev-charging/",
+   "image": "https://eqal11.github.io/ShazwanHaikal_portfolio/assets/projects/ev-charging/live-dashboard.webp",
+   "dateCreated": "2025",
+   "keywords": "Leaflet.js, HTML, CSS, JavaScript, Bootstrap 5, MySQL, PHP, OpenStreetMap",
+   "author": {
+    "@type": "Person",
+    "name": "Mohamad Shazwan Haikal bin Sartunis",
+    "url": "https://eqal11.github.io/ShazwanHaikal_portfolio/"
+   }
+  },
+  {
+   "@type": "BreadcrumbList",
+   "itemListElement": [
+    {
+     "@type": "ListItem",
+     "position": 1,
+     "name": "Portfolio",
+     "item": "https://eqal11.github.io/ShazwanHaikal_portfolio/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 2,
+     "name": "Projects",
+     "item": "https://eqal11.github.io/ShazwanHaikal_portfolio/#projects"
+    },
+    {
+     "@type": "ListItem",
+     "position": 3,
+     "name": "Web GIS Dashboard for EV Charging Station Monitoring",
+     "item": "https://eqal11.github.io/ShazwanHaikal_portfolio/projects/ev-charging/"
+    }
+   ]
+  }
+ ]
+}
+</script>
+</head>
+<body class="page-project">
+<a class="skip-link" href="#main">Skip to content</a>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
+  <defs>
+    <symbol id="i-x" viewBox="0 0 24 24"><path d="M6 6l12 12M18 6L6 18"/></symbol>
+    <symbol id="i-menu" viewBox="0 0 24 24"><path d="M4 7h16M4 12h16M4 17h16"/></symbol>
+    <symbol id="i-external" viewBox="0 0 24 24"><path d="M14 4h6v6M20 4l-9 9M18 14v5a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V7a1 1 0 0 1 1-1h5"/></symbol>
+    <symbol id="i-arrow-left" viewBox="0 0 24 24"><path d="M19 12H5M11 18l-6-6 6-6"/></symbol>
+    <symbol id="i-info" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 11v5M12 8v.01"/></symbol>
+    <symbol id="i-file" viewBox="0 0 24 24"><path d="M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8z"/><path d="M14 3v5h5M9 13h6M9 17h4"/></symbol>
+    <symbol id="i-download" viewBox="0 0 24 24"><path d="M12 4v11M7 10l5 5 5-5M5 20h14"/></symbol>
+    <symbol id="i-mail" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/></symbol>
+    <symbol id="i-phone" viewBox="0 0 24 24"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2"/></symbol>
+    <symbol id="i-pin" viewBox="0 0 24 24"><path d="M12 21s-7-6.2-7-12a7 7 0 0 1 14 0c0 5.8-7 12-7 12z"/><circle cx="12" cy="9" r="2.5"/></symbol>
+    <symbol id="i-linkedin" viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="3"/><path d="M8 10v7M8 7v.01M12 17v-7M12 13a3 3 0 0 1 6 0v4"/></symbol>
+    <symbol id="i-github" viewBox="0 0 24 24"><path d="M9 19c-4 1.4-4-2-6-2.5M15 21v-3.5a3 3 0 0 0-.9-2.4c3-.3 6-1.5 6-6.6a5.2 5.2 0 0 0-1.4-3.6 4.8 4.8 0 0 0-.1-3.6s-1.1-.3-3.7 1.4a12.7 12.7 0 0 0-6.7 0C5.6 1 4.5 1.3 4.5 1.3a4.8 4.8 0 0 0-.1 3.6A5.2 5.2 0 0 0 3 8.5c0 5.1 3 6.3 6 6.6a3 3 0 0 0-.9 2.4V21"/></symbol>
+    <symbol id="i-sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></symbol>
+    <symbol id="i-moon" viewBox="0 0 24 24"><path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5z"/></symbol>
+    <symbol id="i-copy" viewBox="0 0 24 24"><rect x="9" y="9" width="11" height="11" rx="2"/><path d="M5 15V5a1 1 0 0 1 1-1h10"/></symbol>
+    <symbol id="i-check" viewBox="0 0 24 24"><path d="M5 12.5l4.5 4.5L19 7.5"/></symbol>
+    <symbol id="i-image" viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="16" rx="2"/><circle cx="9" cy="10" r="2"/><path d="M21 16l-5-5-9 9"/></symbol>
+  </defs>
+</svg>
+
+<header class="nav-shell">
+  <nav class="nav" aria-label="Main">
+    <a class="nav-brand" href="../../#home">Shazwan Haikal</a>
+    <a class="nav-link" href="../../#projects">All projects</a>
+    <button class="icon-btn theme-toggle" type="button" data-theme-toggle aria-label="Switch to light theme"><svg class="icon icon-sun" aria-hidden="true"><use href="#i-sun"></use></svg><svg class="icon icon-moon" aria-hidden="true"><use href="#i-moon"></use></svg></button>
+  </nav>
+</header>
+<main id="main" tabindex="-1">
+  <article class="wrap cs">
+    <nav class="crumbs" aria-label="Breadcrumb"><ol><li><a href="../../">Portfolio</a></li><li><a href="../../#projects">Projects</a></li><li aria-current="page">Web GIS Dashboard for EV Charging Station Monitoring</li></ol></nav>
+    <header class="cs-head">
+      <p class="cs-collection">Academic and university projects</p>
+      <h1>Web GIS Dashboard for EV Charging Station Monitoring</h1>
+      
+      <dl class="cs-meta"><div><dt>Year</dt><dd>2025</dd></div><div><dt>Location</dt><dd>Johor Bahru</dd></div><div><dt>Category</dt><dd>Web GIS / Interactive Mapping / Spatial Database</dd></div></dl>
+      <div class="cs-actions"><a class="btn btn-quiet" href="https://eqal11.github.io/EV-Charger-Dashboard/" target="_blank" rel="noopener"><svg class="icon" aria-hidden="true"><use href="#i-external"></use></svg>Live demo<span class="sr-only"> (opens in a new tab)</span></a><a class="btn btn-quiet" href="../../#projects"><svg class="icon" aria-hidden="true"><use href="#i-arrow-left"></use></svg>Back to projects</a></div>
+    </header>
+    <figure class="cs-hero">
+      <a class="shot-link" href="../../assets/projects/ev-charging/live-dashboard.webp" data-lightbox data-caption="Published dashboard. Screenshot of the published application, captured on 12 December 2026."><img src="../../assets/thumbs/projects/ev-charging/live-dashboard.webp" width="960" height="600" alt="Screenshot from Web GIS Dashboard for EV Charging Station Monitoring: Published dashboard" decoding="async"><span class="sr-only"> (open full size image)</span></a>
+      <figcaption><strong>Published dashboard.</strong> Screenshot of the published application, captured on 12 December 2026.</figcaption>
+    </figure>
+    <div class="cs-body">
+<section class="cs-section" aria-labelledby="s-overview"><h2 id="s-overview">Overview</h2><p>Designed and developed an interactive Web GIS dashboard integrating a dataset of 108 EV charging stations for spatial monitoring, visualization, search, and route-based location analysis.</p></section>
+<section class="cs-section" aria-labelledby="s-role"><h2 id="s-role">My role</h2><p>Designed and built the full dashboard for Web-Based GIS coursework, from database schema to the interactive map interface.</p></section>
+<section class="cs-section" aria-labelledby="s-method"><h2 id="s-method">Methods and workflow</h2><ul class="cs-list"><li>Spatial database design in MySQL</li><li>Leaflet.js map integration with OpenStreetMap base layers</li><li>Station search and filter logic</li><li>Geolocation and nearest-station calculation</li><li>Routing to selected station</li></ul></section>
+<section class="cs-section" aria-labelledby="s-results"><h2 id="s-results">Results and outputs</h2><ul class="cs-list"><li>Interactive map of 108 EV charging stations</li><li>Search and filter interface</li><li>Nearest station and routing feature</li></ul></section>
+<section class="cs-section" aria-labelledby="s-tools"><h2 id="s-tools">Tools and technologies</h2><ul class="chips chips--lg"><li>Leaflet.js</li><li>HTML</li><li>CSS</li><li>JavaScript</li><li>Bootstrap 5</li><li>MySQL</li><li>PHP</li><li>OpenStreetMap</li></ul></section>
+<section class="cs-section" aria-labelledby="s-gallery"><h2 id="s-gallery">Maps and figures</h2><div class="shots"><figure class="shot">
+  <a class="shot-link" href="../../assets/projects/ev-charging/main_dashboard.png" data-lightbox data-caption="Main Dashboard. Overview of the EV charging station dashboard."><img src="../../assets/thumbs/projects/ev-charging/main_dashboard.webp" width="960" height="476" alt="Figure from Web GIS Dashboard for EV Charging Station Monitoring: Main Dashboard" decoding="async" loading="lazy" sizes="(min-width: 900px) 50vw, 100vw"><span class="sr-only"> (open full size image)</span></a>
+  <figcaption><strong>Main Dashboard.</strong> Overview of the EV charging station dashboard.</figcaption>
+</figure><figure class="shot">
+  <a class="shot-link" href="../../assets/projects/ev-charging/interactive_map.png" data-lightbox data-caption="Interactive Map. Leaflet-based map of 108 charging stations."><img src="../../assets/thumbs/projects/ev-charging/interactive_map.webp" width="960" height="414" alt="Figure from Web GIS Dashboard for EV Charging Station Monitoring: Interactive Map" decoding="async" loading="lazy" sizes="(min-width: 900px) 50vw, 100vw"><span class="sr-only"> (open full size image)</span></a>
+  <figcaption><strong>Interactive Map.</strong> Leaflet-based map of 108 charging stations.</figcaption>
+</figure><figure class="shot">
+  <a class="shot-link" href="../../assets/projects/ev-charging/Station_information.png" data-lightbox data-caption="Station Information. Detail popup for a selected charging station."><img src="../../assets/thumbs/projects/ev-charging/Station_information.webp" width="960" height="478" alt="Figure from Web GIS Dashboard for EV Charging Station Monitoring: Station Information" decoding="async" loading="lazy" sizes="(min-width: 900px) 50vw, 100vw"><span class="sr-only"> (open full size image)</span></a>
+  <figcaption><strong>Station Information.</strong> Detail popup for a selected charging station.</figcaption>
+</figure><figure class="shot">
+  <a class="shot-link" href="../../assets/projects/ev-charging/search_filter_interface.png" data-lightbox data-caption="Search / Filter Interface. Filtering stations by criteria."><img src="../../assets/thumbs/projects/ev-charging/search_filter_interface.webp" width="960" height="129" alt="Figure from Web GIS Dashboard for EV Charging Station Monitoring: Search / Filter Interface" decoding="async" loading="lazy" sizes="(min-width: 900px) 50vw, 100vw"><span class="sr-only"> (open full size image)</span></a>
+  <figcaption><strong>Search / Filter Interface.</strong> Filtering stations by criteria.</figcaption>
+</figure><figure class="shot">
+  <a class="shot-link" href="../../assets/projects/ev-charging/geolocation.png" data-lightbox data-caption="Geolocation / Nearest Station. Locating the nearest station to the user."><img src="../../assets/thumbs/projects/ev-charging/geolocation.webp" width="532" height="638" alt="Figure from Web GIS Dashboard for EV Charging Station Monitoring: Geolocation / Nearest Station" decoding="async" loading="lazy" sizes="(min-width: 900px) 50vw, 100vw"><span class="sr-only"> (open full size image)</span></a>
+  <figcaption><strong>Geolocation / Nearest Station.</strong> Locating the nearest station to the user.</figcaption>
+</figure><figure class="shot">
+  <a class="shot-link" href="../../assets/projects/ev-charging/routing_result.png" data-lightbox data-caption="Routing Result. Route generated to the selected station."><img src="../../assets/thumbs/projects/ev-charging/routing_result.webp" width="960" height="531" alt="Figure from Web GIS Dashboard for EV Charging Station Monitoring: Routing Result" decoding="async" loading="lazy" sizes="(min-width: 900px) 50vw, 100vw"><span class="sr-only"> (open full size image)</span></a>
+  <figcaption><strong>Routing Result.</strong> Route generated to the selected station.</figcaption>
+</figure></div></section>
+<section class="cs-section" aria-labelledby="s-learned"><h2 id="s-learned">What I learned</h2><p>Connecting a spatial database to a Leaflet front end, and handling geolocation-based interactions on a live map.</p></section>
+    </div>
+    <nav class="cs-pager" aria-label="More projects">
+      <a href="../../projects/lenggong/"><span>Previous project</span>Assessing Land Cover Changes and Future Land Cover Prediction in Lenggong Geopark Using GIS Analysis</a>
+      <a href="../../projects/datacentre/"><span>Next project</span>GIS-Based Data Centre Site Selection</a>
+    </nav>
+  </article>
+</main>
+<footer class="site-footer"><div class="wrap"><p>© 2026 Mohamad Shazwan Haikal</p><p><a href="../../#contact">Contact</a></p></div></footer>
+<dialog class="lightbox" id="lightbox" aria-label="Image viewer">
+  <button class="icon-btn lb-close" type="button" data-close aria-label="Close image viewer"><svg class="icon" aria-hidden="true"><use href="#i-x"></use></svg></button>
+  <figure><img id="lb-img" alt=""><figcaption id="lb-caption"></figcaption></figure>
+</dialog>
+<script src="../../portfolio-v20261212.js" defer></script>
+</body>
+</html>

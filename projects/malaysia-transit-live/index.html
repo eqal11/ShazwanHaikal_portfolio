@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Malaysia Transit Live | Mohamad Shazwan Haikal, GIS portfolio</title>
+<meta name="description" content="A journey planner, live transit map and 3D view of Malaysian public transport, built only from official open data.">
+<meta name="color-scheme" content="dark light">
+<link rel="canonical" href="https://eqal11.github.io/ShazwanHaikal_portfolio/projects/malaysia-transit-live/">
+<link rel="icon" href="../../favicon.svg" type="image/svg+xml">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Mohamad Shazwan Haikal">
+<meta property="og:title" content="Malaysia Transit Live | Mohamad Shazwan Haikal, GIS portfolio">
+<meta property="og:description" content="A journey planner, live transit map and 3D view of Malaysian public transport, built only from official open data.">
+<meta property="og:url" content="https://eqal11.github.io/ShazwanHaikal_portfolio/projects/malaysia-transit-live/">
+<meta property="og:image" content="https://eqal11.github.io/ShazwanHaikal_portfolio/assets/projects/malaysia-transit-live/live-map.webp">
+<meta name="twitter:card" content="summary_large_image">
+<script>(function(){try{var t=localStorage.getItem('theme');if(t!=='light'&&t!=='dark'){t=matchMedia('(prefers-color-scheme: light)').matches?'light':'dark';}document.documentElement.dataset.theme=t;}catch(e){document.documentElement.dataset.theme='dark';}document.documentElement.classList.add('js');})();</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500..800&family=IBM+Plex+Sans:ital,wght@0,400;0,500;0,600;1,400&display=swap">
+<link rel="stylesheet" href="../../portfolio-v20261212.css">
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "CreativeWork",
+   "name": "Malaysia Transit Live",
+   "description": "A journey planner, live transit map and 3D view of Malaysian public transport, built only from official open data.",
+   "url": "https://eqal11.github.io/ShazwanHaikal_portfolio/projects/malaysia-transit-live/",
+   "image": "https://eqal11.github.io/ShazwanHaikal_portfolio/assets/projects/malaysia-transit-live/live-map.webp",
+   "dateCreated": "2026",
+   "keywords": "React 19, TypeScript, Vite, Tailwind CSS v4, Zustand, TanStack Query, MapLibre GL (custom instanced WebGL layer), CesiumJS, glTF-Transform, meshoptimizer, Web Workers, Workbox, Cloudflare Pages, Pages Functions, GitHub Actions, Vitest, Lighthouse CI",
+   "author": {
+    "@type": "Person",
+    "name": "Mohamad Shazwan Haikal bin Sartunis",
+    "url": "https://eqal11.github.io/ShazwanHaikal_portfolio/"
+   }
+  },
+  {
+   "@type": "BreadcrumbList",
+   "itemListElement": [
+    {
+     "@type": "ListItem",
+     "position": 1,
+     "name": "Portfolio",
+     "item": "https://eqal11.github.io/ShazwanHaikal_portfolio/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 2,
+     "name": "Projects",
+     "item": "https://eqal11.github.io/ShazwanHaikal_portfolio/#projects"
+    },
+    {
+     "@type": "ListItem",
+     "position": 3,
+     "name": "Malaysia Transit Live",
+     "item": "https://eqal11.github.io/ShazwanHaikal_portfolio/projects/malaysia-transit-live/"
+    }
+   ]
+  }
+ ]
+}
+</script>
+</head>
+<body class="page-project">
+<a class="skip-link" href="#main">Skip to content</a>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
+  <defs>
+    <symbol id="i-x" viewBox="0 0 24 24"><path d="M6 6l12 12M18 6L6 18"/></symbol>
+    <symbol id="i-menu" viewBox="0 0 24 24"><path d="M4 7h16M4 12h16M4 17h16"/></symbol>
+    <symbol id="i-external" viewBox="0 0 24 24"><path d="M14 4h6v6M20 4l-9 9M18 14v5a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V7a1 1 0 0 1 1-1h5"/></symbol>
+    <symbol id="i-arrow-left" viewBox="0 0 24 24"><path d="M19 12H5M11 18l-6-6 6-6"/></symbol>
+    <symbol id="i-info" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 11v5M12 8v.01"/></symbol>
+    <symbol id="i-file" viewBox="0 0 24 24"><path d="M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8z"/><path d="M14 3v5h5M9 13h6M9 17h4"/></symbol>
+    <symbol id="i-download" viewBox="0 0 24 24"><path d="M12 4v11M7 10l5 5 5-5M5 20h14"/></symbol>
+    <symbol id="i-mail" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/></symbol>
+    <symbol id="i-phone" viewBox="0 0 24 24"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2"/></symbol>
+    <symbol id="i-pin" viewBox="0 0 24 24"><path d="M12 21s-7-6.2-7-12a7 7 0 0 1 14 0c0 5.8-7 12-7 12z"/><circle cx="12" cy="9" r="2.5"/></symbol>
+    <symbol id="i-linkedin" viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="3"/><path d="M8 10v7M8 7v.01M12 17v-7M12 13a3 3 0 0 1 6 0v4"/></symbol>
+    <symbol id="i-github" viewBox="0 0 24 24"><path d="M9 19c-4 1.4-4-2-6-2.5M15 21v-3.5a3 3 0 0 0-.9-2.4c3-.3 6-1.5 6-6.6a5.2 5.2 0 0 0-1.4-3.6 4.8 4.8 0 0 0-.1-3.6s-1.1-.3-3.7 1.4a12.7 12.7 0 0 0-6.7 0C5.6 1 4.5 1.3 4.5 1.3a4.8 4.8 0 0 0-.1 3.6A5.2 5.2 0 0 0 3 8.5c0 5.1 3 6.3 6 6.6a3 3 0 0 0-.9 2.4V21"/></symbol>
+    <symbol id="i-sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></symbol>
+    <symbol id="i-moon" viewBox="0 0 24 24"><path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5z"/></symbol>
+    <symbol id="i-copy" viewBox="0 0 24 24"><rect x="9" y="9" width="11" height="11" rx="2"/><path d="M5 15V5a1 1 0 0 1 1-1h10"/></symbol>
+    <symbol id="i-check" viewBox="0 0 24 24"><path d="M5 12.5l4.5 4.5L19 7.5"/></symbol>
+    <symbol id="i-image" viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="16" rx="2"/><circle cx="9" cy="10" r="2"/><path d="M21 16l-5-5-9 9"/></symbol>
+  </defs>
+</svg>
+
+<header class="nav-shell">
+  <nav class="nav" aria-label="Main">
+    <a class="nav-brand" href="../../#home">Shazwan Haikal</a>
+    <a class="nav-link" href="../../#projects">All projects</a>
+    <button class="icon-btn theme-toggle" type="button" data-theme-toggle aria-label="Switch to light theme"><svg class="icon icon-sun" aria-hidden="true"><use href="#i-sun"></use></svg><svg class="icon icon-moon" aria-hidden="true"><use href="#i-moon"></use></svg></button>
+  </nav>
+</header>
+<main id="main" tabindex="-1">
+  <article class="wrap cs">
+    <nav class="crumbs" aria-label="Breadcrumb"><ol><li><a href="../../">Portfolio</a></li><li><a href="../../#projects">Projects</a></li><li aria-current="page">Malaysia Transit Live</li></ol></nav>
+    <header class="cs-head">
+      <p class="cs-collection">Geospatial engineering and Web GIS</p>
+      <h1>Malaysia Transit Live</h1>
+      <p class="cs-lead">A journey planner, live transit map and 3D view of Malaysian public transport, built only from official open data.</p>
+      <dl class="cs-meta"><div><dt>Year</dt><dd>December 2026</dd></div><div><dt>Location</dt><dd>Malaysia</dd></div><div><dt>Category</dt><dd>Transport Web GIS / 3D Visualisation / Open Data Engineering</dd></div></dl>
+      <div class="cs-actions"><a class="btn btn-quiet" href="https://malaysia-transit-live.pages.dev" target="_blank" rel="noopener"><svg class="icon" aria-hidden="true"><use href="#i-external"></use></svg>Live demo<span class="sr-only"> (opens in a new tab)</span></a><span class="code-note">Code available on request</span><a class="btn btn-quiet" href="../../#projects"><svg class="icon" aria-hidden="true"><use href="#i-arrow-left"></use></svg>Back to projects</a></div>
+    </header>
+    <figure class="cs-hero">
+      <a class="shot-link" href="../../assets/projects/malaysia-transit-live/live-map.webp" data-lightbox data-caption="Live map. Screenshot of the published application, captured on 12 December 2026. Vehicle counts and feed status reflect the moment of capture."><img src="../../assets/thumbs/projects/malaysia-transit-live/live-map.webp" width="960" height="600" alt="Screenshot from Malaysia Transit Live: Live map" decoding="async"><span class="sr-only"> (open full size image)</span></a>
+      <figcaption><strong>Live map.</strong> Screenshot of the published application, captured on 12 December 2026. Vehicle counts and feed status reflect the moment of capture.</figcaption>
+    </figure>
+    <div class="cs-body">
+<section class="cs-section" aria-labelledby="s-0"><h2 id="s-0">Problem</h2><p>Malaysian rail and bus data is scattered across separate operator feeds. Most lines publish no realtime positions, timetables expire, and there was no single place to plan a trip, see where trains are, and know which information is live and which is only scheduled.</p></section>
+<section class="cs-section" aria-labelledby="s-1"><h2 id="s-1">What I built</h2><dl class="cs-items"><div><dt>Journey planner</dt><dd>A RAPTOR route planner running in a Web Worker across KTM, ETS, MRT, LRT, Monorail, BRT, Rapid KL buses, MRT feeders and myBAS. It supports leave now, depart at and arrive by, and shows per-leg times, transfer waits and a warning when a trip depends on the last train of the day.</dd></div><div><dt>Live map</dt><dd>Vehicles reported by GTFS-Realtime feeds are badged LIVE. Lines without a feed show timetable positions badged SCHEDULED. Every dataset shows its source and when it was last updated.</dd></div><div><dt>Timetables</dt><dd>Built from official GTFS: next departures per direction with a countdown, first and last trains, frequency by time of day, full line timetables with filters, and warnings when a timetable is about to expire.</dd></div><div><dt>3D view</dt><dd>A light X-ray style CesiumJS scene with see-through ground and translucent buildings. Tunnels and viaducts come from OpenStreetMap. Each line has its own train model generated from code (glTF, 332 to 1,668 triangles each, one draw call per train). Camera presets dive under the city, ride a train, frame the city core or show the whole valley, and a timeline replays the day&#x27;s timetable at 60x or 600x.</dd></div><div><dt>App</dt><dd>An installable PWA with an offline planner, English and Bahasa Melayu, and light and dark themes.</dd></div></dl></section>
+<section class="cs-section" aria-labelledby="s-2"><h2 id="s-2">Data rule</h2><p>No fake or placeholder data. LIVE comes only from real feeds. SCHEDULED comes from official GTFS and is labelled. 3D heights and depths come from OpenStreetMap tags and are labelled approximate. When open data has no timetable for a service, the app says so instead of guessing.</p></section>
+<section class="cs-section" aria-labelledby="s-3"><h2 id="s-3">Engineering highlights</h2><dl class="cs-items"><div><dt>Performance</dt><dd>All vehicles are drawn in one instanced WebGL draw call inside a custom MapLibre layer. Polling adapts and uses ETag and 304 responses, the 3D view chooses Low, Medium or High quality automatically, and CI enforces bundle budgets.</dd></div><div><dt>Security</dt><dd>A strict Content Security Policy with a hashed inline script (Cesium&#x27;s single eval is patched at build time), HSTS, a hardened edge proxy with a feed whitelist, pinned dependencies, Dependabot and CodeQL.</dd></div><div><dt>Edge proxy</dt><dd>Cloudflare Pages Functions fetch the official feeds and decode GTFS-Realtime protobuf at the edge.</dd></div><div><dt>A bug worth fixing properly</dt><dd>Tunnels were drawn above ground because depths were stored as negative heights. I corrected the model and added tests so it stays fixed.</dd></div></dl></section>
+<section class="cs-section" aria-labelledby="s-4"><h2 id="s-4">Results</h2><p>Under 4x CPU throttling, 2D panning went from 24 to 44 fps and zooming from 31 to 58 fps. Interaction to Next Paint improved from 560 ms to 440 ms.</p><p>Honest limits: the open feeds publish vehicle positions only, so there are no live delays or service alerts. Some phone performance targets are not yet met on low-end devices, and the 3D view falls back to 2D when a device is too slow.</p></section>
+<section class="cs-section" aria-labelledby="s-5"><h2 id="s-5">What I learned</h2><p>Labelling where every value comes from matters as much as the map itself, because a LIVE or SCHEDULED badge changes how people read a position. Measuring under CPU throttling, not on a fast laptop, showed where the real bottlenecks were. And small modelling choices, such as how depth is stored, decide whether a tunnel ends up under the ground or above it.</p></section>
+<section class="cs-section" aria-labelledby="s-role"><h2 id="s-role">Role</h2><p>Solo developer: product, frontend, data pipeline, 3D and deployment.</p></section>
+<section class="cs-section" aria-labelledby="s-data"><h2 id="s-data">Data sources</h2><ul class="cs-list"><li>data.gov.my GTFS and GTFS-Realtime (Prasarana, KTMB, BAS.MY)</li><li>OpenStreetMap</li></ul></section>
+<section class="cs-section" aria-labelledby="s-tools"><h2 id="s-tools">Tools and technologies</h2><ul class="chips chips--lg"><li>React 19</li><li>TypeScript</li><li>Vite</li><li>Tailwind CSS v4</li><li>Zustand</li><li>TanStack Query</li><li>MapLibre GL (custom instanced WebGL layer)</li><li>CesiumJS</li><li>glTF-Transform</li><li>meshoptimizer</li><li>Web Workers</li><li>Workbox</li><li>Cloudflare Pages</li><li>Pages Functions</li><li>GitHub Actions</li><li>Vitest</li><li>Lighthouse CI</li></ul></section>
+<section class="cs-section" aria-labelledby="s-gallery"><h2 id="s-gallery">Screenshots</h2><div class="shots"><figure class="shot shot--pending">
+  <div class="shot-placeholder" role="img" aria-label="Screenshot not added yet: Journey planner on mobile">
+    <svg class="icon" aria-hidden="true"><use href="#i-image"></use></svg><span>Screenshot to be added</span>
+  </div>
+  <figcaption>Journey planner on mobile</figcaption>
+</figure><figure class="shot shot--pending">
+  <div class="shot-placeholder" role="img" aria-label="Screenshot not added yet: Station timetable">
+    <svg class="icon" aria-hidden="true"><use href="#i-image"></use></svg><span>Screenshot to be added</span>
+  </div>
+  <figcaption>Station timetable</figcaption>
+</figure><figure class="shot shot--pending">
+  <div class="shot-placeholder" role="img" aria-label="Screenshot not added yet: 3D X-ray view of KL city core">
+    <svg class="icon" aria-hidden="true"><use href="#i-image"></use></svg><span>Screenshot to be added</span>
+  </div>
+  <figcaption>3D X-ray view of KL city core</figcaption>
+</figure><figure class="shot shot--pending">
+  <div class="shot-placeholder" role="img" aria-label="Screenshot not added yet: Dive under: tunnel 48 m below ground">
+    <svg class="icon" aria-hidden="true"><use href="#i-image"></use></svg><span>Screenshot to be added</span>
+  </div>
+  <figcaption>Dive under: tunnel 48 m below ground</figcaption>
+</figure></div></section>
+    </div>
+    <nav class="cs-pager" aria-label="More projects">
+      <a href="../../projects/klang-valley-digital-twin/"><span>Previous project</span>Klang Valley Digital Twin | 3D Urban &amp; Environmental Observatory</a>
+      <a href="../../projects/powergrid-intelligence/"><span>Next project</span>PowerGrid Intelligence: Electricity Distribution Asset Management &amp; Spatial Intelligence Web GIS</a>
+    </nav>
+  </article>
+</main>
+<footer class="site-footer"><div class="wrap"><p>© 2026 Mohamad Shazwan Haikal</p><p><a href="../../#contact">Contact</a></p></div></footer>
+<dialog class="lightbox" id="lightbox" aria-label="Image viewer">
+  <button class="icon-btn lb-close" type="button" data-close aria-label="Close image viewer"><svg class="icon" aria-hidden="true"><use href="#i-x"></use></svg></button>
+  <figure><img id="lb-img" alt=""><figcaption id="lb-caption"></figcaption></figure>
+</dialog>
+<script src="../../portfolio-v20261212.js" defer></script>
+</body>
+</html>
