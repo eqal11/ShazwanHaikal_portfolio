@@ -27,7 +27,7 @@ from urllib.parse import quote
 from PIL import Image
 
 ROOT = Path(__file__).resolve().parent.parent
-VERSION = "20261212"
+VERSION = "20261212b"
 CSS = f"portfolio-v{VERSION}.css"
 JS = f"portfolio-v{VERSION}.js"
 
@@ -77,13 +77,15 @@ def size_of(path: str) -> tuple[int, int]:
     return _sizes[path]
 
 
-def img(src: str, alt: str, prefix: str = "", cls: str = "", lazy: bool = True, sizes: str = "") -> str:
+def img(src: str, alt: str, prefix: str = "", cls: str = "", lazy: bool = True, sizes: str = "", srcset: str = "") -> str:
     w, h = size_of(src)
     attrs = [f'src="{href(src, prefix)}"', f'width="{w}"', f'height="{h}"', f'alt="{esc(alt)}"', 'decoding="async"']
     if lazy:
         attrs.append('loading="lazy"')
     if cls:
         attrs.append(f'class="{cls}"')
+    if srcset:
+        attrs.append(f'srcset="{srcset}"')
     if sizes:
         attrs.append(f'sizes="{sizes}"')
     return "<img " + " ".join(attrs) + ">"
@@ -169,6 +171,18 @@ def card_size(p, idx_in_group: int) -> str:
     return ""
 
 
+def card_links(p) -> str:
+    out = []
+    links = p.get("links", {})
+    if "Go to Site" in links:
+        out.append(f'<a class="card-link" href="{esc(links["Go to Site"])}" target="_blank" rel="noopener">{ICON("external")}Live demo{NEW_TAB}</a>')
+    if "View Code" in links:
+        out.append(f'<a class="card-link" href="{esc(links["View Code"])}" target="_blank" rel="noopener">{ICON("github")}GitHub{NEW_TAB}</a>')
+    elif p.get("codeNote"):
+        out.append(f'<span class="code-note">{esc(p["codeNote"])}</span>')
+    return "".join(out)
+
+
 def build_card(p, idx: int) -> str:
     g = cover_of(p)
     t = thumb_of(g["src"])
@@ -179,21 +193,29 @@ def build_card(p, idx: int) -> str:
     if p.get("location"):
         meta.append(p["location"])
     subject = f'<p class="card-subject">Subject: {esc(p["subject"])}</p>' if p.get("subject") else ""
+    sizes = "(min-width: 1100px) 50vw, (min-width: 700px) 50vw, 100vw" if size else "(min-width: 1100px) 25vw, (min-width: 700px) 50vw, 100vw"
+    srcset = ""
+    if size == "card--feature" and not g["src"].endswith(".svg"):
+        # The feature card is full width on desktop: offer the original capture too.
+        srcset = f"{href(t)} {size_of(t)[0]}w, {href(g['src'])} {size_of(g['src'])[0]}w"
+        sizes = "(min-width: 1260px) 1200px, 100vw"
     return f"""<article class="card {size}" id="card-{p['id']}" data-filters="{' '.join(filters_for(p))}">
-  <button class="card-media{contain}" type="button" data-preview="{p['id']}" aria-label="Quick preview: {esc(p['title'])}">
-    {img(t, alt_for(p, g), sizes="(min-width: 1100px) 50vw, 100vw")}
-  </button>
-  <div class="card-body">
+  <div class="card-media{contain}">
+    <button class="card-media-btn" type="button" data-preview="{p['id']}" aria-label="Quick preview: {esc(p['title'])}">
+      {img(t, alt_for(p, g), sizes=sizes, srcset=srcset)}
+      <span class="card-hint" aria-hidden="true">{ICON('image')}Quick preview</span>
+    </button>
     <p class="card-meta">{esc(' / '.join(meta))}</p>
+  </div>
+  <div class="card-body">
     <h4 class="card-title"><a href="projects/{p['id']}/">{esc(p['title'])}</a></h4>
     <p class="card-cat">{esc(p['categoryLabel'])}</p>
     {subject}
     <p class="card-desc">{esc(summary_of(p))}</p>
     <ul class="chips" aria-label="Technologies">{chips}</ul>
     <div class="card-actions">
-      <a class="btn btn-primary btn-sm" href="projects/{p['id']}/">View project<span class="sr-only">: {esc(p['title'])}</span></a>
-      <button class="btn btn-quiet btn-sm js-only" type="button" data-preview="{p['id']}">Preview<span class="sr-only">: {esc(p['title'])}</span></button>
-      {link_buttons(p)}
+      <div class="card-links">{card_links(p)}</div>
+      <a class="card-go" href="projects/{p['id']}/">{ICON('arrow-right')}<span class="sr-only">View project: {esc(p['title'])}</span></a>
     </div>
   </div>
 </article>"""

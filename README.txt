@@ -11,8 +11,8 @@ FILES
   projects/<id>/index.html    one page per project            (generated)
   achievements/<id>/index.html  achievement showcase pages    (generated)
   sitemap.xml                                                  (generated)
-  portfolio-v20261212.css     all styling, dark and light themes
-  portfolio-v20261212.js      theme switch, navigation, filters, project
+  portfolio-v20261212b.css    all styling, dark and light themes
+  portfolio-v20261212b.js     theme switch, navigation, filters, project
                               preview, map pins, copy email, image viewer
   data/portfolio.json         ALL project, certificate, map and showcase data
   tools/build.py              regenerates the pages from data/portfolio.json
@@ -20,7 +20,7 @@ FILES
   tools/malaysia-map.json     hero map outlines (made by tools/make-map.py
                               from Natural Earth 1:50m, public domain)
 
-The version suffix (v20261212) makes browsers fetch fresh files after an
+The version suffix (v20261212b) makes browsers fetch fresh files after an
 update. If you rename the CSS or JS, change VERSION at the top of
 tools/build.py and the <link>/<script> tags in index.html.
 

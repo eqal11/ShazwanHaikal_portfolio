@@ -47,7 +47,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500..800&family=IBM+Plex+Sans:ital,wght@0,400;0,500;0,600;1,400&display=swap">
-<link rel="stylesheet" href="portfolio-v20261212.css">
+<link rel="stylesheet" href="portfolio-v20261212b.css">
 </head>
 <body class="page-home">
 <a class="skip-link" href="#main">Skip to main content</a>
@@ -71,6 +71,12 @@
     <symbol id="i-copy" viewBox="0 0 24 24"><rect x="9" y="9" width="11" height="11" rx="2"/><path d="M5 15V5a1 1 0 0 1 1-1h10"/></symbol>
     <symbol id="i-check" viewBox="0 0 24 24"><path d="M5 12.5l4.5 4.5L19 7.5"/></symbol>
     <symbol id="i-image" viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="16" rx="2"/><circle cx="9" cy="10" r="2"/><path d="M21 16l-5-5-9 9"/></symbol>
+    <symbol id="i-arrow-right" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></symbol>
+    <symbol id="i-layers" viewBox="0 0 24 24"><path d="M12 3.5l8.5 4.5-8.5 4.5L3.5 8z"/><path d="M3.5 12.2l8.5 4.5 8.5-4.5"/><path d="M3.5 16.2l8.5 4.5 8.5-4.5"/></symbol>
+    <symbol id="i-satellite" viewBox="0 0 24 24"><path d="M13 7.5l3.5 3.5-5 5L8 12.5z"/><path d="M8.2 2.8l3 3-2.4 2.4-3-3zM18.8 13.4l3 3-2.4 2.4-3-3zM10 10.2l-.8-.8M14 14.2l.8.8"/><path d="M3.5 15.5a5 5 0 0 0 5 5M3.5 19.5h.01"/></symbol>
+    <symbol id="i-globe" viewBox="0 0 24 24"><circle cx="12" cy="12" r="8.5"/><path d="M3.5 12h17M12 3.5c2.3 2.4 3.4 5.2 3.4 8.5s-1.1 6.1-3.4 8.5c-2.3-2.4-3.4-5.2-3.4-8.5S9.7 5.9 12 3.5z"/></symbol>
+    <symbol id="i-database" viewBox="0 0 24 24"><ellipse cx="12" cy="6" rx="7" ry="2.8"/><path d="M5 6v12c0 1.5 3.1 2.8 7 2.8s7-1.3 7-2.8V6M5 12c0 1.5 3.1 2.8 7 2.8s7-1.3 7-2.8"/></symbol>
+    <symbol id="i-sliders" viewBox="0 0 24 24"><path d="M4 6.5h9M17 6.5h3M4 12h3M11 12h9M4 17.5h11M19 17.5h1"/><circle cx="15" cy="6.5" r="2"/><circle cx="9" cy="12" r="2"/><circle cx="17" cy="17.5" r="2"/></symbol>
   </defs>
 </svg>
 
@@ -265,23 +271,26 @@
       <p>Tools and methods I have applied in coursework, my internship and the projects on this page.</p>
     </div>
     <div class="skills-grid">
-      <div class="skill" data-reveal><h3>GIS software</h3>
-        <ul class="chips"><li>ArcGIS Pro</li><li>ArcMap</li><li>QGIS</li><li>SuperMap</li></ul></div>
-      <div class="skill" data-reveal><h3>Remote sensing and Earth observation</h3>
-        <ul class="chips"><li>Google Earth Engine</li><li>Satellite imagery processing</li><li>Land cover classification</li><li>NDVI</li><li>NDMI</li><li>NBR</li><li>Shoreline change analysis</li></ul></div>
-      <div class="skill skill--wide" data-reveal><h3>Spatial analysis and modelling</h3>
-        <ul class="chips"><li>Suitability analysis</li><li>MCDM</li><li>AHP</li><li>Constraint mapping</li><li>Buffer analysis</li><li>Zonal analysis</li><li>DEM terrain analysis</li><li>Network analysis</li><li>Land cover prediction (MOLUSCE, FLUS)</li></ul></div>
-      <div class="skill" data-reveal><h3>GIS automation</h3>
-        <ul class="chips"><li>ArcGIS ModelBuilder</li><li>Basic Python</li></ul></div>
-      <div class="skill skill--wide" data-reveal><h3>Web GIS and development</h3>
-        <ul class="chips"><li>Leaflet.js</li><li>HTML</li><li>CSS</li><li>JavaScript</li><li>React.js</li><li>PHP</li><li>MySQL</li></ul>
-        <p class="skill-note">Also used in my portfolio projects: TypeScript, CesiumJS, MapLibre GL and PostGIS.</p></div>
-      <div class="skill" data-reveal><h3>Geospatial data</h3>
-        <ul class="chips"><li>Shapefile</li><li>GeoJSON</li><li>KML/KMZ</li><li>Vector data</li><li>Raster data</li></ul></div>
-      <div class="skill" data-reveal><h3>Other tools</h3>
-        <ul class="chips"><li>Microsoft Excel</li><li>Microsoft Word</li><li>PowerPoint</li><li>Canva</li><li>Ocean Data View</li></ul></div>
-      <div class="skill" data-reveal><h3>AI and digital tools</h3>
-        <ul class="chips"><li>Generative AI</li><li>Prompt engineering</li><li>AI-assisted research</li><li>AI-assisted coding</li><li>AI content evaluation</li></ul></div>
+      <div class="skill skill--gis" data-reveal>
+        <div class="skill-head"><span class="skill-icon" aria-hidden="true"><svg class="icon"><use href="#i-layers"></use></svg></span><h3>GIS &amp; Geospatial Software</h3></div>
+        <div class="skill-group"><h4>Desktop GIS</h4><ul class="chips"><li>ArcGIS Pro</li><li>ArcMap</li><li>QGIS</li><li>SuperMap</li></ul></div><div class="skill-group"><h4>GIS automation</h4><ul class="chips"><li>ArcGIS ModelBuilder</li></ul></div><div class="skill-group"><h4>Geospatial data</h4><ul class="chips"><li>Shapefile</li><li>GeoJSON</li><li>KML/KMZ</li><li>Vector data</li><li>Raster data</li></ul></div>
+      </div>
+      <div class="skill skill--rs" data-reveal>
+        <div class="skill-head"><span class="skill-icon" aria-hidden="true"><svg class="icon"><use href="#i-satellite"></use></svg></span><h3>Remote Sensing &amp; Spatial Analysis</h3></div>
+        <div class="skill-split"><div class="skill-group"><h4>Remote sensing and Earth observation</h4><ul class="chips"><li>Google Earth Engine</li><li>Satellite imagery processing</li><li>Land cover classification</li><li>NDVI</li><li>NDMI</li><li>NBR</li><li>Shoreline change analysis</li></ul></div><div class="skill-group"><h4>Spatial analysis and modelling</h4><ul class="chips"><li>Suitability analysis</li><li>MCDM</li><li>AHP</li><li>Constraint mapping</li><li>Buffer analysis</li><li>Zonal analysis</li><li>DEM terrain analysis</li><li>Network analysis</li><li>Land cover prediction (MOLUSCE, FLUS)</li></ul></div></div>
+      </div>
+      <div class="skill skill--web" data-reveal>
+        <div class="skill-head"><span class="skill-icon" aria-hidden="true"><svg class="icon"><use href="#i-globe"></use></svg></span><h3>Web GIS &amp; Development</h3></div>
+        <ul class="chips"><li>Leaflet.js</li><li>HTML</li><li>CSS</li><li>JavaScript</li><li>React.js</li></ul><p class="skill-note">Also used in my portfolio projects: TypeScript, CesiumJS, MapLibre GL and PostGIS.</p>
+      </div>
+      <div class="skill skill--code" data-reveal>
+        <div class="skill-head"><span class="skill-icon" aria-hidden="true"><svg class="icon"><use href="#i-database"></use></svg></span><h3>Programming &amp; Database</h3></div>
+        <ul class="chips"><li>Python <span class="lvl"><span class="sr-only">, level: </span>Basic</span></li><li>PHP</li><li>MySQL</li></ul>
+      </div>
+      <div class="skill skill--other" data-reveal>
+        <div class="skill-head"><span class="skill-icon" aria-hidden="true"><svg class="icon"><use href="#i-sliders"></use></svg></span><h3>Other Technical Tools</h3></div>
+        <div class="skill-split"><div class="skill-group"><h4>Office, design and data</h4><ul class="chips"><li>Microsoft Excel</li><li>Microsoft Word</li><li>PowerPoint</li><li>Canva</li><li>Ocean Data View</li></ul></div><div class="skill-group"><h4>AI and digital tools</h4><ul class="chips"><li>Generative AI</li><li>Prompt engineering</li><li>AI-assisted research</li><li>AI-assisted coding</li><li>AI content evaluation</li></ul></div></div>
+      </div>
     </div>
   </div>
 </section>
@@ -315,74 +324,82 @@
   </div>
   <div class="bento">
 <article class="card card--feature" id="card-klang-valley-digital-twin" data-filters="web-gis spatial environmental development">
-  <button class="card-media" type="button" data-preview="klang-valley-digital-twin" aria-label="Quick preview: Klang Valley Digital Twin | 3D Urban &amp; Environmental Observatory">
-    <img src="assets/thumbs/projects/klang-valley-digital-twin/overview.webp" width="960" height="600" alt="Screenshot from Klang Valley Digital Twin | 3D Urban &amp; Environmental Observatory: 3D city view of Kuala Lumpur" decoding="async" loading="lazy" sizes="(min-width: 1100px) 50vw, 100vw">
-  </button>
-  <div class="card-body">
+  <div class="card-media">
+    <button class="card-media-btn" type="button" data-preview="klang-valley-digital-twin" aria-label="Quick preview: Klang Valley Digital Twin | 3D Urban &amp; Environmental Observatory">
+      <img src="assets/thumbs/projects/klang-valley-digital-twin/overview.webp" width="960" height="600" alt="Screenshot from Klang Valley Digital Twin | 3D Urban &amp; Environmental Observatory: 3D city view of Kuala Lumpur" decoding="async" loading="lazy" srcset="assets/thumbs/projects/klang-valley-digital-twin/overview.webp 960w, assets/projects/klang-valley-digital-twin/overview.webp 1440w" sizes="(min-width: 1260px) 1200px, 100vw">
+      <span class="card-hint" aria-hidden="true"><svg class="icon" aria-hidden="true"><use href="#i-image"></use></svg>Quick preview</span>
+    </button>
     <p class="card-meta">2026 / Klang Valley, Malaysia</p>
+  </div>
+  <div class="card-body">
     <h4 class="card-title"><a href="projects/klang-valley-digital-twin/">Klang Valley Digital Twin | 3D Urban &amp; Environmental Observatory</a></h4>
     <p class="card-cat">3D Web GIS / Geospatial Data Engineering / Environmental Data Visualisation</p>
     
     <p class="card-desc">Developed an interactive 3D Web GIS for Klang Valley using CesiumJS, React and TypeScript. Integrated model-based weather and air-quality forecasts, terrain data and public transit stops, with spatial interpolation, H3 grid analysis, time-series charts and geospatial exports.</p>
     <ul class="chips" aria-label="Technologies"><li>CesiumJS</li><li>React</li><li>TypeScript</li><li>Vite</li></ul>
     <div class="card-actions">
-      <a class="btn btn-primary btn-sm" href="projects/klang-valley-digital-twin/">View project<span class="sr-only">: Klang Valley Digital Twin | 3D Urban &amp; Environmental Observatory</span></a>
-      <button class="btn btn-quiet btn-sm js-only" type="button" data-preview="klang-valley-digital-twin">Preview<span class="sr-only">: Klang Valley Digital Twin | 3D Urban &amp; Environmental Observatory</span></button>
-      <a class="btn btn-quiet btn-sm" href="https://klang-valley-digital-twin.vercel.app" target="_blank" rel="noopener"><svg class="icon" aria-hidden="true"><use href="#i-external"></use></svg>Live demo<span class="sr-only"> (opens in a new tab)</span></a>
+      <div class="card-links"><a class="card-link" href="https://klang-valley-digital-twin.vercel.app" target="_blank" rel="noopener"><svg class="icon" aria-hidden="true"><use href="#i-external"></use></svg>Live demo<span class="sr-only"> (opens in a new tab)</span></a></div>
+      <a class="card-go" href="projects/klang-valley-digital-twin/"><svg class="icon" aria-hidden="true"><use href="#i-arrow-right"></use></svg><span class="sr-only">View project: Klang Valley Digital Twin | 3D Urban &amp; Environmental Observatory</span></a>
     </div>
   </div>
 </article>
 <article class="card card--wide" id="card-malaysia-transit-live" data-filters="web-gis spatial development">
-  <button class="card-media" type="button" data-preview="malaysia-transit-live" aria-label="Quick preview: Malaysia Transit Live">
-    <img src="assets/thumbs/projects/malaysia-transit-live/live-map.webp" width="960" height="600" alt="Screenshot from Malaysia Transit Live: Live map" decoding="async" loading="lazy" sizes="(min-width: 1100px) 50vw, 100vw">
-  </button>
-  <div class="card-body">
+  <div class="card-media">
+    <button class="card-media-btn" type="button" data-preview="malaysia-transit-live" aria-label="Quick preview: Malaysia Transit Live">
+      <img src="assets/thumbs/projects/malaysia-transit-live/live-map.webp" width="960" height="600" alt="Screenshot from Malaysia Transit Live: Live map" decoding="async" loading="lazy" sizes="(min-width: 1100px) 50vw, (min-width: 700px) 50vw, 100vw">
+      <span class="card-hint" aria-hidden="true"><svg class="icon" aria-hidden="true"><use href="#i-image"></use></svg>Quick preview</span>
+    </button>
     <p class="card-meta">December 2026 / Malaysia</p>
+  </div>
+  <div class="card-body">
     <h4 class="card-title"><a href="projects/malaysia-transit-live/">Malaysia Transit Live</a></h4>
     <p class="card-cat">Transport Web GIS / 3D Visualisation / Open Data Engineering</p>
     
     <p class="card-desc">A journey planner, live transit map and 3D view of Malaysian public transport, built only from official open data.</p>
     <ul class="chips" aria-label="Technologies"><li>React</li><li>TypeScript</li><li>MapLibre GL</li><li>CesiumJS</li><li>GTFS-Realtime</li></ul>
     <div class="card-actions">
-      <a class="btn btn-primary btn-sm" href="projects/malaysia-transit-live/">View project<span class="sr-only">: Malaysia Transit Live</span></a>
-      <button class="btn btn-quiet btn-sm js-only" type="button" data-preview="malaysia-transit-live">Preview<span class="sr-only">: Malaysia Transit Live</span></button>
-      <a class="btn btn-quiet btn-sm" href="https://malaysia-transit-live.pages.dev" target="_blank" rel="noopener"><svg class="icon" aria-hidden="true"><use href="#i-external"></use></svg>Live demo<span class="sr-only"> (opens in a new tab)</span></a><span class="code-note">Code available on request</span>
+      <div class="card-links"><a class="card-link" href="https://malaysia-transit-live.pages.dev" target="_blank" rel="noopener"><svg class="icon" aria-hidden="true"><use href="#i-external"></use></svg>Live demo<span class="sr-only"> (opens in a new tab)</span></a><span class="code-note">Code available on request</span></div>
+      <a class="card-go" href="projects/malaysia-transit-live/"><svg class="icon" aria-hidden="true"><use href="#i-arrow-right"></use></svg><span class="sr-only">View project: Malaysia Transit Live</span></a>
     </div>
   </div>
 </article>
 <article class="card " id="card-powergrid-intelligence" data-filters="web-gis spatial development">
-  <button class="card-media" type="button" data-preview="powergrid-intelligence" aria-label="Quick preview: PowerGrid Intelligence: Electricity Distribution Asset Management &amp; Spatial Intelligence Web GIS">
-    <img src="assets/thumbs/projects/powergrid-intelligence/dashboard.webp" width="960" height="600" alt="Screenshot from PowerGrid Intelligence: Electricity Distribution Asset Management &amp; Spatial Intelligence Web GIS: Executive dashboard" decoding="async" loading="lazy" sizes="(min-width: 1100px) 50vw, 100vw">
-  </button>
-  <div class="card-body">
+  <div class="card-media">
+    <button class="card-media-btn" type="button" data-preview="powergrid-intelligence" aria-label="Quick preview: PowerGrid Intelligence: Electricity Distribution Asset Management &amp; Spatial Intelligence Web GIS">
+      <img src="assets/thumbs/projects/powergrid-intelligence/dashboard.webp" width="960" height="600" alt="Screenshot from PowerGrid Intelligence: Electricity Distribution Asset Management &amp; Spatial Intelligence Web GIS: Executive dashboard" decoding="async" loading="lazy" sizes="(min-width: 1100px) 25vw, (min-width: 700px) 50vw, 100vw">
+      <span class="card-hint" aria-hidden="true"><svg class="icon" aria-hidden="true"><use href="#i-image"></use></svg>Quick preview</span>
+    </button>
     <p class="card-meta">2026 / Selangor, Malaysia</p>
+  </div>
+  <div class="card-body">
     <h4 class="card-title"><a href="projects/powergrid-intelligence/">PowerGrid Intelligence: Electricity Distribution Asset Management &amp; Spatial Intelligence Web GIS</a></h4>
     <p class="card-cat">Utility Web GIS / Spatial Database / Full-stack GIS</p>
     
     <p class="card-desc">A full-stack Web GIS for electricity infrastructure asset management covering all nine districts of Selangor, Malaysia. It manages 7,664 real OpenStreetMap power assets with full data provenance. Users can map, filter, analyse and report on substations, transmission lines, towers and transformers. All spatial analysis runs server-side in PostGIS. Access control, data-integrity rules and audit logging are enforced in the database. Built only with real open data.</p>
     <ul class="chips" aria-label="Technologies"><li>React</li><li>TypeScript</li><li>Vite</li><li>Tailwind CSS</li></ul>
     <div class="card-actions">
-      <a class="btn btn-primary btn-sm" href="projects/powergrid-intelligence/">View project<span class="sr-only">: PowerGrid Intelligence: Electricity Distribution Asset Management &amp; Spatial Intelligence Web GIS</span></a>
-      <button class="btn btn-quiet btn-sm js-only" type="button" data-preview="powergrid-intelligence">Preview<span class="sr-only">: PowerGrid Intelligence: Electricity Distribution Asset Management &amp; Spatial Intelligence Web GIS</span></button>
-      <a class="btn btn-quiet btn-sm" href="https://powergrid-intelligence.pages.dev" target="_blank" rel="noopener"><svg class="icon" aria-hidden="true"><use href="#i-external"></use></svg>Live demo<span class="sr-only"> (opens in a new tab)</span></a><a class="btn btn-quiet btn-sm" href="https://github.com/eqal11/powergrid-intelligence" target="_blank" rel="noopener"><svg class="icon" aria-hidden="true"><use href="#i-github"></use></svg>GitHub<span class="sr-only"> (opens in a new tab)</span></a>
+      <div class="card-links"><a class="card-link" href="https://powergrid-intelligence.pages.dev" target="_blank" rel="noopener"><svg class="icon" aria-hidden="true"><use href="#i-external"></use></svg>Live demo<span class="sr-only"> (opens in a new tab)</span></a><a class="card-link" href="https://github.com/eqal11/powergrid-intelligence" target="_blank" rel="noopener"><svg class="icon" aria-hidden="true"><use href="#i-github"></use></svg>GitHub<span class="sr-only"> (opens in a new tab)</span></a></div>
+      <a class="card-go" href="projects/powergrid-intelligence/"><svg class="icon" aria-hidden="true"><use href="#i-arrow-right"></use></svg><span class="sr-only">View project: PowerGrid Intelligence: Electricity Distribution Asset Management &amp; Spatial Intelligence Web GIS</span></a>
     </div>
   </div>
 </article>
 <article class="card " id="card-klia-live-flight-tracker" data-filters="web-gis spatial development">
-  <button class="card-media" type="button" data-preview="klia-live-flight-tracker" aria-label="Quick preview: KLIA Live Flight Tracker 3D">
-    <img src="assets/thumbs/projects/klia-live-flight-tracker/live-tracking.webp" width="960" height="600" alt="Screenshot from KLIA Live Flight Tracker 3D: Live tracking view" decoding="async" loading="lazy" sizes="(min-width: 1100px) 50vw, 100vw">
-  </button>
-  <div class="card-body">
+  <div class="card-media">
+    <button class="card-media-btn" type="button" data-preview="klia-live-flight-tracker" aria-label="Quick preview: KLIA Live Flight Tracker 3D">
+      <img src="assets/thumbs/projects/klia-live-flight-tracker/live-tracking.webp" width="960" height="600" alt="Screenshot from KLIA Live Flight Tracker 3D: Live tracking view" decoding="async" loading="lazy" sizes="(min-width: 1100px) 25vw, (min-width: 700px) 50vw, 100vw">
+      <span class="card-hint" aria-hidden="true"><svg class="icon" aria-hidden="true"><use href="#i-image"></use></svg>Quick preview</span>
+    </button>
     <p class="card-meta">2026 / KLIA, Sepang, Malaysia</p>
+  </div>
+  <div class="card-body">
     <h4 class="card-title"><a href="projects/klia-live-flight-tracker/">KLIA Live Flight Tracker 3D</a></h4>
     <p class="card-cat">3D Web GIS / Aviation Data Visualisation / Serverless Data Pipeline</p>
     
     <p class="card-desc">A real-time 3D Web GIS application that tracks aircraft around Kuala Lumpur International Airport using open ADS-B data. It models ICAO Annex 14 Obstacle Limitation Surfaces in 3D and checks 2,352 OpenStreetMap buildings for surface penetration. Live weather (METAR/TAF), terrain, H3 traffic density analytics and 72-hour flight replay are included. It runs fully serverless on Cloudflare, with an automated data collector storing flight history every minute.</p>
     <ul class="chips" aria-label="Technologies"><li>MapLibre GL JS</li><li>deck.gl</li><li>React</li><li>TypeScript</li></ul>
     <div class="card-actions">
-      <a class="btn btn-primary btn-sm" href="projects/klia-live-flight-tracker/">View project<span class="sr-only">: KLIA Live Flight Tracker 3D</span></a>
-      <button class="btn btn-quiet btn-sm js-only" type="button" data-preview="klia-live-flight-tracker">Preview<span class="sr-only">: KLIA Live Flight Tracker 3D</span></button>
-      <a class="btn btn-quiet btn-sm" href="https://klia-flight-tracker.pages.dev" target="_blank" rel="noopener"><svg class="icon" aria-hidden="true"><use href="#i-external"></use></svg>Live demo<span class="sr-only"> (opens in a new tab)</span></a>
+      <div class="card-links"><a class="card-link" href="https://klia-flight-tracker.pages.dev" target="_blank" rel="noopener"><svg class="icon" aria-hidden="true"><use href="#i-external"></use></svg>Live demo<span class="sr-only"> (opens in a new tab)</span></a></div>
+      <a class="card-go" href="projects/klia-live-flight-tracker/"><svg class="icon" aria-hidden="true"><use href="#i-arrow-right"></use></svg><span class="sr-only">View project: KLIA Live Flight Tracker 3D</span></a>
     </div>
   </div>
 </article>
@@ -395,110 +412,122 @@
   </div>
   <div class="bento">
 <article class="card card--wide" id="card-lenggong" data-filters="spatial remote-sensing academic">
-  <button class="card-media card-media--contain" type="button" data-preview="lenggong" aria-label="Quick preview: Assessing Land Cover Changes and Future Land Cover Prediction in Lenggong Geopark Using GIS Analysis">
-    <img src="assets/thumbs/projects/lenggong/lc-15.webp" width="679" height="960" alt="Figure from Assessing Land Cover Changes and Future Land Cover Prediction in Lenggong Geopark Using GIS Analysis: 2015 Land Cover Classification" decoding="async" loading="lazy" sizes="(min-width: 1100px) 50vw, 100vw">
-  </button>
-  <div class="card-body">
+  <div class="card-media card-media--contain">
+    <button class="card-media-btn" type="button" data-preview="lenggong" aria-label="Quick preview: Assessing Land Cover Changes and Future Land Cover Prediction in Lenggong Geopark Using GIS Analysis">
+      <img src="assets/thumbs/projects/lenggong/lc-15.webp" width="679" height="960" alt="Figure from Assessing Land Cover Changes and Future Land Cover Prediction in Lenggong Geopark Using GIS Analysis: 2015 Land Cover Classification" decoding="async" loading="lazy" sizes="(min-width: 1100px) 50vw, (min-width: 700px) 50vw, 100vw">
+      <span class="card-hint" aria-hidden="true"><svg class="icon" aria-hidden="true"><use href="#i-image"></use></svg>Quick preview</span>
+    </button>
     <p class="card-meta">2026</p>
+  </div>
+  <div class="card-body">
     <h4 class="card-title"><a href="projects/lenggong/">Assessing Land Cover Changes and Future Land Cover Prediction in Lenggong Geopark Using GIS Analysis</a></h4>
     <p class="card-cat">GIS Analysis / Remote Sensing / Spatial Modelling</p>
     
     <p class="card-desc">Multi-temporal land cover analysis of Lenggong Geopark using satellite imagery from 2015–2025, followed by GIS-based modelling to predict future land cover scenarios and examine development pressure surrounding UNESCO Geosites.</p>
     <ul class="chips" aria-label="Technologies"><li>Google Earth Engine</li><li>QGIS</li><li>MOLUSCE</li><li>GIS</li></ul>
     <div class="card-actions">
-      <a class="btn btn-primary btn-sm" href="projects/lenggong/">View project<span class="sr-only">: Assessing Land Cover Changes and Future Land Cover Prediction in Lenggong Geopark Using GIS Analysis</span></a>
-      <button class="btn btn-quiet btn-sm js-only" type="button" data-preview="lenggong">Preview<span class="sr-only">: Assessing Land Cover Changes and Future Land Cover Prediction in Lenggong Geopark Using GIS Analysis</span></button>
-      
+      <div class="card-links"></div>
+      <a class="card-go" href="projects/lenggong/"><svg class="icon" aria-hidden="true"><use href="#i-arrow-right"></use></svg><span class="sr-only">View project: Assessing Land Cover Changes and Future Land Cover Prediction in Lenggong Geopark Using GIS Analysis</span></a>
     </div>
   </div>
 </article>
 <article class="card " id="card-ev-charging" data-filters="web-gis spatial academic">
-  <button class="card-media" type="button" data-preview="ev-charging" aria-label="Quick preview: Web GIS Dashboard for EV Charging Station Monitoring">
-    <img src="assets/thumbs/projects/ev-charging/live-dashboard.webp" width="960" height="600" alt="Screenshot from Web GIS Dashboard for EV Charging Station Monitoring: Published dashboard" decoding="async" loading="lazy" sizes="(min-width: 1100px) 50vw, 100vw">
-  </button>
-  <div class="card-body">
+  <div class="card-media">
+    <button class="card-media-btn" type="button" data-preview="ev-charging" aria-label="Quick preview: Web GIS Dashboard for EV Charging Station Monitoring">
+      <img src="assets/thumbs/projects/ev-charging/live-dashboard.webp" width="960" height="600" alt="Screenshot from Web GIS Dashboard for EV Charging Station Monitoring: Published dashboard" decoding="async" loading="lazy" sizes="(min-width: 1100px) 25vw, (min-width: 700px) 50vw, 100vw">
+      <span class="card-hint" aria-hidden="true"><svg class="icon" aria-hidden="true"><use href="#i-image"></use></svg>Quick preview</span>
+    </button>
     <p class="card-meta">2025 / Johor Bahru</p>
+  </div>
+  <div class="card-body">
     <h4 class="card-title"><a href="projects/ev-charging/">Web GIS Dashboard for EV Charging Station Monitoring</a></h4>
     <p class="card-cat">Web GIS / Interactive Mapping / Spatial Database</p>
     
     <p class="card-desc">Designed and developed an interactive Web GIS dashboard integrating a dataset of 108 EV charging stations for spatial monitoring, visualization, search, and route-based location analysis.</p>
     <ul class="chips" aria-label="Technologies"><li>Leaflet.js</li><li>HTML</li><li>CSS</li><li>JavaScript</li></ul>
     <div class="card-actions">
-      <a class="btn btn-primary btn-sm" href="projects/ev-charging/">View project<span class="sr-only">: Web GIS Dashboard for EV Charging Station Monitoring</span></a>
-      <button class="btn btn-quiet btn-sm js-only" type="button" data-preview="ev-charging">Preview<span class="sr-only">: Web GIS Dashboard for EV Charging Station Monitoring</span></button>
-      <a class="btn btn-quiet btn-sm" href="https://eqal11.github.io/EV-Charger-Dashboard/" target="_blank" rel="noopener"><svg class="icon" aria-hidden="true"><use href="#i-external"></use></svg>Live demo<span class="sr-only"> (opens in a new tab)</span></a>
+      <div class="card-links"><a class="card-link" href="https://eqal11.github.io/EV-Charger-Dashboard/" target="_blank" rel="noopener"><svg class="icon" aria-hidden="true"><use href="#i-external"></use></svg>Live demo<span class="sr-only"> (opens in a new tab)</span></a></div>
+      <a class="card-go" href="projects/ev-charging/"><svg class="icon" aria-hidden="true"><use href="#i-arrow-right"></use></svg><span class="sr-only">View project: Web GIS Dashboard for EV Charging Station Monitoring</span></a>
     </div>
   </div>
 </article>
 <article class="card " id="card-datacentre" data-filters="spatial academic">
-  <button class="card-media card-media--contain" type="button" data-preview="datacentre" aria-label="Quick preview: GIS-Based Data Centre Site Selection">
-    <img src="assets/thumbs/projects/datacentre/input_criteria_layer.webp" width="650" height="286" alt="Figure from GIS-Based Data Centre Site Selection: Input Criteria Layers" decoding="async" loading="lazy" sizes="(min-width: 1100px) 50vw, 100vw">
-  </button>
-  <div class="card-body">
+  <div class="card-media card-media--contain">
+    <button class="card-media-btn" type="button" data-preview="datacentre" aria-label="Quick preview: GIS-Based Data Centre Site Selection">
+      <img src="assets/thumbs/projects/datacentre/input_criteria_layer.webp" width="650" height="286" alt="Figure from GIS-Based Data Centre Site Selection: Input Criteria Layers" decoding="async" loading="lazy" sizes="(min-width: 1100px) 25vw, (min-width: 700px) 50vw, 100vw">
+      <span class="card-hint" aria-hidden="true"><svg class="icon" aria-hidden="true"><use href="#i-image"></use></svg>Quick preview</span>
+    </button>
     <p class="card-meta">2025</p>
+  </div>
+  <div class="card-body">
     <h4 class="card-title"><a href="projects/datacentre/">GIS-Based Data Centre Site Selection</a></h4>
     <p class="card-cat">Spatial Analysis / MCDM / AHP / Suitability Analysis</p>
     
     <p class="card-desc">Applied Multi-Criteria Decision Making and Analytical Hierarchy Process to evaluate spatial suitability for data centre development using multiple geographic criteria.</p>
     <ul class="chips" aria-label="Technologies"><li>QGIS</li><li>GIS</li><li>MCDM</li><li>AHP</li></ul>
     <div class="card-actions">
-      <a class="btn btn-primary btn-sm" href="projects/datacentre/">View project<span class="sr-only">: GIS-Based Data Centre Site Selection</span></a>
-      <button class="btn btn-quiet btn-sm js-only" type="button" data-preview="datacentre">Preview<span class="sr-only">: GIS-Based Data Centre Site Selection</span></button>
-      
+      <div class="card-links"></div>
+      <a class="card-go" href="projects/datacentre/"><svg class="icon" aria-hidden="true"><use href="#i-arrow-right"></use></svg><span class="sr-only">View project: GIS-Based Data Centre Site Selection</span></a>
     </div>
   </div>
 </article>
 <article class="card " id="card-agb" data-filters="remote-sensing environmental academic">
-  <button class="card-media card-media--contain" type="button" data-preview="agb" aria-label="Quick preview: GIS Training Camp 2: Above-Ground Biomass Estimation">
-    <img src="assets/thumbs/projects/agb/field%20data%20collection.webp" width="720" height="960" alt="Figure from GIS Training Camp 2: Above-Ground Biomass Estimation: Field Data Collection" decoding="async" loading="lazy" sizes="(min-width: 1100px) 50vw, 100vw">
-  </button>
-  <div class="card-body">
+  <div class="card-media card-media--contain">
+    <button class="card-media-btn" type="button" data-preview="agb" aria-label="Quick preview: GIS Training Camp 2: Above-Ground Biomass Estimation">
+      <img src="assets/thumbs/projects/agb/field%20data%20collection.webp" width="720" height="960" alt="Figure from GIS Training Camp 2: Above-Ground Biomass Estimation: Field Data Collection" decoding="async" loading="lazy" sizes="(min-width: 1100px) 25vw, (min-width: 700px) 50vw, 100vw">
+      <span class="card-hint" aria-hidden="true"><svg class="icon" aria-hidden="true"><use href="#i-image"></use></svg>Quick preview</span>
+    </button>
     <p class="card-meta">2025</p>
+  </div>
+  <div class="card-body">
     <h4 class="card-title"><a href="projects/agb/">GIS Training Camp 2: Above-Ground Biomass Estimation</a></h4>
     <p class="card-cat">Remote Sensing / GIS / Environmental Analysis</p>
     
     <p class="card-desc">Field and remote sensing-based assessment of above-ground biomass in the UTM Recreational Forest, combining field measurements, allometric equations, spatial analysis and thematic mapping.</p>
     <ul class="chips" aria-label="Technologies"><li>GIS</li><li>Remote Sensing</li><li>Allometric Equations</li></ul>
     <div class="card-actions">
-      <a class="btn btn-primary btn-sm" href="projects/agb/">View project<span class="sr-only">: GIS Training Camp 2: Above-Ground Biomass Estimation</span></a>
-      <button class="btn btn-quiet btn-sm js-only" type="button" data-preview="agb">Preview<span class="sr-only">: GIS Training Camp 2: Above-Ground Biomass Estimation</span></button>
-      
+      <div class="card-links"></div>
+      <a class="card-go" href="projects/agb/"><svg class="icon" aria-hidden="true"><use href="#i-arrow-right"></use></svg><span class="sr-only">View project: GIS Training Camp 2: Above-Ground Biomass Estimation</span></a>
     </div>
   </div>
 </article>
 <article class="card " id="card-poi" data-filters="web-gis academic">
-  <button class="card-media card-media--contain" type="button" data-preview="poi" aria-label="Quick preview: Web GIS Application Development: POI System">
-    <img src="assets/thumbs/projects/poi/main_interface.webp" width="960" height="471" alt="Figure from Web GIS Application Development: POI System: Main Interface" decoding="async" loading="lazy" sizes="(min-width: 1100px) 50vw, 100vw">
-  </button>
-  <div class="card-body">
+  <div class="card-media card-media--contain">
+    <button class="card-media-btn" type="button" data-preview="poi" aria-label="Quick preview: Web GIS Application Development: POI System">
+      <img src="assets/thumbs/projects/poi/main_interface.webp" width="960" height="471" alt="Figure from Web GIS Application Development: POI System: Main Interface" decoding="async" loading="lazy" sizes="(min-width: 1100px) 25vw, (min-width: 700px) 50vw, 100vw">
+      <span class="card-hint" aria-hidden="true"><svg class="icon" aria-hidden="true"><use href="#i-image"></use></svg>Quick preview</span>
+    </button>
     <p class="card-meta">2025</p>
+  </div>
+  <div class="card-body">
     <h4 class="card-title"><a href="projects/poi/">Web GIS Application Development: POI System</a></h4>
     <p class="card-cat">Web GIS / Database / Spatial Data Management</p>
     
     <p class="card-desc">Developed a Web GIS application for managing and visualizing flora and fauna point-of-interest data with spatial database functionality.</p>
     <ul class="chips" aria-label="Technologies"><li>PHP</li><li>MySQL</li><li>Bootstrap</li><li>Leaflet.js</li></ul>
     <div class="card-actions">
-      <a class="btn btn-primary btn-sm" href="projects/poi/">View project<span class="sr-only">: Web GIS Application Development: POI System</span></a>
-      <button class="btn btn-quiet btn-sm js-only" type="button" data-preview="poi">Preview<span class="sr-only">: Web GIS Application Development: POI System</span></button>
-      
+      <div class="card-links"></div>
+      <a class="card-go" href="projects/poi/"><svg class="icon" aria-hidden="true"><use href="#i-arrow-right"></use></svg><span class="sr-only">View project: Web GIS Application Development: POI System</span></a>
     </div>
   </div>
 </article>
 <article class="card card--wide" id="card-wind-sarawak" data-filters="remote-sensing environmental academic">
-  <button class="card-media card-media--contain" type="button" data-preview="wind-sarawak" aria-label="Quick preview: Monitoring Wind Speed and Direction in Sarawak">
-    <img src="assets/thumbs/projects/sarawak-wind/input_data_visualization.webp" width="960" height="526" alt="Figure from Monitoring Wind Speed and Direction in Sarawak: Input Data Visualization" decoding="async" loading="lazy" sizes="(min-width: 1100px) 50vw, 100vw">
-  </button>
-  <div class="card-body">
+  <div class="card-media card-media--contain">
+    <button class="card-media-btn" type="button" data-preview="wind-sarawak" aria-label="Quick preview: Monitoring Wind Speed and Direction in Sarawak">
+      <img src="assets/thumbs/projects/sarawak-wind/input_data_visualization.webp" width="960" height="526" alt="Figure from Monitoring Wind Speed and Direction in Sarawak: Input Data Visualization" decoding="async" loading="lazy" sizes="(min-width: 1100px) 50vw, (min-width: 700px) 50vw, 100vw">
+      <span class="card-hint" aria-hidden="true"><svg class="icon" aria-hidden="true"><use href="#i-image"></use></svg>Quick preview</span>
+    </button>
     <p class="card-meta">2025</p>
+  </div>
+  <div class="card-body">
     <h4 class="card-title"><a href="projects/wind-sarawak/">Monitoring Wind Speed and Direction in Sarawak</a></h4>
     <p class="card-cat">Environmental Data Analysis / Remote Sensing / Geospatial Visualization</p>
     <p class="card-subject">Subject: Non-Imaging Remote Sensing</p>
     <p class="card-desc">Analysed wind speed and wind direction patterns in Sarawak using environmental and spatial data to visualize geographic variation and identify spatial patterns.</p>
     <ul class="chips" aria-label="Technologies"><li>GIS</li><li>Remote Sensing</li><li>Environmental Data</li></ul>
     <div class="card-actions">
-      <a class="btn btn-primary btn-sm" href="projects/wind-sarawak/">View project<span class="sr-only">: Monitoring Wind Speed and Direction in Sarawak</span></a>
-      <button class="btn btn-quiet btn-sm js-only" type="button" data-preview="wind-sarawak">Preview<span class="sr-only">: Monitoring Wind Speed and Direction in Sarawak</span></button>
-      
+      <div class="card-links"></div>
+      <a class="card-go" href="projects/wind-sarawak/"><svg class="icon" aria-hidden="true"><use href="#i-arrow-right"></use></svg><span class="sr-only">View project: Monitoring Wind Speed and Direction in Sarawak</span></a>
     </div>
   </div>
 </article>
@@ -511,92 +540,102 @@
   </div>
   <div class="bento">
 <article class="card card--wide" id="card-malaysia-haze-watch" data-filters="web-gis spatial environmental ai-assisted">
-  <button class="card-media" type="button" data-preview="malaysia-haze-watch" aria-label="Quick preview: Malaysia Haze Watch">
-    <img src="assets/thumbs/projects/malaysia-haze-watch/air-quality-map.webp" width="960" height="536" alt="Screenshot from Malaysia Haze Watch: Air quality map" decoding="async" loading="lazy" sizes="(min-width: 1100px) 50vw, 100vw">
-  </button>
-  <div class="card-body">
+  <div class="card-media">
+    <button class="card-media-btn" type="button" data-preview="malaysia-haze-watch" aria-label="Quick preview: Malaysia Haze Watch">
+      <img src="assets/thumbs/projects/malaysia-haze-watch/air-quality-map.webp" width="960" height="536" alt="Screenshot from Malaysia Haze Watch: Air quality map" decoding="async" loading="lazy" sizes="(min-width: 1100px) 50vw, (min-width: 700px) 50vw, 100vw">
+      <span class="card-hint" aria-hidden="true"><svg class="icon" aria-hidden="true"><use href="#i-image"></use></svg>Quick preview</span>
+    </button>
     <p class="card-meta">2026 / Malaysia</p>
+  </div>
+  <div class="card-body">
     <h4 class="card-title"><a href="projects/malaysia-haze-watch/">Malaysia Haze Watch</a></h4>
     <p class="card-cat">Environmental Web GIS / AI-assisted Development</p>
     
     <p class="card-desc">Explore Malaysian haze observations alongside air-pollution, wind and satellite heat-detection context. Station observations and district estimates are distinguished; heat detections do not establish burned area or the cause of haze.</p>
     <ul class="chips" aria-label="Technologies"><li>Web GIS</li><li>Air Quality</li><li>Satellite Data</li></ul>
     <div class="card-actions">
-      <a class="btn btn-primary btn-sm" href="projects/malaysia-haze-watch/">View project<span class="sr-only">: Malaysia Haze Watch</span></a>
-      <button class="btn btn-quiet btn-sm js-only" type="button" data-preview="malaysia-haze-watch">Preview<span class="sr-only">: Malaysia Haze Watch</span></button>
-      <a class="btn btn-quiet btn-sm" href="https://eqal11.github.io/malaysia-haze-watch/" target="_blank" rel="noopener"><svg class="icon" aria-hidden="true"><use href="#i-external"></use></svg>Live demo<span class="sr-only"> (opens in a new tab)</span></a><a class="btn btn-quiet btn-sm" href="https://github.com/eqal11/malaysia-haze-watch" target="_blank" rel="noopener"><svg class="icon" aria-hidden="true"><use href="#i-github"></use></svg>GitHub<span class="sr-only"> (opens in a new tab)</span></a>
+      <div class="card-links"><a class="card-link" href="https://eqal11.github.io/malaysia-haze-watch/" target="_blank" rel="noopener"><svg class="icon" aria-hidden="true"><use href="#i-external"></use></svg>Live demo<span class="sr-only"> (opens in a new tab)</span></a><a class="card-link" href="https://github.com/eqal11/malaysia-haze-watch" target="_blank" rel="noopener"><svg class="icon" aria-hidden="true"><use href="#i-github"></use></svg>GitHub<span class="sr-only"> (opens in a new tab)</span></a></div>
+      <a class="card-go" href="projects/malaysia-haze-watch/"><svg class="icon" aria-hidden="true"><use href="#i-arrow-right"></use></svg><span class="sr-only">View project: Malaysia Haze Watch</span></a>
     </div>
   </div>
 </article>
 <article class="card card--wide" id="card-hulu-selangor-nrw" data-filters="web-gis spatial ai-assisted">
-  <button class="card-media" type="button" data-preview="hulu-selangor-nrw" aria-label="Quick preview: Hulu Selangor NRW Monitor">
-    <img src="assets/thumbs/projects/hulu-selangor-nrw/network-map.webp" width="960" height="600" alt="Screenshot from Hulu Selangor NRW Monitor: Network map" decoding="async" loading="lazy" sizes="(min-width: 1100px) 50vw, 100vw">
-  </button>
-  <div class="card-body">
+  <div class="card-media">
+    <button class="card-media-btn" type="button" data-preview="hulu-selangor-nrw" aria-label="Quick preview: Hulu Selangor NRW Monitor">
+      <img src="assets/thumbs/projects/hulu-selangor-nrw/network-map.webp" width="960" height="600" alt="Screenshot from Hulu Selangor NRW Monitor: Network map" decoding="async" loading="lazy" sizes="(min-width: 1100px) 50vw, (min-width: 700px) 50vw, 100vw">
+      <span class="card-hint" aria-hidden="true"><svg class="icon" aria-hidden="true"><use href="#i-image"></use></svg>Quick preview</span>
+    </button>
     <p class="card-meta">2026 / Hulu Selangor</p>
+  </div>
+  <div class="card-body">
     <h4 class="card-title"><a href="projects/hulu-selangor-nrw/">Hulu Selangor NRW Monitor</a></h4>
     <p class="card-cat">Utility Web GIS / AI-assisted Development</p>
     
     <p class="card-desc">A demonstration dashboard for comparing non-revenue water across district metered areas, exploring infrastructure and leak reports, and checking data quality. All utility records and boundaries are synthetic; this is a portfolio demonstration.</p>
     <ul class="chips" aria-label="Technologies"><li>Leaflet.js</li><li>GeoJSON</li><li>QA/QC</li></ul>
     <div class="card-actions">
-      <a class="btn btn-primary btn-sm" href="projects/hulu-selangor-nrw/">View project<span class="sr-only">: Hulu Selangor NRW Monitor</span></a>
-      <button class="btn btn-quiet btn-sm js-only" type="button" data-preview="hulu-selangor-nrw">Preview<span class="sr-only">: Hulu Selangor NRW Monitor</span></button>
-      <a class="btn btn-quiet btn-sm" href="https://eqal11.github.io/hulu-selangor-nrw/" target="_blank" rel="noopener"><svg class="icon" aria-hidden="true"><use href="#i-external"></use></svg>Live demo<span class="sr-only"> (opens in a new tab)</span></a><a class="btn btn-quiet btn-sm" href="https://github.com/eqal11/hulu-selangor-nrw" target="_blank" rel="noopener"><svg class="icon" aria-hidden="true"><use href="#i-github"></use></svg>GitHub<span class="sr-only"> (opens in a new tab)</span></a>
+      <div class="card-links"><a class="card-link" href="https://eqal11.github.io/hulu-selangor-nrw/" target="_blank" rel="noopener"><svg class="icon" aria-hidden="true"><use href="#i-external"></use></svg>Live demo<span class="sr-only"> (opens in a new tab)</span></a><a class="card-link" href="https://github.com/eqal11/hulu-selangor-nrw" target="_blank" rel="noopener"><svg class="icon" aria-hidden="true"><use href="#i-github"></use></svg>GitHub<span class="sr-only"> (opens in a new tab)</span></a></div>
+      <a class="card-go" href="projects/hulu-selangor-nrw/"><svg class="icon" aria-hidden="true"><use href="#i-arrow-right"></use></svg><span class="sr-only">View project: Hulu Selangor NRW Monitor</span></a>
     </div>
   </div>
 </article>
 <article class="card card--wide" id="card-last-meter-delivery" data-filters="web-gis spatial ai-assisted">
-  <button class="card-media" type="button" data-preview="last-meter-delivery" aria-label="Quick preview: Last-Meter Delivery 3D">
-    <img src="assets/thumbs/projects/last-meter-delivery/building-explorer.webp" width="960" height="600" alt="Screenshot from Last-Meter Delivery 3D: Building explorer" decoding="async" loading="lazy" sizes="(min-width: 1100px) 50vw, 100vw">
-  </button>
-  <div class="card-body">
+  <div class="card-media">
+    <button class="card-media-btn" type="button" data-preview="last-meter-delivery" aria-label="Quick preview: Last-Meter Delivery 3D">
+      <img src="assets/thumbs/projects/last-meter-delivery/building-explorer.webp" width="960" height="600" alt="Screenshot from Last-Meter Delivery 3D: Building explorer" decoding="async" loading="lazy" sizes="(min-width: 1100px) 50vw, (min-width: 700px) 50vw, 100vw">
+      <span class="card-hint" aria-hidden="true"><svg class="icon" aria-hidden="true"><use href="#i-image"></use></svg>Quick preview</span>
+    </button>
     <p class="card-meta">2026 / Kuala Lumpur</p>
+  </div>
+  <div class="card-body">
     <h4 class="card-title"><a href="projects/last-meter-delivery/">Last-Meter Delivery 3D</a></h4>
     <p class="card-cat">3D Web GIS / AI-assisted Development</p>
     
     <p class="card-desc">A vertical-addressing and indoor-navigation simulator exploring the final metres of a delivery. Select a demonstration building, explore floors and try different user roles.</p>
     <ul class="chips" aria-label="Technologies"><li>3D Visualization</li><li>Indoor Navigation</li><li>Simulation</li></ul>
     <div class="card-actions">
-      <a class="btn btn-primary btn-sm" href="projects/last-meter-delivery/">View project<span class="sr-only">: Last-Meter Delivery 3D</span></a>
-      <button class="btn btn-quiet btn-sm js-only" type="button" data-preview="last-meter-delivery">Preview<span class="sr-only">: Last-Meter Delivery 3D</span></button>
-      <a class="btn btn-quiet btn-sm" href="https://last-meter-delivery-kl.netlify.app/" target="_blank" rel="noopener"><svg class="icon" aria-hidden="true"><use href="#i-external"></use></svg>Live demo<span class="sr-only"> (opens in a new tab)</span></a>
+      <div class="card-links"><a class="card-link" href="https://last-meter-delivery-kl.netlify.app/" target="_blank" rel="noopener"><svg class="icon" aria-hidden="true"><use href="#i-external"></use></svg>Live demo<span class="sr-only"> (opens in a new tab)</span></a></div>
+      <a class="card-go" href="projects/last-meter-delivery/"><svg class="icon" aria-hidden="true"><use href="#i-arrow-right"></use></svg><span class="sr-only">View project: Last-Meter Delivery 3D</span></a>
     </div>
   </div>
 </article>
 <article class="card " id="card-site-selection-malaysia" data-filters="web-gis spatial ai-assisted">
-  <button class="card-media" type="button" data-preview="site-selection-malaysia" aria-label="Quick preview: Site Selection Malaysia">
-    <img src="assets/thumbs/projects/site-selection-malaysia/suitability-map.webp" width="960" height="600" alt="Screenshot from Site Selection Malaysia: Suitability map for Kuala Lumpur" decoding="async" loading="lazy" sizes="(min-width: 1100px) 50vw, 100vw">
-  </button>
-  <div class="card-body">
+  <div class="card-media">
+    <button class="card-media-btn" type="button" data-preview="site-selection-malaysia" aria-label="Quick preview: Site Selection Malaysia">
+      <img src="assets/thumbs/projects/site-selection-malaysia/suitability-map.webp" width="960" height="600" alt="Screenshot from Site Selection Malaysia: Suitability map for Kuala Lumpur" decoding="async" loading="lazy" sizes="(min-width: 1100px) 25vw, (min-width: 700px) 50vw, 100vw">
+      <span class="card-hint" aria-hidden="true"><svg class="icon" aria-hidden="true"><use href="#i-image"></use></svg>Quick preview</span>
+    </button>
     <p class="card-meta">2026 / Malaysia</p>
+  </div>
+  <div class="card-body">
     <h4 class="card-title"><a href="projects/site-selection-malaysia/">Site Selection Malaysia</a></h4>
     <p class="card-cat">Spatial Decision Support / AI-assisted Development</p>
     
     <p class="card-desc">Explore business-location suitability using open geospatial data. Adjust city, business type and criterion weights to compare scenarios; this supports exploration rather than guaranteeing business performance.</p>
     <ul class="chips" aria-label="Technologies"><li>Open Geospatial Data</li><li>Weighted Criteria</li><li>Scenario Exploration</li></ul>
     <div class="card-actions">
-      <a class="btn btn-primary btn-sm" href="projects/site-selection-malaysia/">View project<span class="sr-only">: Site Selection Malaysia</span></a>
-      <button class="btn btn-quiet btn-sm js-only" type="button" data-preview="site-selection-malaysia">Preview<span class="sr-only">: Site Selection Malaysia</span></button>
-      <a class="btn btn-quiet btn-sm" href="https://site-selection-malaysia.netlify.app/#city=kuala-lumpur&amp;business=cafe&amp;weights=25%2C20%2C20%2C15%2C10%2C10" target="_blank" rel="noopener"><svg class="icon" aria-hidden="true"><use href="#i-external"></use></svg>Live demo<span class="sr-only"> (opens in a new tab)</span></a>
+      <div class="card-links"><a class="card-link" href="https://site-selection-malaysia.netlify.app/#city=kuala-lumpur&amp;business=cafe&amp;weights=25%2C20%2C20%2C15%2C10%2C10" target="_blank" rel="noopener"><svg class="icon" aria-hidden="true"><use href="#i-external"></use></svg>Live demo<span class="sr-only"> (opens in a new tab)</span></a></div>
+      <a class="card-go" href="projects/site-selection-malaysia/"><svg class="icon" aria-hidden="true"><use href="#i-arrow-right"></use></svg><span class="sr-only">View project: Site Selection Malaysia</span></a>
     </div>
   </div>
 </article>
 <article class="card " id="card-kl-corporate-explorer" data-filters="web-gis spatial ai-assisted">
-  <button class="card-media" type="button" data-preview="kl-corporate-explorer" aria-label="Quick preview: KL Corporate District 3D Explorer">
-    <img src="assets/thumbs/projects/kl-corporate-explorer/klcc-3d.webp" width="960" height="600" alt="Screenshot from KL Corporate District 3D Explorer: KLCC district in 3D" decoding="async" loading="lazy" sizes="(min-width: 1100px) 50vw, 100vw">
-  </button>
-  <div class="card-body">
+  <div class="card-media">
+    <button class="card-media-btn" type="button" data-preview="kl-corporate-explorer" aria-label="Quick preview: KL Corporate District 3D Explorer">
+      <img src="assets/thumbs/projects/kl-corporate-explorer/klcc-3d.webp" width="960" height="600" alt="Screenshot from KL Corporate District 3D Explorer: KLCC district in 3D" decoding="async" loading="lazy" sizes="(min-width: 1100px) 25vw, (min-width: 700px) 50vw, 100vw">
+      <span class="card-hint" aria-hidden="true"><svg class="icon" aria-hidden="true"><use href="#i-image"></use></svg>Quick preview</span>
+    </button>
     <p class="card-meta">2026 / Kuala Lumpur</p>
+  </div>
+  <div class="card-body">
     <h4 class="card-title"><a href="projects/kl-corporate-explorer/">KL Corporate District 3D Explorer</a></h4>
     <p class="card-cat">3D Urban Exploration / AI-assisted Development</p>
     
     <p class="card-desc">Explore six Kuala Lumpur corporate districts in 3D, compare landmark heights and investigate rail connections and urban shadows through an interactive city interface.</p>
     <ul class="chips" aria-label="Technologies"><li>CesiumJS</li><li>3D City Visualization</li><li>Urban Exploration</li></ul>
     <div class="card-actions">
-      <a class="btn btn-primary btn-sm" href="projects/kl-corporate-explorer/">View project<span class="sr-only">: KL Corporate District 3D Explorer</span></a>
-      <button class="btn btn-quiet btn-sm js-only" type="button" data-preview="kl-corporate-explorer">Preview<span class="sr-only">: KL Corporate District 3D Explorer</span></button>
-      <a class="btn btn-quiet btn-sm" href="https://kl-corporate-explorer.netlify.app/#klcc" target="_blank" rel="noopener"><svg class="icon" aria-hidden="true"><use href="#i-external"></use></svg>Live demo<span class="sr-only"> (opens in a new tab)</span></a>
+      <div class="card-links"><a class="card-link" href="https://kl-corporate-explorer.netlify.app/#klcc" target="_blank" rel="noopener"><svg class="icon" aria-hidden="true"><use href="#i-external"></use></svg>Live demo<span class="sr-only"> (opens in a new tab)</span></a></div>
+      <a class="card-go" href="projects/kl-corporate-explorer/"><svg class="icon" aria-hidden="true"><use href="#i-arrow-right"></use></svg><span class="sr-only">View project: KL Corporate District 3D Explorer</span></a>
     </div>
   </div>
 </article>
@@ -784,6 +823,6 @@
 <!-- build:data -->
 <script type="application/json" id="portfolio-data">{"projects":[{"id":"klang-valley-digital-twin","title":"Klang Valley Digital Twin | 3D Urban & Environmental Observatory","cat":"3D Web GIS / Geospatial Data Engineering / Environmental Data Visualisation","meta":"2026 / Klang Valley, Malaysia","desc":"Developed an interactive 3D Web GIS for Klang Valley using CesiumJS, React and TypeScript. Integrated model-based weather and air-quality forecasts, terrain data and public transit stops, with spatial interpolation, H3 grid analysis, time-series charts and geospatial exports.","tools":["CesiumJS","React","TypeScript","Vite","Zustand","Turf.js","h3-js","Web Workers","uPlot","Vitest","Vercel"],"links":{"Go to Site":"https://klang-valley-digital-twin.vercel.app"},"codeNote":null,"img":"assets/thumbs/projects/klang-valley-digital-twin/overview.webp","imgW":960,"imgH":600,"alt":"Screenshot from Klang Valley Digital Twin | 3D Urban & Environmental Observatory: 3D city view of Kuala Lumpur","imgNote":"Screenshot of the published application, captured on 28 November 2026. Buildings are coloured by height; environmental values are model-based and change over time.","place":"klang-valley","shot":true},{"id":"malaysia-transit-live","title":"Malaysia Transit Live","cat":"Transport Web GIS / 3D Visualisation / Open Data Engineering","meta":"December 2026 / Malaysia","desc":"A journey planner, live transit map and 3D view of Malaysian public transport, built only from official open data. Vehicles from realtime feeds are badged LIVE, lines without a feed show timetable positions badged SCHEDULED, and every dataset shows its source and last update.","tools":["React 19","TypeScript","Vite","Tailwind CSS v4","Zustand","TanStack Query","MapLibre GL (custom instanced WebGL layer)","CesiumJS","glTF-Transform","meshoptimizer","Web Workers","Workbox","Cloudflare Pages","Pages Functions","GitHub Actions","Vitest","Lighthouse CI"],"links":{"Go to Site":"https://malaysia-transit-live.pages.dev"},"codeNote":"Code available on request","img":"assets/thumbs/projects/malaysia-transit-live/live-map.webp","imgW":960,"imgH":600,"alt":"Screenshot from Malaysia Transit Live: Live map","imgNote":"Screenshot of the published application, captured on 12 December 2026. Vehicle counts and feed status reflect the moment of capture.","place":"klang-valley","shot":true},{"id":"powergrid-intelligence","title":"PowerGrid Intelligence: Electricity Distribution Asset Management & Spatial Intelligence Web GIS","cat":"Utility Web GIS / Spatial Database / Full-stack GIS","meta":"2026 / Selangor, Malaysia","desc":"A full-stack Web GIS for electricity infrastructure asset management covering all nine districts of Selangor, Malaysia. It manages 7,664 real OpenStreetMap power assets with full data provenance. Users can map, filter, analyse and report on substations, transmission lines, towers and transformers. All spatial analysis runs server-side in PostGIS. Access control, data-integrity rules and audit logging are enforced in the database. Built only with real open data.","tools":["React","TypeScript","Vite","Tailwind CSS","Leaflet","Turf.js","Recharts","PostgreSQL","PostGIS","Supabase","Zod","Vitest","Cloudflare Pages"],"links":{"Go to Site":"https://powergrid-intelligence.pages.dev","View Code":"https://github.com/eqal11/powergrid-intelligence"},"codeNote":null,"img":"assets/thumbs/projects/powergrid-intelligence/dashboard.webp","imgW":960,"imgH":600,"alt":"Screenshot from PowerGrid Intelligence: Electricity Distribution Asset Management & Spatial Intelligence Web GIS: Executive dashboard","imgNote":"Screenshot of the published application, captured on 28 November 2026. Figures are computed live from the database.","place":"klang-valley","shot":true},{"id":"klia-live-flight-tracker","title":"KLIA Live Flight Tracker 3D","cat":"3D Web GIS / Aviation Data Visualisation / Serverless Data Pipeline","meta":"2026 / KLIA, Sepang, Malaysia","desc":"A real-time 3D Web GIS application that tracks aircraft around Kuala Lumpur International Airport using open ADS-B data. It models ICAO Annex 14 Obstacle Limitation Surfaces in 3D and checks 2,352 OpenStreetMap buildings for surface penetration. Live weather (METAR/TAF), terrain, H3 traffic density analytics and 72-hour flight replay are included. It runs fully serverless on Cloudflare, with an automated data collector storing flight history every minute.","tools":["MapLibre GL JS","deck.gl","React","TypeScript","Vite","Tailwind CSS","Cloudflare Pages","Workers","D1","Vitest","Overpass API"],"links":{"Go to Site":"https://klia-flight-tracker.pages.dev"},"codeNote":null,"img":"assets/thumbs/projects/klia-live-flight-tracker/live-tracking.webp","imgW":960,"imgH":600,"alt":"Screenshot from KLIA Live Flight Tracker 3D: Live tracking view","imgNote":"Screenshot of the published application, captured on 28 November 2026. Aircraft and counts reflect traffic at the time of capture.","place":"klang-valley","shot":true},{"id":"lenggong","title":"Assessing Land Cover Changes and Future Land Cover Prediction in Lenggong Geopark Using GIS Analysis","cat":"GIS Analysis / Remote Sensing / Spatial Modelling","meta":"2026","desc":"Multi-temporal land cover analysis of Lenggong Geopark using satellite imagery from 2015–2025, followed by GIS-based modelling to predict future land cover scenarios and examine development pressure surrounding UNESCO Geosites.","tools":["Google Earth Engine","QGIS","MOLUSCE","GIS","Satellite Imagery"],"links":{},"codeNote":null,"img":"assets/thumbs/projects/lenggong/lc-15.webp","imgW":679,"imgH":960,"alt":"Figure from Assessing Land Cover Changes and Future Land Cover Prediction in Lenggong Geopark Using GIS Analysis: 2015 Land Cover Classification","imgNote":"Classified satellite imagery representing six major land cover classes.","place":"lenggong","shot":false},{"id":"ev-charging","title":"Web GIS Dashboard for EV Charging Station Monitoring","cat":"Web GIS / Interactive Mapping / Spatial Database","meta":"2025 / Johor Bahru","desc":"Designed and developed an interactive Web GIS dashboard integrating a dataset of 108 EV charging stations for spatial monitoring, visualization, search, and route-based location analysis.","tools":["Leaflet.js","HTML","CSS","JavaScript","Bootstrap 5","MySQL","PHP","OpenStreetMap"],"links":{"Go to Site":"https://eqal11.github.io/EV-Charger-Dashboard/"},"codeNote":null,"img":"assets/thumbs/projects/ev-charging/live-dashboard.webp","imgW":960,"imgH":600,"alt":"Screenshot from Web GIS Dashboard for EV Charging Station Monitoring: Published dashboard","imgNote":"Screenshot of the published application, captured on 12 December 2026.","place":"johor-bahru","shot":true},{"id":"datacentre","title":"GIS-Based Data Centre Site Selection","cat":"Spatial Analysis / MCDM / AHP / Suitability Analysis","meta":"2025","desc":"Applied Multi-Criteria Decision Making and Analytical Hierarchy Process to evaluate spatial suitability for data centre development using multiple geographic criteria.","tools":["QGIS","GIS","MCDM","AHP"],"links":{},"codeNote":null,"img":"assets/thumbs/projects/datacentre/input_criteria_layer.webp","imgW":650,"imgH":286,"alt":"Figure from GIS-Based Data Centre Site Selection: Input Criteria Layers","imgNote":"Geographic criteria used in the analysis.","place":null,"shot":false},{"id":"agb","title":"GIS Training Camp 2: Above-Ground Biomass Estimation","cat":"Remote Sensing / GIS / Environmental Analysis","meta":"2025","desc":"Field and remote sensing-based assessment of above-ground biomass in the UTM Recreational Forest, combining field measurements, allometric equations, spatial analysis and thematic mapping.","tools":["GIS","Remote Sensing","Allometric Equations"],"links":{},"codeNote":null,"img":"assets/thumbs/projects/agb/field data collection.webp","imgW":720,"imgH":960,"alt":"Figure from GIS Training Camp 2: Above-Ground Biomass Estimation: Field Data Collection","imgNote":"Collecting tree measurements in the UTM Recreational Forest.","place":"johor-bahru","shot":false},{"id":"poi","title":"Web GIS Application Development: POI System","cat":"Web GIS / Database / Spatial Data Management","meta":"2025","desc":"Developed a Web GIS application for managing and visualizing flora and fauna point-of-interest data with spatial database functionality.","tools":["PHP","MySQL","Bootstrap","Leaflet.js"],"links":{},"codeNote":null,"img":"assets/thumbs/projects/poi/main_interface.webp","imgW":960,"imgH":471,"alt":"Figure from Web GIS Application Development: POI System: Main Interface","imgNote":"Landing view of the POI Web GIS application.","place":null,"shot":false},{"id":"wind-sarawak","title":"Monitoring Wind Speed and Direction in Sarawak","cat":"Environmental Data Analysis / Remote Sensing / Geospatial Visualization","meta":"2025","desc":"Analysed wind speed and wind direction patterns in Sarawak using environmental and spatial data to visualize geographic variation and identify spatial patterns.","tools":["GIS","Remote Sensing","Environmental Data"],"links":{},"codeNote":null,"img":"assets/thumbs/projects/sarawak-wind/input_data_visualization.webp","imgW":960,"imgH":526,"alt":"Figure from Monitoring Wind Speed and Direction in Sarawak: Input Data Visualization","imgNote":"Environmental dataset used for the analysis.","place":"sarawak","shot":false},{"id":"malaysia-haze-watch","title":"Malaysia Haze Watch","cat":"Environmental Web GIS / AI-assisted Development","meta":"2026 / Malaysia","desc":"Explore Malaysian haze observations alongside air-pollution, wind and satellite heat-detection context. Station observations and district estimates are distinguished; heat detections do not establish burned area or the cause of haze.","tools":["Web GIS","Air Quality","Satellite Data"],"links":{"Go to Site":"https://eqal11.github.io/malaysia-haze-watch/","View Code":"https://github.com/eqal11/malaysia-haze-watch"},"codeNote":null,"img":"assets/thumbs/projects/malaysia-haze-watch/air-quality-map.webp","imgW":960,"imgH":536,"alt":"Screenshot from Malaysia Haze Watch: Air quality map","imgNote":"Screenshot of the published application, captured on 12 December 2026. The interface is in Bahasa Melayu by default.","place":null,"shot":true},{"id":"hulu-selangor-nrw","title":"Hulu Selangor NRW Monitor","cat":"Utility Web GIS / AI-assisted Development","meta":"2026 / Hulu Selangor","desc":"A demonstration dashboard for comparing non-revenue water across district metered areas, exploring infrastructure and leak reports, and checking data quality. All utility records and boundaries are synthetic; this is a portfolio demonstration.","tools":["Leaflet.js","GeoJSON","QA/QC"],"links":{"Go to Site":"https://eqal11.github.io/hulu-selangor-nrw/","View Code":"https://github.com/eqal11/hulu-selangor-nrw"},"codeNote":null,"img":"assets/thumbs/projects/hulu-selangor-nrw/network-map.webp","imgW":960,"imgH":600,"alt":"Screenshot from Hulu Selangor NRW Monitor: Network map","imgNote":"Screenshot of the published application, captured on 12 December 2026. Utility records and boundaries are synthetic demonstration data, as labelled in the application.","place":"klang-valley","shot":true},{"id":"last-meter-delivery","title":"Last-Meter Delivery 3D","cat":"3D Web GIS / AI-assisted Development","meta":"2026 / Kuala Lumpur","desc":"A vertical-addressing and indoor-navigation simulator exploring the final metres of a delivery. Select a demonstration building, explore floors and try different user roles.","tools":["3D Visualization","Indoor Navigation","Simulation"],"links":{"Go to Site":"https://last-meter-delivery-kl.netlify.app/"},"codeNote":null,"img":"assets/thumbs/projects/last-meter-delivery/building-explorer.webp","imgW":960,"imgH":600,"alt":"Screenshot from Last-Meter Delivery 3D: Building explorer","imgNote":"Screenshot of the published application, captured on 12 December 2026. Buildings are demonstration models.","place":"klang-valley","shot":true},{"id":"site-selection-malaysia","title":"Site Selection Malaysia","cat":"Spatial Decision Support / AI-assisted Development","meta":"2026 / Malaysia","desc":"Explore business-location suitability using open geospatial data. Adjust city, business type and criterion weights to compare scenarios; this supports exploration rather than guaranteeing business performance.","tools":["Open Geospatial Data","Weighted Criteria","Scenario Exploration"],"links":{"Go to Site":"https://site-selection-malaysia.netlify.app/#city=kuala-lumpur&business=cafe&weights=25%2C20%2C20%2C15%2C10%2C10"},"codeNote":null,"img":"assets/thumbs/projects/site-selection-malaysia/suitability-map.webp","imgW":960,"imgH":600,"alt":"Screenshot from Site Selection Malaysia: Suitability map for Kuala Lumpur","imgNote":"Screenshot of the published application, captured on 12 December 2026. Shows the cafe scenario with the default criterion weights.","place":"klang-valley","shot":true},{"id":"kl-corporate-explorer","title":"KL Corporate District 3D Explorer","cat":"3D Urban Exploration / AI-assisted Development","meta":"2026 / Kuala Lumpur","desc":"Explore six Kuala Lumpur corporate districts in 3D, compare landmark heights and investigate rail connections and urban shadows through an interactive city interface.","tools":["CesiumJS","3D City Visualization","Urban Exploration"],"links":{"Go to Site":"https://kl-corporate-explorer.netlify.app/#klcc"},"codeNote":null,"img":"assets/thumbs/projects/kl-corporate-explorer/klcc-3d.webp","imgW":960,"imgH":600,"alt":"Screenshot from KL Corporate District 3D Explorer: KLCC district in 3D","imgNote":"Screenshot of the published application, captured on 12 December 2026.","place":"klang-valley","shot":true}],"places":{"klang-valley":"Selangor and the Klang Valley","lenggong":"Lenggong Geopark, Perak","johor-bahru":"Johor Bahru and UTM","sarawak":"Sarawak"}}</script>
 <!-- /build:data -->
-<script src="portfolio-v20261212.js" defer></script>
+<script src="portfolio-v20261212b.js" defer></script>
 </body>
 </html>
